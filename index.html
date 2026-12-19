@@ -1,0 +1,3760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#211522">
+<title>Three Months, Still You ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+
+<style>
+  .letter-signoff {
+  width: 100%;
+  margin-top: 28px;
+}
+
+.note .signoff-message {
+  font-family: 'Press Start 2P', cursive !important;
+  font-style: normal !important;
+  color: #ff75df !important;
+  text-align: center !important;
+  font-size: 9px !important;
+  line-height: 2 !important;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  margin: 18px 0 !important;
+  text-shadow:
+    0 0 10px rgba(255,79,216,.55),
+    0 0 28px rgba(255,79,216,.25);
+}
+.signoff-name {
+  text-align: right;
+  font-family: 'VT323', monospace;
+  font-size: 23px;
+  color: var(--cream);
+  margin: 0 12px 0 0;
+  letter-spacing: 1px;
+}
+
+:root{
+  --night:#211522;
+  --plum:#30213d;
+  --purple:#57436f;
+  --pink:#ffb9d5;
+  --pink2:#f28fb9;
+  --blue:#a9dfff;
+  --blue2:#70bce8;
+  --lilac:#d9c4ff;
+  --cream:#fff4e8;
+  --ink:#49364f;
+  --gold:#ffe09b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;min-height:100vh;overflow-x:hidden;
+  color:var(--cream);
+  font-family:"VT323",monospace;
+  background:
+    linear-gradient(135deg,#20162b,#30203c 48%,#211b35);
+  image-rendering:pixelated;
+}
+button{font:inherit}
+button:focus-visible{outline:3px dashed var(--blue);outline-offset:5px}
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.star{
+  position:absolute;display:block;width:12px;height:12px;opacity:.8;
+  font-family:"Press Start 2P",monospace;
+  animation:pixelTwinkle 2.8s steps(2) infinite;
+  text-shadow:3px 3px 0 #76578e;
+}
+@keyframes pixelTwinkle{50%{opacity:.25;transform:scale(.7)}}
+.petal{
+  position:absolute;top:-30px;width:12px;height:12px;
+  border-radius:0;background:var(--pink);
+  box-shadow:3px 3px 0 #b66e9c;
+  animation:fall linear infinite;
+}
+@keyframes fall{
+  to{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}
+}
+.wrap{
+  position:relative;z-index:1;
+  width:min(100% - 28px,820px);
+  margin:auto;padding:22px 0 105px;
+}
+.top{
+  display:flex;justify-content:space-between;align-items:center;
+  color:var(--blue);font-family:"Press Start 2P",monospace;
+  font-size:8px;line-height:1.8;letter-spacing:0;
+  text-transform:uppercase;padding:4px 4px 18px;gap:8px;
+}
+.brand{
+  font-family:"Press Start 2P",monospace;
+  color:var(--pink);font-size:10px;
+}
+.page{display:none}
+.page.active{display:block;animation:pageIn .5s steps(5) both}
+@keyframes pageIn{
+  from{opacity:0;transform:translateY(12px)}
+  to{opacity:1;transform:none}
+}
+.panel{
+  position:relative;min-height:690px;
+  padding:clamp(38px,7vw,70px) clamp(20px,7vw,68px);
+  display:flex;flex-direction:column;align-items:center;
+  justify-content:center;text-align:center;
+  border:4px solid var(--blue);
+  border-radius:0;
+  background:
+    linear-gradient(135deg,rgba(67,48,82,.98),rgba(39,30,55,.98));
+  box-shadow:
+    8px 8px 0 #15101e,
+    12px 12px 0 var(--pink2),
+    inset 0 0 0 4px rgba(255,255,255,.08);
+  overflow:hidden;
+}
+.panel:before{
+  content:"";position:absolute;inset:12px;
+  border:2px dashed rgba(255,185,213,.6);
+  pointer-events:none;
+}
+.panel:after{
+  content:"✦  ♡  ✦";
+  position:absolute;top:25px;right:25px;
+  color:var(--pink);font-size:13px;
+  font-family:"Press Start 2P",monospace;
+  animation:pixelTwinkle 2.5s steps(2) infinite;
+}
+.eyebrow{
+  font-family:"Press Start 2P",monospace;
+  font-size:8px;line-height:2;
+  color:var(--blue);margin:0 0 22px;
+}
+h1,h2{
+  font-family:"Press Start 2P",monospace;
+  font-weight:400;line-height:1.55;
+  margin:0;color:var(--cream);
+  text-shadow:4px 4px 0 #8d5b91;
+}
+h1{font-size:clamp(25px,5.5vw,43px)}
+h2{font-size:clamp(19px,4vw,29px)}
+h1 em,h2 em{font-style:normal;color:var(--pink)}
+.lead{
+  max-width:520px;color:#e8d9ed;
+  font-family:"VT323",monospace;font-size:22px;line-height:1.35;margin:24px auto;
+}
+.script{
+  font-family:"Parisienne",cursive;
+  color:var(--pink);font-size:clamp(27px,5vw,39px);
+}
+.rule{
+  width:100px;height:5px;
+  background:repeating-linear-gradient(90deg,var(--blue) 0 8px,transparent 8px 12px);
+  margin:22px auto;
+}
+.date{
+  font-family:"Press Start 2P",monospace;
+  font-size:8px;line-height:2;
+  color:var(--blue);text-transform:uppercase;
+}
+.seal{
+  width:76px;height:76px;display:grid;place-items:center;
+  border:4px solid var(--pink);border-radius:0;
+  color:var(--pink);font-size:30px;margin:0 auto 25px;
+  background:#453052;
+  box-shadow:5px 5px 0 var(--blue2),9px 9px 0 #211522;
+  animation:sealBounce 2s steps(2) infinite;
+}
+@keyframes sealBounce{50%{transform:translateY(-5px)}}
+.actions{
+  display:flex;justify-content:center;gap:12px;
+  flex-wrap:wrap;margin-top:26px;
+}
+.btn{
+  border:3px solid var(--blue);
+  background:#433052;color:var(--cream);
+  padding:13px 17px;border-radius:0;
+  cursor:pointer;font-family:"Press Start 2P",monospace;
+  font-size:8px;line-height:1.8;
+  box-shadow:4px 4px 0 #17111e;
+  transition:transform .12s,box-shadow .12s;
+}
+.btn.primary{
+  background:var(--pink);color:#39253d;
+  border-color:#ffe0ed;
+  box-shadow:4px 4px 0 #a65e8b;
+}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #17111e}
+.btn:active{transform:translate(4px,4px);box-shadow:none}
+.counter{
+  margin-top:20px;font-family:"Press Start 2P",monospace;
+  font-size:8px;color:var(--blue);letter-spacing:0;
+}
+.grid{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:13px;width:100%;max-width:570px;margin:22px auto;
+}
+.tile{
+  border:3px solid var(--pink);
+  background:#fff0f5;color:var(--ink);
+  padding:20px 15px;text-align:left;
+  min-height:125px;position:relative;
+  box-shadow:4px 4px 0 #a66b9c;
+  transition:transform .15s;
+}
+.tile:hover{transform:translateY(-4px)}
+.tile .symbol{
+  font-size:22px;color:#a65f91;
+  display:inline-block;
+}
+.tile h3{
+  font-family:"Press Start 2P",monospace;
+  font-size:9px;line-height:1.8;
+  margin:10px 0 7px;color:#68456d;
+}
+.tile p{font:19px/1.2 "VT323",monospace;color:#614e65;margin:0}
+.note{
+  max-width:570px;width:100%;text-align:left;
+  padding:clamp(20px,5vw,34px);margin:20px 0;
+  background:#fff0f5;color:#594052;
+  border:4px solid var(--pink);
+  box-shadow:6px 6px 0 #9b699e;
+  position:relative;
+}
+.note:before{
+  content:"";position:absolute;inset:8px;
+  border:2px dashed #d89ab9;pointer-events:none;
+}
+.note p{
+  font:21px/1.42 "VT323",monospace;
+  margin:0 0 15px;color:#61475a;
+}
+.note .script{color:#a45f7d;text-align:right}
+.promises{
+  display:grid;gap:12px;width:100%;
+  max-width:570px;margin:20px auto;
+}
+.promise{
+  padding:14px 17px;border:2px solid var(--blue);
+  background:#302541;text-align:left;
+  color:#e5d3dd;font:21px/1.35 "VT323",monospace;
+  box-shadow:4px 4px 0 #17111e;
+}
+.promise b{color:var(--pink);font-weight:700}
+.gift-area{
+  height:250px;width:250px;position:relative;
+  display:grid;place-items:end center;
+  margin:12px auto 20px;cursor:pointer;
+}
+.box{
+  width:160px;height:96px;position:absolute;bottom:22px;
+  border:4px solid #ffe0a5;border-radius:0;
+  background:repeating-linear-gradient(90deg,#794b76 0 12px,#895781 12px 24px);
+  box-shadow:6px 6px 0 #211522,inset 0 0 0 5px #573452;
+}
+.box:before{
+  content:"";position:absolute;inset:8px;
+  border:2px dashed #ffe0a5;
+}
+.box:after{
+  content:"♥";position:absolute;left:50%;top:50%;
+  transform:translate(-50%,-50%);
+  color:var(--pink);font-size:28px;
+  text-shadow:3px 3px 0 #9c5681;
+}
+.lid{
+  position:absolute;bottom:113px;width:176px;height:36px;
+  border:4px solid #ffe0a5;border-radius:0;
+  background:repeating-linear-gradient(90deg,#bd82a5 0 12px,#d99db9 12px 24px);
+  box-shadow:5px 5px 0 #211522;
+  transition:transform .8s;z-index:2;
+}
+.lid:before{
+  content:"";position:absolute;inset:5px;
+  border:2px dashed #fff0d1;
+}
+.lid:after{
+  content:"✦";position:absolute;left:50%;top:50%;
+  transform:translate(-50%,-50%);
+  color:#fff0d1;font-size:20px;
+}
+.box-ribbon,.lid-ribbon{display:none}
+.box-corner{display:none}
+.gift-area.open .lid{transform:translate(24px,-45px) rotate(15deg)}
+.gift-area.open{cursor:default}
+.teddy{
+  position:absolute;z-index:4;left:50%;bottom:26px;
+  width:92px;height:118px;
+  transform:translate(-50%,58px) scale(.48);
+  transform-origin:bottom center;opacity:0;
+  pointer-events:none;
+  filter:drop-shadow(4px 4px 0 rgba(20,10,18,.25));
+}
+.teddy .ear{
+  position:absolute;top:2px;width:31px;height:31px;
+  border-radius:0;background:#d9a17e;
+  border:4px solid #f8dfc8;
+}
+.teddy .ear.left{left:9px}.teddy .ear.right{right:9px}
+.teddy .ear:after{
+  content:"";position:absolute;inset:6px;
+  background:#d99b91;
+}
+.teddy .head{
+  position:absolute;top:9px;left:15px;width:62px;height:57px;
+  border-radius:0;background:#d9aa87;
+  border:4px solid #f9e4d1;
+}
+.teddy .muzzle{
+  position:absolute;left:18px;top:27px;width:27px;height:20px;
+  border-radius:0;background:#fff0df;
+}
+.teddy .eye{
+  position:absolute;top:23px;width:5px;height:7px;
+  border-radius:0;background:#49302d;
+}
+.teddy .eye.left{left:16px}.teddy .eye.right{right:16px}
+.teddy .nose{
+  position:absolute;left:29px;top:32px;width:8px;height:6px;
+  background:#70443e;
+}
+.teddy .smile{
+  position:absolute;left:31px;top:38px;width:8px;height:5px;
+  border-bottom:2px solid #87554d;
+}
+.teddy .body{
+  position:absolute;left:20px;top:57px;width:53px;height:49px;
+  border-radius:0;background:#d3a17e;
+  border:4px solid #f5ddc8;
+}
+.teddy .belly{
+  position:absolute;left:10px;top:12px;width:29px;height:27px;
+  border-radius:0;background:#f0d4bd;
+}
+.teddy .arm{
+  position:absolute;z-index:8;top:67px;width:18px;height:32px;
+  border-radius:0;background:#d3a17e;
+  border:3px solid #f7dfca;
+}
+.teddy .arm:after{
+  content:"";position:absolute;left:0;bottom:-4px;
+  width:15px;height:13px;background:#d3a17e;
+  border:2px solid #f7dfca;
+}
+.teddy .arm.left{left:12px;transform:rotate(-48deg)}
+.teddy .arm.right{right:10px;transform:rotate(48deg)}
+.teddy .leg{
+  position:absolute;top:91px;width:29px;height:23px;
+  border-radius:0;background:#d3a17e;border:3px solid #f5ddc8;
+}
+.teddy .leg.left{left:17px;transform:rotate(12deg)}
+.teddy .leg.right{right:12px;transform:rotate(-12deg)}
+.teddy .heart{
+  position:absolute;z-index:2;left:37px;top:76px;
+  color:#a64f70;font-size:14px;
+}
+.gift-area.open .teddy{
+  opacity:1;transform:translate(-50%,-34px) scale(1.22);
+  animation:teddyPop .95s steps(5) both,teddySway 3.2s 1s ease-in-out infinite;
+}
+@keyframes teddyPop{
+  0%{opacity:0;transform:translate(-50%,45px) scale(.4)}
+  70%{opacity:1;transform:translate(-50%,-42px) scale(1.28)}
+  100%{opacity:1;transform:translate(-50%,-34px) scale(1.22)}
+}
+@keyframes teddySway{0%,100%{rotate:0deg}25%{rotate:3deg}75%{rotate:-3deg}}
+.teddy-bouquet{
+  position:absolute;z-index:7;left:50%;top:48px;
+  width:72px;height:56px;transform:translateX(-50%) rotate(-5deg);
+  pointer-events:none;
+}
+.teddy-bouquet .stem{
+  position:absolute;z-index:0;top:20px;left:35px;
+  width:3px;height:12px;background:#789a75;
+}
+.teddy-bouquet .flower{
+  position:absolute;z-index:2;width:14px;height:14px;
+  border-radius:0;background:var(--pink);
+  box-shadow:3px 3px 0 #d27ea6,0 0 8px #ffc3e0;
+  animation:flowerGlow 2.6s steps(2) infinite alternate;
+}
+@keyframes flowerGlow{to{filter:brightness(1.3)}}
+.teddy-bouquet .f1{left:8px;top:13px}
+.teddy-bouquet .f2{left:21px;top:5px}
+.teddy-bouquet .f3{left:35px;top:3px}
+.teddy-bouquet .f4{left:48px;top:12px}
+.teddy-bouquet .f5{left:14px;top:23px}
+.teddy-bouquet .f6{left:28px;top:19px}
+.teddy-bouquet .f7{left:42px;top:24px}
+.teddy-bouquet .f8{left:25px;top:0}
+.teddy-bouquet .f9{left:37px;top:30px}
+.teddy-bouquet .leaf{
+  position:absolute;z-index:1;top:29px;left:8px;
+  width:13px;height:6px;background:#789a75;
+}
+.teddy-bouquet .leaf.second{left:51px;top:29px}
+.teddy-bouquet .wrap{
+  position:absolute;z-index:3;left:25px;top:33px;
+  width:23px;height:7px;background:#eebbd0;
+  clip-path:polygon(0 0,100% 0,72% 100%,28% 100%);
+}
+.teddy-bouquet .bow{
+  position:absolute;z-index:4;left:34px;top:34px;
+  width:7px;height:6px;background:#ffe8ef;
+}
+.gift-area.open .teddy-bouquet{
+  animation:heldBouquet 1s .22s steps(5) both;
+}
+@keyframes heldBouquet{
+  0%{opacity:0;transform:translate(-50%,16px) rotate(-22deg) scale(.55)}
+  75%{opacity:1;transform:translate(-50%,-3px) rotate(-2deg) scale(1.08)}
+  100%{opacity:1;transform:translate(-50%,0) rotate(-5deg) scale(1)}
+}
+.gift-confetti{
+  position:absolute;inset:8px 12px 22px;
+  z-index:3;overflow:visible;pointer-events:none;
+}
+.gift-confetti i{
+  position:absolute;left:50%;top:58%;
+  width:9px;height:15px;border-radius:0;
+  background:var(--confetti);opacity:0;
+}
+.gift-area.confetti-active .gift-confetti i{
+  animation:confettiBehind 3s steps(8) infinite;
+  animation-delay:var(--delay);
+}
+@keyframes confettiBehind{
+  0%{opacity:0;transform:translate(-50%,-50%) rotate(0)}
+  10%{opacity:1}
+  76%{opacity:.95}
+  100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--spin))}
+}
+.hidden-note{
+  display:none;max-width:500px;padding:20px;
+  background:#fff0f5;border:3px dashed #d99ab2;
+  color:#594052;line-height:1.9;font:16px "DM Sans",sans-serif;
+  box-shadow:5px 5px 0 #9b699e;
+}
+.hidden-note.show{display:block;animation:pageIn .5s steps(5) both}
+.final-quote{
+  max-width:560px;font:clamp(22px,4.5vw,32px)/1.55 "DM Sans",sans-serif;
+  color:#f4dce5;margin:22px auto;
+}
+.music{
+  position:fixed;z-index:5;left:50%;
+  bottom:calc(12px + env(safe-area-inset-bottom));
+  transform:translateX(-50%);width:min(340px,calc(100% - 24px));
+  display:grid;grid-template-columns:40px 1fr 30px;
+  align-items:center;gap:10px;padding:9px 12px;
+  border:3px solid var(--blue);
+  background:#30213d;border-radius:0;
+  box-shadow:5px 5px 0 #17111e;
+}
+.music button{
+  border:3px solid #ffe0ed;background:var(--pink);
+  color:#352337;width:38px;height:38px;
+  border-radius:0;cursor:pointer;
+  font-family:"Press Start 2P",monospace;font-size:10px;
+}
+.track{font-size:10px;color:#f0dce5}
+.track small{
+  display:block;font-size:8px;color:var(--blue);
+  margin-top:4px;letter-spacing:1px;text-transform:uppercase;
+}
+#status{font-size:9px;color:var(--gold)}
+.opening-panel{min-height:690px}
+.opening-panel h1{font-size:clamp(25px,5.5vw,43px)}
+.opening-panel .seal{margin-bottom:28px}
+.closing-note{max-width:590px;margin:26px auto 0;padding:8px 12px 0;text-align:center}
+.closing-note .final-quote{
+  font:italic 20px/1.65 "DM Sans",sans-serif;
+  color:#f4dce5;margin:14px auto;max-width:510px;
+}
+.closing-note .lead{margin:14px auto}
+.closing-note .script{font-size:clamp(25px,4vw,34px);margin:16px auto}
+.closing-note .date{line-height:2}
+#p6 .panel{padding-top:clamp(34px,6vh,58px);padding-bottom:clamp(34px,6vh,58px)}
+#p6 .final-quote{max-width:520px;margin:22px auto 18px;font-size:clamp(17px,2.5vw,23px)}
+#p6 .script{margin:14px 0;color:var(--blue);font-size:clamp(20px,3vw,27px)}
+#p6 .date{margin-top:16px;letter-spacing:1px}
+.gift-area:not(.open){animation:giftTease 2.8s steps(4) infinite}
+@keyframes giftTease{
+  0%,100%{transform:translateY(0)}
+  30%{transform:translateY(-4px)}
+  60%{transform:translateY(2px)}
+}
+@media(max-width:520px){
+  .wrap{width:calc(100% - 16px);padding-top:12px}
+  .top{font-size:6px;gap:4px}
+  .brand{font-size:7px}
+  .panel{min-height:650px;padding:48px 20px}
+  .grid{gap:9px}
+  .tile{padding:14px 10px;min-height:145px}
+  .tile h3{font-size:9px}
+  .tile p{font-size:10px}
+  .note p{font-size:14px}
+  .music{bottom:calc(7px + env(safe-area-inset-bottom))}
+  .opening-panel{min-height:620px}
+  .closing-note{padding-inline:2px}
+  .btn{font-size:7px;padding:11px 12px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    scroll-behavior:auto!important;
+    transition-duration:.01ms!important;
+  }
+}
+
+/* ==================================
+   NEON ARCADE — PIXEL LOVE EDITION
+================================== */
+
+:root{
+  --night:#090d1f;
+  --plum:#151b3d;
+  --wine:#25265a;
+  --rose:#ff4fd8;
+  --blush:#ff9bea;
+  --gold:#00e5ff;
+  --cream:#eaf6ff;
+  --muted:#aab9e8;
+  --neon-purple:#7547ff;
+  --neon-blue:#00e5ff;
+}
+
+body{
+  background:
+    radial-gradient(ellipse at 15% 15%,#29205d 0%,transparent 38%),
+    radial-gradient(ellipse at 85% 75%,#102e55 0%,transparent 38%),
+    linear-gradient(135deg,#080b1b,#11152e 55%,#090d20);
+  background-attachment:fixed;
+}
+
+/* ARCADE GRID */
+body:before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background-image:
+    linear-gradient(rgba(0,229,255,.055) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(0,229,255,.055) 1px,transparent 1px);
+  background-size:38px 38px;
+  mask-image:linear-gradient(to bottom,black,transparent 90%);
+  animation:gridMove 18s linear infinite;
+}
+
+@keyframes gridMove{
+  from{background-position:0 0}
+  to{background-position:38px 38px}
+}
+
+/* SCANLINE */
+body:after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  opacity:.16;
+  background:repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 3px,
+    rgba(0,229,255,.12) 4px
+  );
+}
+
+/* PIXEL FONT DETAILS */
+.top{
+  color:#9cb9ee;
+}
+
+.brand{
+  color:var(--neon-blue);
+  text-shadow:0 0 12px var(--neon-blue);
+}
+
+.eyebrow{
+  color:var(--neon-blue);
+  text-shadow:0 0 12px rgba(0,229,255,.55);
+  letter-spacing:2px;
+}
+
+/* NEON GAME PANEL */
+.panel{
+  border:2px solid rgba(0,229,255,.65);
+  border-radius:8px;
+  background:
+    linear-gradient(145deg,rgba(23,29,67,.97),rgba(10,15,38,.97));
+  box-shadow:
+    0 0 12px rgba(0,229,255,.18),
+    0 0 35px rgba(117,71,255,.18),
+    inset 0 0 35px rgba(0,229,255,.045);
+  animation:panelNeon 5s ease-in-out infinite;
+}
+
+.panel:before{
+  inset:12px;
+  border:1px dashed rgba(255,79,216,.48);
+  border-radius:3px;
+  animation:pixelBorder 8s linear infinite;
+}
+
+@keyframes panelNeon{
+  0%,100%{
+    box-shadow:0 0 12px rgba(0,229,255,.18),
+    0 0 35px rgba(117,71,255,.18);
+  }
+  50%{
+    box-shadow:0 0 20px rgba(0,229,255,.35),
+    0 0 55px rgba(117,71,255,.3);
+  }
+}
+
+@keyframes pixelBorder{
+  to{filter:hue-rotate(70deg)}
+}
+
+/* HEADINGS */
+h1,h2{
+  color:#f4f7ff;
+  text-shadow:0 0 18px rgba(117,71,255,.35);
+}
+
+h1 em,h2 em{
+  color:#ff75df;
+  text-shadow:
+    0 0 10px rgba(255,79,216,.55),
+    0 0 28px rgba(255,79,216,.25);
+}
+
+/* ARCADE BUTTONS */
+.btn{
+  border:2px solid var(--neon-blue);
+  border-radius:4px;
+  background:#121b3b;
+  color:#eaf6ff;
+  box-shadow:3px 3px 0 #7547ff;
+  transition:.25s ease;
+}
+
+.btn.primary{
+  background:linear-gradient(110deg,#7547ff,#b044e8);
+  color:white;
+  border-color:#d8b7ff;
+  box-shadow:
+    0 0 12px rgba(117,71,255,.5),
+    3px 3px 0 #00e5ff;
+}
+
+.btn:hover{
+  transform:translate(-2px,-3px);
+  box-shadow:
+    0 0 18px rgba(0,229,255,.55),
+    4px 5px 0 #ff4fd8;
+}
+
+/* PIXEL CARDS */
+.tile{
+  border:1px solid rgba(0,229,255,.45);
+  border-radius:5px;
+  background:linear-gradient(145deg,
+    rgba(38,43,91,.85),
+    rgba(15,21,49,.95));
+  box-shadow:inset 0 0 18px rgba(117,71,255,.12);
+  transition:transform .35s,box-shadow .35s;
+}
+
+.tile:hover{
+  transform:translateY(-6px) scale(1.025);
+  border-color:#ff4fd8;
+  box-shadow:
+    0 0 18px rgba(255,79,216,.25),
+    inset 0 0 20px rgba(0,229,255,.1);
+}
+
+.tile .symbol{
+  color:#00e5ff;
+  border:1px solid rgba(0,229,255,.55);
+  background:rgba(0,229,255,.08);
+  box-shadow:0 0 12px rgba(0,229,255,.18);
+}
+
+.tile h3{color:#ffb3f0}
+.tile p{color:#c4d0f5}
+
+/* PROMISE CARDS */
+.promise{
+  border:1px solid rgba(117,71,255,.5);
+  border-left:3px solid #00e5ff;
+  border-radius:4px;
+  background:linear-gradient(100deg,
+    rgba(44,48,104,.65),
+    rgba(16,24,53,.8));
+  color:#dce8ff;
+  box-shadow:inset 0 0 14px rgba(117,71,255,.08);
+}
+
+.promise b{color:#ff85e5}
+
+/* LETTER */
+.note{
+  border:2px solid #00e5ff;
+  border-radius:5px;
+  background:linear-gradient(140deg,#e6edff,#f5e4ff);
+  box-shadow:0 0 22px rgba(0,229,255,.2);
+}
+
+.note:before{
+  border:1px dashed rgba(117,71,255,.45);
+}
+
+.note p{color:#30345d}
+.note .script{color:#a43bc4}
+
+/* PIXEL STAR PARTICLES */
+.star{
+  filter:drop-shadow(0 0 5px #00e5ff) drop-shadow(0 0 8px #7547ff);
+  animation:pixelTwinkle 2.5s steps(2) infinite;
+}
+
+@keyframes pixelTwinkle{
+  0%,100%{opacity:.35;transform:scale(.8)}
+  50%{opacity:1;transform:scale(1.5)}
+}
+
+/* FALLING PIXEL PETALS */
+.petal{
+  border-radius:2px;
+  background:linear-gradient(135deg,#ff4fd8,#7547ff);
+  filter:drop-shadow(0 0 5px #ff4fd8);
+}
+
+/* GIFT BOX */
+.box{
+  border:2px solid #00e5ff;
+  border-radius:5px;
+  background:linear-gradient(110deg,#27205e,#55318b,#241d55);
+  box-shadow:
+    0 0 15px rgba(0,229,255,.35),
+    0 0 35px rgba(117,71,255,.3);
+}
+
+.box:before{
+  border:1px dashed #ff8ce9;
+  border-radius:2px;
+}
+
+.box:after{
+  color:#fff;
+  background:radial-gradient(circle,#ff4fd8,#7547ff);
+  border:2px solid #00e5ff;
+  box-shadow:0 0 18px #ff4fd8;
+}
+
+.lid{
+  border:2px solid #00e5ff;
+  border-radius:4px;
+  background:linear-gradient(100deg,#7547ff,#a33fd0,#472c91);
+  box-shadow:0 0 18px rgba(117,71,255,.5);
+}
+
+/* GIFT OPENING GLOW */
+.gift-area.open .box{
+  animation:arcadeGiftGlow 1.5s ease-in-out 2;
+}
+
+@keyframes arcadeGiftGlow{
+  50%{
+    filter:brightness(1.5);
+    box-shadow:
+      0 0 25px #00e5ff,
+      0 0 55px #ff4fd8;
+  }
+}
+
+/* GIFT CONFETTI COLORS */
+.hidden-note{
+  background:rgba(24,31,72,.94);
+  border:1px solid #00e5ff;
+  color:#eaf6ff;
+  box-shadow:0 0 20px rgba(0,229,255,.18);
+}
+
+/* MUSIC PLAYER */
+.music{
+  border:1px solid rgba(0,229,255,.7);
+  border-radius:5px;
+  background:rgba(9,14,35,.95);
+  box-shadow:
+    0 0 15px rgba(0,229,255,.2),
+    0 0 28px rgba(117,71,255,.15);
+}
+
+.music button{
+  background:linear-gradient(135deg,#7547ff,#ff4fd8);
+  color:white;
+  border:1px solid #00e5ff;
+  box-shadow:0 0 12px rgba(0,229,255,.3);
+}
+
+.track{color:#eaf6ff}
+.track small{color:#aebde9}
+#status{color:#00e5ff!important}
+
+/* POLISHED PIXEL MUSIC PLAYER */
+.music{
+  width:min(370px,calc(100% - 28px));
+  grid-template-columns:46px minmax(0,1fr) 24px;
+  gap:12px;
+  padding:11px 14px;
+  border:1px solid rgba(189,229,255,.72);
+  border-radius:15px;
+  background:linear-gradient(120deg,rgba(17,20,51,.97),rgba(48,31,75,.97));
+  box-shadow:0 8px 26px rgba(0,0,0,.28),0 0 18px rgba(117,185,237,.16),inset 0 0 0 1px rgba(255,255,255,.045);
+  backdrop-filter:blur(12px);
+}
+.music button{
+  width:42px;height:42px;border-radius:11px;
+  display:grid;place-items:center;
+  font-size:12px;
+  background:linear-gradient(145deg,#ffb9d5,#dfd0ff);
+  color:#30213d;border:1px solid rgba(255,255,255,.8);
+  box-shadow:0 3px 0 #8c659e,0 0 15px rgba(255,185,213,.22);
+  transition:transform .18s ease,filter .18s ease;
+}
+.music button:active{transform:translateY(2px);box-shadow:0 1px 0 #8c659e}
+.track{min-width:0;color:#fff3fa;font:10px "DM Sans",sans-serif;letter-spacing:.2px}
+.track-title{font:600 12px "DM Sans",sans-serif;color:#fff4fa;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-title span{color:#bde5ff}
+.track small{display:block;margin-top:3px;font:7px "Press Start 2P",monospace;letter-spacing:.3px;color:#bde5ff}
+.music-progress{height:4px;margin-top:8px;border-radius:10px;background:rgba(255,255,255,.17);overflow:hidden}
+.music-progress-fill{width:0;height:100%;border-radius:10px;background:linear-gradient(90deg,#bde5ff,#ffb9d5);box-shadow:0 0 8px rgba(189,229,255,.55)}
+.music-time{display:flex;justify-content:space-between;margin-top:4px;color:#c9c4e6;font:8px "DM Sans",sans-serif;font-variant-numeric:tabular-nums}
+.music-note{color:#ffb9d5;font-size:19px;text-shadow:0 0 12px rgba(255,185,213,.5)}
+.music.is-playing .music-note{animation:musicNotePulse 1.2s ease-in-out infinite}
+.music.is-playing button{box-shadow:0 3px 0 #8c659e,0 0 18px rgba(255,185,213,.42)}
+@keyframes musicNotePulse{50%{transform:translateY(-3px) rotate(8deg);opacity:.72}}
+@media(max-width:520px){
+  .music{width:min(330px,calc(100% - 22px));grid-template-columns:38px minmax(0,1fr) 18px;gap:9px;padding:8px 10px}
+  .music button{width:36px;height:36px;font-size:10px}
+  .track-title{font-size:11px}
+  .track small{font-size:6px}
+  .music-note{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.music.is-playing .music-note{animation:none}}
+
+/* PAGE TRANSITION */
+.page.active{
+  animation:gameLevelIn .8s cubic-bezier(.16,1,.3,1) both;
+}
+
+@keyframes gameLevelIn{
+  0%{
+    opacity:0;
+    transform:translateY(25px) scale(.96);
+    filter:brightness(1.8) blur(7px);
+  }
+  60%{
+    opacity:1;
+    filter:brightness(1.2) blur(0);
+  }
+  100%{
+    opacity:1;
+    transform:none;
+    filter:brightness(1);
+  }
+}
+
+/* OPENING SEAL */
+.seal{
+  border:2px solid #00e5ff;
+  color:#ff8ce9;
+  box-shadow:
+    0 0 0 7px rgba(0,229,255,.06),
+    0 0 25px rgba(0,229,255,.3);
+}
+
+.seal:after{
+  border:1px dashed #ff4fd8;
+}
+
+/* MOBILE */
+@media(max-width:520px){
+  .panel{
+    border-width:1px;
+    box-shadow:0 0 18px rgba(0,229,255,.16);
+  }
+
+  .tile:hover{
+    transform:translateY(-2px);
+  }
+
+  body:before{
+    background-size:28px 28px;
+  }
+}
+
+/* ===== PIXEL QUEST GATE: EACH PAGE HAS ITS OWN MINI GAME ===== */
+#levelGate{position:fixed;inset:0;z-index:9500;display:none;place-items:center;padding:18px;background:#100e25;}
+#levelGate.show{display:grid;animation:gateFade .28s steps(4) both}
+@keyframes gateFade{from{opacity:0;transform:scale(1.025)}to{opacity:1;transform:none}}
+.gate-card{width:min(94vw,570px);padding:clamp(20px,5vw,36px);text-align:center;background:#211b3b;border:4px solid var(--blue);box-shadow:8px 8px 0 #120e20,12px 12px 0 var(--pink2);position:relative;}
+.gate-card:before{content:"";position:absolute;inset:8px;border:2px dashed rgba(255,185,213,.65);pointer-events:none}
+.gate-kicker{font:8px/2 "Press Start 2P",monospace;color:var(--blue);letter-spacing:1px}
+.gate-card h2{font:clamp(14px,3vw,20px)/1.8 "Press Start 2P",monospace;color:var(--cream);margin:12px 0}
+.gate-instructions{font:23px/1.2 "VT323",monospace;color:#eadcf2;margin:10px auto 16px;max-width:430px}
+.gate-party{display:flex;justify-content:center;align-items:end;gap:20px;height:88px;margin:10px 0 16px}
+.gate-character{display:block;width:48px;height:58px;filter:drop-shadow(4px 4px 0 #111);image-rendering:pixelated;animation:charHop .7s steps(2) infinite alternate}.gate-character svg{display:block;width:100%;height:100%;shape-rendering:crispEdges}.gate-princess{width:45px;height:58px}
+.gate-character:nth-child(2){animation-delay:.2s}.gate-character:nth-child(3){animation-delay:.4s}
+@keyframes charHop{to{transform:translateY(-9px)}}
+.heart-board{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:330px;margin:16px auto}
+.heart-target{min-height:62px;border:3px solid var(--pink);background:#39294f;color:#ffd6e8;font:25px "Press Start 2P",monospace;cursor:pointer;box-shadow:4px 4px 0 #120e20;transition:transform .12s}
+.heart-target:hover{transform:translateY(-3px)}.heart-target.found{opacity:.35;pointer-events:none;background:#203c4e;border-color:var(--blue)}
+.gate-status{font:9px/2 "Press Start 2P",monospace;color:var(--gold);min-height:24px;margin:8px 0}
+.gate-progress{height:10px;max-width:330px;margin:10px auto 16px;background:#100e25;border:2px solid var(--blue);overflow:hidden}
+.gate-progress i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,var(--pink) 0 9px,#ffe4f0 9px 13px);transition:width .2s steps(3)}
+.gate-start{display:none;margin:8px auto 0}.gate-start.ready{display:inline-block;animation:readyBlink .8s steps(2) infinite}
+@keyframes readyBlink{50%{filter:brightness(1.35);transform:translateY(-2px)}}
+@media(max-width:520px){.gate-card{padding:20px 14px}.gate-kicker{font-size:6px}.gate-card h2{font-size:13px}.gate-instructions{font-size:20px}.heart-target{min-height:55px;font-size:20px}}
+
+/* ===== INSIDE THE ARCADE: PIXEL LOVE ===== */
+
+#gameIntro{
+  position:fixed;
+  inset:0;
+  z-index:9999;
+  display:grid;
+  place-items:center;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 50% 45%,#25205c 0%,transparent 48%),
+    linear-gradient(145deg,#080b1b,#111735 55%,#090d20);
+  transition:opacity .9s ease,visibility .9s ease;
+}
+
+#gameIntro:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background-image:
+    linear-gradient(rgba(0,229,255,.09) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(0,229,255,.09) 1px,transparent 1px);
+  background-size:32px 32px;
+  animation:introGrid 12s linear infinite;
+}
+
+#gameIntro:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:repeating-linear-gradient(
+    transparent 0px,transparent 3px,
+    rgba(0,229,255,.08) 4px
+  );
+}
+
+@keyframes introGrid{
+  to{background-position:32px 32px}
+}
+
+#gameIntro.hide{
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+}
+
+.intro-content{
+  position:relative;
+  z-index:2;
+  width:min(90%,470px);
+  padding:38px 24px;
+  text-align:center;
+  border:2px solid #00e5ff;
+  background:rgba(13,17,48,.9);
+  box-shadow:
+    0 0 18px rgba(0,229,255,.35),
+    0 0 65px rgba(117,71,255,.25),
+    inset 0 0 35px rgba(117,71,255,.12);
+  animation:introAppear 1.1s cubic-bezier(.16,1,.3,1) both;
+}
+
+@keyframes introAppear{
+  from{opacity:0;transform:scale(.8) translateY(25px);filter:blur(8px)}
+  to{opacity:1;transform:none;filter:blur(0)}
+}
+
+.intro-pixel-heart{
+  font-size:48px;
+  color:#ff4fd8;
+  text-shadow:0 0 12px #ff4fd8,0 0 35px #ff4fd8;
+  animation:heartBeat 1.4s ease-in-out infinite;
+}
+
+@keyframes heartBeat{
+  50%{transform:scale(1.22)}
+}
+
+.intro-label,.intro-subtitle,.intro-footer{
+  font-family:'Press Start 2P',monospace;
+  font-size:9px;
+  letter-spacing:2px;
+  color:#00e5ff;
+  line-height:2;
+}
+
+.intro-content h1{
+  font-family:'Press Start 2P',monospace;
+  font-size:clamp(26px,7vw,42px);
+  line-height:1.5;
+  margin:20px 0;
+  color:#fff;
+  text-shadow:4px 4px #7547ff,0 0 25px #7547ff;
+}
+
+.intro-content h1 span{
+  color:#ff65dd;
+}
+
+.intro-line{
+  width:75%;
+  height:2px;
+  margin:22px auto;
+  background:linear-gradient(90deg,transparent,#00e5ff,#ff4fd8,transparent);
+  box-shadow:0 0 12px #00e5ff;
+}
+
+.intro-console{
+  display:grid;
+  gap:12px;
+  margin:28px auto;
+  padding:18px 12px;
+  text-align:left;
+  border:1px dashed rgba(0,229,255,.5);
+  background:rgba(0,229,255,.045);
+  color:#c9d7ff;
+  font-family:'VT323',monospace;
+  font-size:20px;
+}
+
+.start-game{
+  width:100%;
+  padding:17px 10px;
+  background:linear-gradient(100deg,#7547ff,#c23fd5);
+  color:white;
+  border:2px solid #ff9bea;
+  font-family:'Press Start 2P',monospace;
+  font-size:11px;
+  cursor:pointer;
+  box-shadow:0 0 18px rgba(255,79,216,.35),4px 4px #00e5ff;
+  animation:startPulse 1.2s steps(2) infinite;
+}
+
+@keyframes startPulse{
+  50%{filter:brightness(1.35);box-shadow:0 0 28px #ff4fd8,4px 4px #00e5ff}
+}
+
+.start-game:active{
+  transform:translate(3px,3px);
+  box-shadow:none;
+}
+
+.intro-footer{
+  margin:25px 0 0;
+  font-size:7px;
+  color:#aab9e8;
+}
+
+/* PAGE INTERIOR BACKGROUND */
+.panel{
+  position:relative;
+  background:
+    radial-gradient(circle at 8% 12%,rgba(117,71,255,.17),transparent 30%),
+    radial-gradient(circle at 90% 85%,rgba(255,79,216,.12),transparent 28%),
+    linear-gradient(145deg,#171d43 0%,#10152f 55%,#171333 100%);
+  border:2px solid rgba(0,229,255,.65);
+  box-shadow:
+    0 0 16px rgba(0,229,255,.17),
+    0 0 50px rgba(117,71,255,.14),
+    inset 0 0 55px rgba(0,229,255,.045);
+}
+
+.panel:before{
+  border:1px dashed rgba(255,79,216,.45);
+  animation:innerBorderGlow 4s ease-in-out infinite;
+}
+
+@keyframes innerBorderGlow{
+  50%{border-color:rgba(0,229,255,.75)}
+}
+
+/* FLOATING PIXEL DECORATION */
+.panel:after{
+  content:"✦  ♥  ✦";
+  color:#ff65dd;
+  text-shadow:0 0 10px #ff4fd8;
+  animation:decorFloat 3s ease-in-out infinite;
+}
+
+@keyframes decorFloat{
+  50%{transform:translateY(-7px);opacity:1}
+}
+
+/* INNER CONTENT REVEAL */
+.page.active .panel > *{
+  animation:contentEnter .7s both;
+}
+
+.page.active .panel > *:nth-child(2){animation-delay:.08s}
+.page.active .panel > *:nth-child(3){animation-delay:.16s}
+.page.active .panel > *:nth-child(4){animation-delay:.24s}
+.page.active .panel > *:nth-child(5){animation-delay:.32s}
+.page.active .panel > *:nth-child(6){animation-delay:.40s}
+
+@keyframes contentEnter{
+  from{opacity:0;transform:translateY(18px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* DECORATIVE CORNERS */
+.panel{
+  background-clip:padding-box;
+}
+
+.panel .eyebrow{
+  text-shadow:0 0 12px rgba(0,229,255,.65);
+}
+
+/* BETTER TILE INTERIORS */
+.tile{
+  min-height:145px;
+  border:1px solid rgba(0,229,255,.5);
+  background:
+    linear-gradient(135deg,rgba(117,71,255,.2),transparent 65%),
+    rgba(12,19,47,.9);
+  box-shadow:inset 0 0 20px rgba(0,229,255,.06);
+}
+
+.tile:before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:0;
+  width:25px;
+  height:3px;
+  background:#ff4fd8;
+  box-shadow:0 0 10px #ff4fd8;
+}
+
+.tile h3{
+  font-family:'VT323',monospace;
+  font-size:27px;
+  color:#ff9bea;
+}
+
+.tile p{
+  color:#d1dcff;
+}
+
+/* LETTER PAGE — SECRET MESSAGE FEEL */
+.note{
+  position:relative;
+  background:
+    linear-gradient(135deg,#e9eaff,#f7e8ff);
+  border:2px solid #9b79ff;
+  box-shadow:0 0 24px rgba(117,71,255,.25);
+}
+
+.note:after{
+  content:"♥";
+  position:absolute;
+  top:15px;
+  right:20px;
+  color:#d34dcb;
+  opacity:.65;
+  font-size:18px;
+}
+
+/* PROMISE CARDS */
+.promise{
+  position:relative;
+  overflow:hidden;
+  border:1px solid rgba(117,71,255,.55);
+  border-left:3px solid #00e5ff;
+  background:linear-gradient(110deg,rgba(39,47,105,.8),rgba(15,20,49,.95));
+  transition:.3s ease;
+}
+
+.promise:hover{
+  transform:translateX(5px);
+  box-shadow:0 0 18px rgba(0,229,255,.15);
+}
+
+/* GIFT PAGE — GRAND FINALE */
+#p6 .panel{
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(117,71,255,.2),transparent 48%),
+    linear-gradient(145deg,#191b49,#0b1430 60%,#24143f);
+}
+
+.gift-area.open .gift-confetti i{
+  animation-duration:2.4s;
+}
+
+.gift-area.open .teddy{
+  filter:drop-shadow(0 0 12px rgba(255,79,216,.35));
+}
+
+.gift-area.open .teddy-bouquet .flower{
+  filter:
+    drop-shadow(0 0 6px #fff)
+    drop-shadow(0 0 14px #ff4fd8);
+}
+
+.final-quote{
+  color:#f6eaff;
+  text-shadow:0 0 18px rgba(255,79,216,.25);
+}
+
+/* MOBILE OPTIMIZATION */
+@media(max-width:520px){
+  .intro-content{padding:30px 17px}
+  .intro-console{font-size:17px}
+  .intro-content h1{font-size:26px}
+  .start-game{font-size:9px}
+  .tile{min-height:140px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  #gameIntro *,#gameIntro:before,
+  .panel,.panel:before,.panel:after,
+  .page.active .panel > *{
+    animation:none!important;
+  }
+}
+
+
+/* ==========================================
+   PIXEL PRINCESS QUEST — GAME UI ENHANCEMENT
+========================================== */
+.level-hud{
+  width:100%;max-width:590px;margin:0 auto 26px;
+  padding:12px 14px 10px;
+  border:1px solid rgba(0,229,255,.55);
+  background:linear-gradient(90deg,rgba(8,14,38,.88),rgba(40,27,78,.72));
+  box-shadow:inset 0 0 18px rgba(117,71,255,.16),0 4px 0 rgba(0,0,0,.18);
+  text-align:left;position:relative;z-index:1;
+}
+.level-top{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  color:#a9eaff;font:8px/1.8 "Press Start 2P",monospace;
+}
+.level-top span:nth-child(2){color:#ff9bea;text-align:center}
+.level-top span:last-child{color:#ffe68e;letter-spacing:2px}
+.level-track{
+  height:7px;margin-top:9px;padding:1px;
+  border:1px solid rgba(0,229,255,.5);background:#080d24;
+}
+.level-track i{
+  display:block;height:100%;width:var(--progress);
+  background:linear-gradient(90deg,#00e5ff,#7547ff,#ff4fd8);
+  box-shadow:0 0 9px #00e5ff;
+  animation:levelFill .9s steps(8) both;
+}
+@keyframes levelFill{from{width:0}to{width:var(--progress)}}
+
+.ctrl-btn:active{transform:translate(2px,2px);box-shadow:none}
+.ctrl-heart{color:#ff9bea;background:#45285f}
+.dpad{width:25px;height:25px;position:relative;display:block}
+.dpad:before,.dpad:after{
+  content:"";position:absolute;background:#b7c9f4;box-shadow:0 0 5px rgba(183,201,244,.25)
+}
+.dpad:before{width:9px;height:25px;left:8px;top:0}
+.dpad:after{height:9px;width:25px;left:0;top:8px}
+.pixel-princess{
+  position:fixed;z-index:8;right:24px;bottom:82px;width:66px;
+  filter:drop-shadow(0 0 10px rgba(255,126,218,.4));
+  animation:princessFloat 2.8s steps(4) infinite;
+  pointer-events:none;
+}
+.pixel-princess svg{display:block;width:100%;height:auto;image-rendering:pixelated}
+.princess-spark{position:absolute;top:4px;right:-8px;width:5px;height:5px;background:#ffe68e;box-shadow:5px 0 #ffe68e,-5px 0 #ffe68e,0 5px #ffe68e,0 -5px #ffe68e,5px 5px #ff9bea,-5px -5px #ff9bea;animation:pixelTwinkle 1.3s steps(2) infinite;}
+@keyframes princessFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.pixel-princess.cheer{animation:princessCheer .65s steps(4) both}
+@keyframes princessCheer{
+  0%{transform:translateY(0) rotate(0)}
+  35%{transform:translateY(-20px) rotate(-8deg)}
+  70%{transform:translateY(-12px) rotate(8deg)}
+  100%{transform:translateY(0) rotate(0)}
+}
+.page .actions .btn{position:relative}
+.page .actions .btn.primary:before{
+  content:"";display:inline-block;width:6px;height:6px;
+  margin-right:7px;background:#ffe68e;vertical-align:middle;
+  box-shadow:0 0 7px #ffe68e;
+}
+@media(max-width:600px){
+  .level-hud{padding:9px 8px;margin-bottom:20px}
+  .level-top{font-size:6px;gap:4px}
+  .ctrl-btn{width:24px;height:23px;font-size:9px}
+  .dpad{transform:scale(.85)}
+  .pixel-princess{right:10px;bottom:76px;width:49px}
+  .music{width:min(220px,calc(100% - 150px));left:auto;right:9px;transform:none;grid-template-columns:32px 1fr 18px;gap:6px;padding:6px}
+  .music button{width:30px;height:30px}
+  .track{font-size:8px}
+  .track small{font-size:6px}
+}
+@media(prefers-reduced-motion:reduce){
+  .pixel-princess,.level-track i{animation:none!important}
+}
+
+
+/* PAGE-BY-PAGE ARCADE MOTION */
+.page.active .panel{animation:panelEnter .62s steps(6) both}
+@keyframes panelEnter{0%{opacity:0;transform:translateY(18px) scale(.985);filter:brightness(1.5)}65%{opacity:1;transform:translateY(-3px) scale(1.005)}100%{opacity:1;transform:none;filter:none}}
+.page.active .eyebrow{animation:pixelSlide .55s .12s steps(5) both}
+.page.active h1,.page.active h2{animation:titlePop .6s .16s steps(5) both}
+.page.active .lead,.page.active .note,.page.active .promises,.page.active .grid,.page.active .gift-area,.page.active .closing-note{animation:contentRise .7s .2s ease both}
+@keyframes pixelSlide{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+@keyframes titlePop{0%{opacity:0;transform:scale(.88);text-shadow:0 0 0 transparent}70%{opacity:1;transform:scale(1.025)}100%{transform:scale(1)}}
+@keyframes contentRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.page:nth-of-type(1).active .seal{animation:sealBounce .8s steps(3) infinite, pixelGlow 2s ease-in-out infinite}
+.page:nth-of-type(2).active .tile{animation:tileSpawn .5s steps(4) both}
+.page:nth-of-type(2).active .tile:nth-child(2){animation-delay:.08s}.page:nth-of-type(2).active .tile:nth-child(3){animation-delay:.16s}.page:nth-of-type(2).active .tile:nth-child(4){animation-delay:.24s}
+@keyframes tileSpawn{from{opacity:0;transform:translateY(12px) rotate(-2deg)}to{opacity:1;transform:none}}
+.page:nth-of-type(3).active .note{animation:letterUnfold .75s ease both}
+@keyframes letterUnfold{from{opacity:0;transform:perspective(500px) rotateX(12deg) translateY(15px)}to{opacity:1;transform:none}}
+.page:nth-of-type(4).active .promise{animation:promiseIn .5s steps(5) both}
+.page:nth-of-type(4).active .promise:nth-child(2){animation-delay:.08s}.page:nth-of-type(4).active .promise:nth-child(3){animation-delay:.16s}.page:nth-of-type(4).active .promise:nth-child(4){animation-delay:.24s}
+@keyframes promiseIn{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}
+.page:nth-of-type(5).active .tile{animation:casePop .5s steps(4) both}
+.page:nth-of-type(5).active .tile:nth-child(2){animation-delay:.08s}.page:nth-of-type(5).active .tile:nth-child(3){animation-delay:.16s}.page:nth-of-type(5).active .tile:nth-child(4){animation-delay:.24s}
+@keyframes casePop{0%{opacity:0;transform:scale(.75) rotate(3deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+.page:nth-of-type(6).active .gift-area{animation:giftEntrance .8s ease both}
+@keyframes giftEntrance{0%{opacity:0;transform:translateY(18px) scale(.8)}65%{opacity:1;transform:translateY(-5px) scale(1.04)}100%{transform:none}}
+@keyframes pixelGlow{50%{filter:drop-shadow(0 0 9px #ff9bea)}}
+/* Little pixel party companions */
+.pixel-party{position:fixed;z-index:9;right:112px;bottom:17px;display:flex;align-items:flex-end;gap:9px;pointer-events:none}
+.pixel-mascot{width:43px;height:48px;image-rendering:pixelated;filter:drop-shadow(3px 3px 0 #17111e);animation:mascotHop 1.7s steps(3) infinite}
+.pixel-mascot:nth-child(2){animation-delay:.22s}.pixel-mascot:nth-child(3){animation-delay:.44s}
+@keyframes mascotHop{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.pixel-mascot svg{width:100%;height:100%;display:block;shape-rendering:crispEdges}
+.page.active .level-hud{animation:hudFlash .55s steps(4) both}
+@keyframes hudFlash{0%{opacity:0;transform:translateY(-8px);filter:brightness(2)}100%{opacity:1;transform:none;filter:none}}
+@media(max-width:600px){.pixel-party{right:8px;bottom:118px;gap:4px}.pixel-mascot{width:31px;height:36px}}
+@media(prefers-reduced-motion:reduce){.page.active .panel,.page.active .eyebrow,.page.active h1,.page.active h2,.page.active .lead,.page.active .note,.page.active .promises,.page.active .grid,.page.active .gift-area,.page.active .closing-note,.pixel-mascot{animation:none!important}}
+
+.pixel-note {
+  font-family: 'VT323', monospace;
+  font-size: 32px;
+  color: var(--pink);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 15px 0;
+}
+/* TRUE PIXEL ART GAME ICONS — no emoji glyphs */
+.pixel-sprite{display:inline-block;width:30px;height:30px;vertical-align:middle;image-rendering:pixelated;shape-rendering:crispEdges;filter:drop-shadow(2px 2px 0 #171127)}
+.vault-runes .pixel-sprite,.vault-slot .pixel-sprite{width:25px;height:25px}
+.memory-tile .pixel-sprite{width:34px;height:34px}
+.sequence-lights .pixel-sprite{width:31px;height:31px}
+.dodge-cell .pixel-sprite{width:22px;height:22px}
+.dodge-heart .pixel-sprite{width:15px;height:15px;filter:none}
+.treasure-chest .pixel-sprite{width:38px;height:38px}
+.spell-lock .pixel-sprite{width:26px;height:26px}
+
+/* UNIQUE MINI-GAMES — every level plays differently */
+.game-stage{position:relative;z-index:1;min-height:205px;margin:12px auto 8px;max-width:430px;padding:12px 8px;border:2px solid rgba(189,229,255,.55);background:linear-gradient(145deg,rgba(36,29,66,.95),rgba(54,35,78,.9));box-shadow:inset 0 0 0 4px rgba(255,185,213,.08),4px 4px 0 #100e25}
+.mini-score{font:8px/1.8 "Press Start 2P",monospace;color:#ffe4a8;margin:4px 0 12px}
+.catch-field{height:145px;position:relative;overflow:hidden;border:2px dashed #75b9ed;background:linear-gradient(#25234e,#40335f)}
+.bridge-board{display:grid;gap:7px;max-width:330px;margin:12px auto}.bridge-row{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.bridge-stone{height:37px;border:3px solid #bde5ff;background:#45315f;color:#fff;font:9px "Press Start 2P",monospace;cursor:pointer;box-shadow:3px 3px #100e25}.bridge-stone:disabled{cursor:default;opacity:.45}.bridge-stone.safe{background:#31584f;border-color:#ffe4a8;opacity:1}.bridge-stone.active{animation:stonePulse .7s steps(3) infinite alternate;border-color:#ffb9d5;background:#684477}@keyframes stonePulse{to{filter:brightness(1.5);transform:translateY(-2px)}}
+.catch-cloud{position:absolute;top:6px;left:44%;font-size:28px;color:#d8eaff}
+.catch-heart{position:absolute;width:42px;height:42px;border:2px solid #ffb9d5;background:#693b79;color:#fff;font:20px "Press Start 2P",monospace;cursor:pointer;box-shadow:3px 3px #171127;animation:heartBob 1s steps(3) infinite alternate;animation-delay:var(--bob)}
+.catch-heart.caught{background:#234a59;border-color:#bde5ff;animation:none;transform:scale(.8)}
+@keyframes heartBob{to{transform:translateY(-10px) rotate(8deg)}}
+.memory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:290px;margin:auto}
+.memory-tile{height:60px;border:3px solid #ffb9d5;background:#45315f;color:#fff;font:22px "Press Start 2P",monospace;cursor:pointer;box-shadow:3px 3px #120e20}
+.memory-tile.revealed{background:#31506c;border-color:#bde5ff}.memory-tile.matched{background:#28584e;border-color:#ffe4a8;opacity:.65}
+.spell-lock{font:30px "Press Start 2P",monospace;color:#ffb9d5;margin:12px}
+.spell-input{width:min(100%,300px);padding:12px 8px;text-align:center;border:3px solid #bde5ff;background:#15162e;color:#fff;font:12px "Press Start 2P",monospace;outline:none}
+.spell-input:focus{box-shadow:0 0 0 3px #ffb9d5}.spell-input.wrong{animation:shake .25s}
+@keyframes shake{25%,75%{transform:translateX(-4px)}50%{transform:translateX(4px)}}
+.mini-action{display:block;margin:12px auto;padding:12px 14px;border:3px solid #ffe4a8;background:#684477;color:#fff;font:8px "Press Start 2P",monospace;cursor:pointer;box-shadow:4px 4px #120e20}
+.mini-hint{font:19px "VT323",monospace;color:#e7d9f5;margin:10px auto 2px}
+.sequence-lights{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:330px;margin:18px auto}
+.sequence-lights button{height:58px;border:3px solid #d8d0ff;background:#4a3b68;color:#fff;font:21px "Press Start 2P",monospace;cursor:pointer;box-shadow:3px 3px #100e25}
+.sequence-lights button:nth-child(2){border-color:#ffb9d5}.sequence-lights button:nth-child(3){border-color:#ffe4a8}.sequence-lights button.lit{background:#fff;color:#47325e;box-shadow:0 0 20px #fff}
+.whack-field{height:145px;position:relative;border:2px dashed #ffb9d5;background:radial-gradient(circle,#59416e,#242044)}
+.yapper-target{position:absolute;width:56px;height:56px;border:3px solid #ffe4a8;background:#44315e;font-size:29px;cursor:pointer;box-shadow:4px 4px #100e25;transition:left .12s,top .12s}
+.chest-row{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:25px auto 16px}
+.treasure-chest{min-height:90px;border:3px solid #ffe4a8;background:#49335c;color:#fff;font-size:30px;cursor:pointer;box-shadow:4px 4px #100e25}
+.treasure-chest small{display:block;margin-top:8px;font:6px "Press Start 2P",monospace;color:#bde5ff}
+.treasure-chest.treasure-win{background:#31584f;border-color:#bde5ff}.treasure-chest.treasure-empty{opacity:.5}
+@media(max-width:520px){.game-stage{min-height:195px;padding:10px 6px}.mini-score{font-size:7px}.memory-tile{height:54px}.spell-input{font-size:9px}.sequence-lights button{height:50px;font-size:16px}.treasure-chest{min-height:78px;font-size:24px}}
+
+
+
+/* NEW HARDER PIXEL QUESTS */
+.vault-slots,.vault-runes{display:flex;justify-content:center;gap:8px;margin:12px auto;flex-wrap:wrap}
+.vault-slot,.vault-runes button{width:48px;height:48px;border:3px solid #bde5ff;background:#33284f;color:#fff;font:18px 'Press Start 2P',monospace;box-shadow:3px 3px #100e25;cursor:pointer}
+.vault-slot{border-color:#ffe4a8;background:#49335c}.vault-runes button:nth-child(2){border-color:#ffb9d5}.vault-runes button:nth-child(3){border-color:#ffe4a8}.vault-runes button:nth-child(4){border-color:#dfd0ff}
+.vault-history{max-height:54px;overflow:auto;margin:5px auto;font:12px 'VT323',monospace;color:#bde5ff}.vault-history-line{padding:2px}
+.dodge-hud{display:flex;justify-content:space-between;max-width:310px;margin:6px auto;color:#ffe4a8;font:7px 'Press Start 2P',monospace}
+.dodge-board{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;width:min(290px,90%);margin:10px auto;padding:7px;border:3px solid #bde5ff;background:#17162e;box-shadow:4px 4px #100e25}
+.dodge-cell{height:31px;display:grid;place-items:center;background:#393052;border:1px solid #71618a;font-size:19px;image-rendering:pixelated}
+.dodge-cell:nth-child(5n+1),.dodge-cell:nth-child(5n+5){background:#302849}
+.dodge-heart{display:inline-block;color:#ff6f9e;font:12px 'Press Start 2P',monospace;text-shadow:2px 2px #6d244e;margin-right:3px}.dodge-heart.lost{color:#62546f;text-shadow:none;filter:grayscale(1);opacity:.28}
+.dodge-cell.danger{background:#70405e;box-shadow:inset 0 0 0 2px #ff9bbd}
+.dodge-controls{display:flex;justify-content:center;gap:12px;margin:9px auto}
+.dodge-controls button{padding:10px 12px;border:3px solid #ffb9d5;background:#49335c;color:white;font:7px 'Press Start 2P',monospace;box-shadow:3px 3px #100e25;cursor:pointer}
+@media(max-width:520px){.vault-slot,.vault-runes button{width:42px;height:42px;font-size:15px}.dodge-cell{height:27px}}
+
+/* PIXEL FEEDBACK POPUP + QUEST CONFETTI */
+.pixel-feedback{position:fixed;inset:0;z-index:10050;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(10,8,25,.62);image-rendering:pixelated}
+.pixel-feedback.show{display:flex;animation:feedbackFade .16s steps(3) both}
+.pixel-feedback-card{width:min(340px,92vw);padding:23px 18px 18px;text-align:center;background:#211b3e;border:4px solid #ffb9d5;box-shadow:inset 0 0 0 4px #59416e,7px 7px 0 #0b0918;color:#fff;animation:feedbackPop .22s steps(4) both}
+.pixel-feedback-card.error{border-color:#ff8eaa}.pixel-feedback-card.success{border-color:#ffe4a8}
+.pixel-feedback-icon{font:30px/1.4 "Press Start 2P",monospace;color:#ffb9d5;text-shadow:3px 3px #684477;margin-bottom:12px}
+.pixel-feedback-title{font:10px/1.8 "Press Start 2P",monospace;color:#ffe4a8;margin:0 0 9px}
+.pixel-feedback-copy{font:22px/1.2 "VT323",monospace;color:#f7eafa;margin:0 0 15px}
+.pixel-feedback-btn{padding:10px 13px;border:3px solid #bde5ff;background:#45315f;color:white;font:8px "Press Start 2P",monospace;box-shadow:3px 3px #100e25;cursor:pointer}
+.pixel-confetti{position:fixed;z-index:10040;top:-18px;width:9px;height:9px;pointer-events:none;image-rendering:pixelated;box-shadow:2px 2px 0 rgba(0,0,0,.2);animation:pixelConfettiFall var(--fall) steps(12) forwards;transform:rotate(var(--turn))}
+@keyframes pixelConfettiFall{to{transform:translate3d(var(--drift),110vh,0) rotate(var(--spin));opacity:.9}}
+@keyframes feedbackPop{0%{transform:scale(.7) translateY(12px);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes feedbackFade{from{opacity:0}to{opacity:1}}
+
+
+
+/* RESPONSIVE QUEST GATE — scrollable on short screens, compact on touch devices */
+#levelGate{
+  display:none;
+  height:100%;
+  height:100dvh;
+  box-sizing:border-box;
+  overflow-y:auto;
+  overflow-x:hidden;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior-y:contain;
+  touch-action:pan-y;
+  padding: max(12px, env(safe-area-inset-top)) 12px max(20px, env(safe-area-inset-bottom));
+  align-items:center;
+  justify-content:center;
+}
+#levelGate.show{display:flex}
+.gate-card{
+  flex:0 0 auto;
+  width:min(94vw,570px);
+  max-height:none;
+  margin:auto;
+  box-sizing:border-box;
+  flex-shrink:0;
+}
+.game-stage{
+  min-height:0;
+  contain:layout paint;
+}
+.dodge-board{
+  width:min(270px,82vw);
+  gap:3px;
+  padding:5px;
+  margin:7px auto;
+}
+.dodge-cell{height:clamp(22px,4.2vh,29px)}
+.dodge-controls button{min-height:42px;touch-action:manipulation}
+@media(max-width:800px){
+  #levelGate{padding:10px 10px max(14px,env(safe-area-inset-bottom))}
+  .gate-card{width:min(96vw,540px);padding:clamp(14px,3vw,22px)}
+  .gate-party{height:58px;margin:5px 0 8px;gap:14px}
+  .gate-character{width:37px;height:45px}
+  .gate-princess{width:36px;height:46px}
+  .gate-instructions{margin:6px auto 9px;font-size:21px}
+  .game-stage{margin:7px auto 5px;padding:9px 7px}
+  .mini-score{margin:2px 0 7px}
+  .dodge-hud{margin:4px auto;font-size:6px}
+  .dodge-controls{margin:6px auto;gap:9px}
+  .dodge-controls button{padding:9px 10px;font-size:6px}
+  .gate-status{margin:5px 0;min-height:18px;font-size:7px}
+  .gate-progress{margin:6px auto 9px}
+}
+@media(max-width:800px){
+  #levelGate{align-items:flex-start;justify-content:flex-start}
+  .gate-card{margin:0 auto}
+}
+@media(max-width:520px){
+  #levelGate{align-items:flex-start}
+  .gate-card{width:100%;padding:13px 10px 15px;border-width:3px;box-shadow:5px 5px 0 #120e20,7px 7px 0 var(--pink2)}
+  .gate-card:before{inset:5px}
+  .gate-kicker{font-size:5.5px;line-height:1.7}
+  .gate-card h2{font-size:11px;line-height:1.6;margin:6px 0}
+  .gate-party{height:45px;margin:3px 0 5px;gap:10px}
+  .gate-character{width:29px;height:36px}
+  .gate-princess{width:29px;height:37px}
+  .gate-instructions{font-size:18px;line-height:1.1;margin:4px auto 7px}
+  .game-stage{padding:7px 5px;margin:5px auto 4px}
+  .mini-score{font-size:6px;line-height:1.6;margin:1px 0 5px}
+  .dodge-hud{max-width:270px;font-size:5px;gap:4px}
+  .dodge-board{width:min(236px,76vw);gap:2px;padding:4px;margin:5px auto}
+  .dodge-cell{height:clamp(19px,3.8vh,24px)}
+  .dodge-cell .pixel-sprite{width:17px;height:17px}
+  .dodge-heart .pixel-sprite{width:12px;height:12px}
+  .dodge-controls{gap:7px;margin:5px auto}
+  .dodge-controls button{min-height:38px;padding:8px 7px;font-size:5px;border-width:2px;box-shadow:2px 2px #100e25}
+  .mini-hint{font-size:16px;line-height:1.1;margin:5px auto 1px}
+  .gate-status{font-size:6px;line-height:1.6;margin:4px 0;min-height:15px}
+  .gate-progress{height:8px;margin:5px auto 7px}
+  .gate-start{margin:5px auto 0}
+}
+@media(prefers-reduced-motion:reduce){
+  #levelGate.show,.gate-character,.gate-start.ready{animation:none!important}
+}
+
+/* First quest is a clean standalone screen: never reveal the opening page behind it. */
+body.first-quest-pending .wrap{visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+body.first-quest-pending #sky{visibility:hidden!important}
+/* Keep quest overlay scrolling reliable on Safari, iPhone and iPad. */
+#levelGate.show{display:flex;align-items:flex-start;justify-content:flex-start}
+#levelGate .gate-card{position:relative;max-width:100%;margin:0 auto;}
+#levelGate .game-stage{max-width:100%;}
+@media(max-height:760px){#levelGate.show{align-items:flex-start;justify-content:flex-start}#levelGate .gate-card{margin:0 auto}}
+@media(hover:none) and (pointer:coarse){
+  #sky .star:nth-child(n+13),#sky .petal:nth-child(n+9){display:none!important}
+  .gate-character{animation:none!important;filter:none}
+  .page.active .panel > *{animation:none!important}
+  #levelGate.show{animation:none!important}
+  .dodge-cell{box-shadow:none!important}
+}
+
+/* ===== PRINCESS GIFT REVEAL ===== */
+.teddy{display:none!important}
+.gift-princess{
+  position:absolute;z-index:4;left:50%;bottom:23px;width:145px;height:180px;
+  transform:translate(-50%,62px) scale(.55);transform-origin:bottom center;
+  opacity:0;pointer-events:none;filter:drop-shadow(0 0 9px rgba(255,119,213,.45));
+}
+.gift-princess svg{width:100%;height:100%;display:block;overflow:visible;image-rendering:pixelated}
+.gift-princess-glint{
+  position:absolute;right:4px;top:38px;width:6px;height:6px;background:#fff1a8;
+  box-shadow:8px 0 #fff1a8,-8px 0 #fff1a8,0 8px #fff1a8,0 -8px #fff1a8,12px 12px #ff9bea;
+  animation:giftGlint 1.2s steps(2) infinite;
+}
+.gift-area.open .gift-princess{
+  opacity:1;transform:translate(-50%,-49px) scale(1);
+  animation:princessGiftRise .95s cubic-bezier(.18,.9,.25,1) both,princessGiftSway 3.5s 1s ease-in-out infinite;
+}
+@keyframes princessGiftRise{
+  0%{opacity:0;transform:translate(-50%,62px) scale(.55)}
+  72%{opacity:1;transform:translate(-50%,55px) scale(1.05)}
+  100%{opacity:1;transform:translate(-50%,60px) scale(1)}
+}
+@keyframes princessGiftSway{0%,100%{rotate:0deg}25%{rotate:1.5deg}75%{rotate:-1.5deg}}
+@keyframes giftGlint{50%{opacity:.35;transform:scale(.7)}}
+.gift-area.open .lid{transform:translate(35px,-58px) rotate(18deg)}
+.gift-area.open .gift-confetti{z-index:3}
+@media(max-width:520px){.gift-princess{width:125px;height:160px;bottom:22px}.gift-area.open .gift-princess{transform:translate(-50%,-44px) scale(.95)}}
+
+/* ===== 1-UP PIXEL GIFT BOX ===== */
+.box{
+  border-color:#c9ffb0!important;
+  background:repeating-linear-gradient(90deg,#168a4a 0 12px,#20a85b 12px 24px)!important;
+  box-shadow:6px 6px 0 #102d20,inset 0 0 0 5px #075b35,0 0 18px rgba(79,255,139,.2)!important;
+}
+.box:before{border-color:#baffc9!important}
+.box:after{
+  content:"+1 UP"!important;
+  color:#efffe9!important;
+  font:10px "Press Start 2P",monospace!important;
+  letter-spacing:-1px;
+  text-shadow:2px 2px 0 #075b35,0 0 8px rgba(255,255,255,.45)!important;
+  white-space:nowrap;
+}
+.lid{
+  border-color:#c9ffb0!important;
+  background:repeating-linear-gradient(90deg,#249b55 0 12px,#39c66d 12px 24px)!important;
+  box-shadow:5px 5px 0 #102d20,0 0 13px rgba(79,255,139,.18)!important;
+}
+.lid:before{border-color:#e0ffdf!important}
+.lid:after{content:"✚"!important;color:#efffe9!important;text-shadow:2px 2px 0 #075b35!important}
+.gift-bonus-message{
+  width:min(330px,100%);margin:-2px auto 18px;padding:10px 12px;
+  border:2px dashed #53d987;background:rgba(15,75,45,.22);
+  color:#caffd7;text-align:center;
+  font:clamp(9px,2vw,11px)/1.8 "Press Start 2P",monospace;
+  text-shadow:2px 2px 0 #174d32;
+  box-shadow:3px 3px 0 rgba(10,35,25,.55);
+}
+.gift-bonus-message strong{display:block;color:#7dff9f;font-size:14px;margin-bottom:7px}
+@media(max-width:520px){.gift-bonus-message{font-size:8px;padding:9px 8px}.gift-bonus-message strong{font-size:12px}}
+
+/* ===== PRINCESS HEADBUTTS THE 1-UP BRICK ===== */
+.gift-area .box,.gift-area .lid{display:none!important}
+.mario-brick{
+  position:absolute;z-index:6;top:7px;left:50%;transform:translateX(-50%);
+  width:54px;height:46px;border:4px solid #713b22;
+  background:repeating-linear-gradient(0deg,#c66a32 0 10px,#df8542 10px 20px);
+  box-shadow:4px 4px 0 #211522,inset 4px 0 #f3aa64,inset -4px 0 #8f4929;
+  image-rendering:pixelated;
+}
+.mario-brick:before,.mario-brick:after{
+  content:"";position:absolute;left:0;right:0;height:4px;background:#713b22;
+}
+.mario-brick:before{top:12px}.mario-brick:after{top:29px}
+.mario-brick span{
+  position:absolute;z-index:1;inset:0;display:grid;place-items:center;
+  color:#fff0b4;font:20px "Press Start 2P",monospace;
+  text-shadow:2px 2px #713b22;
+}
+.gift-area.hit .mario-brick{animation:brickBump .28s steps(2) 1}
+@keyframes brickBump{0%,100%{translate:0 0}45%{translate:0 -7px}}
+.oneup-mushroom{
+  position:absolute;z-index:8;left:50%;top:-1px;width:54px;height:58px;
+  transform:translate(-50%,25px) scale(.35);opacity:0;pointer-events:none;
+  filter:drop-shadow(3px 4px 0 rgba(0,0,0,.3));
+}
+.oneup-mushroom svg{display:block;width:100%;height:100%;image-rendering:pixelated}
+.oneup-mushroom b{
+  position:absolute;top:-12px;left:50%;transform:translateX(-50%);
+  color:#baffc9;font:8px "Press Start 2P",monospace;
+  text-shadow:2px 2px #125c32;opacity:0;
+}
+.gift-area.mushroom-out .oneup-mushroom{animation:mushroomPop .85s steps(6) forwards}
+.gift-area.mushroom-out .oneup-mushroom b{animation:oneUpFlash .8s .48s steps(2) both}
+@keyframes mushroomPop{
+  0%{opacity:0;transform:translate(-50%,24px) scale(.35)}
+  18%{opacity:1;transform:translate(-50%,7px) scale(1.08)}
+  72%{opacity:1;transform:translate(-50%,-58px) scale(1)}
+  100%{opacity:1;transform:translate(-50%,-51px) scale(1)}
+}
+@keyframes oneUpFlash{0%{opacity:0;top:-12px}30%,100%{opacity:1;top:-23px}}
+.gift-area.hit .gift-princess{
+  animation:princessHeadbutt .62s steps(4) both!important;
+}
+@keyframes princessHeadbutt{
+  0%{opacity:1;transform:translate(-50%,-49px) scale(1)}
+  28%{opacity:1;transform:translate(-50%,-64px) scale(1.02)}
+  48%{opacity:1;transform:translate(-50%,-58px) scale(1)}
+  100%{opacity:1;transform:translate(-50%,-49px) scale(1)}
+}
+@media(max-width:520px){
+  .mario-brick{top:9px;width:48px;height:42px}
+  .oneup-mushroom{width:49px;height:53px}
+}
+
+/* ===== MUSIC PLAYER: MINI PIXEL SOUND CONSOLE ===== */
+.music{
+  left:50%!important;right:auto!important;bottom:calc(12px + env(safe-area-inset-bottom))!important;
+  transform:translateX(-50%)!important;width:min(440px,calc(100% - 28px))!important;
+  display:grid!important;grid-template-columns:46px minmax(0,1fr) 42px!important;
+  align-items:center;gap:12px!important;padding:11px 13px!important;
+  border:1px solid rgba(158,226,255,.8)!important;border-radius:13px!important;
+  background:linear-gradient(125deg,rgba(8,14,39,.97),rgba(35,24,72,.97) 58%,rgba(54,25,72,.97))!important;
+  box-shadow:0 9px 28px rgba(0,0,0,.42),0 0 0 3px rgba(0,229,255,.07),0 0 22px rgba(0,229,255,.2),inset 0 1px rgba(255,255,255,.12)!important;
+  backdrop-filter:blur(14px);overflow:visible;
+}
+.music-art{
+  width:44px;height:44px;position:relative;display:grid;place-items:center;
+  border:1px solid rgba(255,185,213,.7);border-radius:9px;
+  background:linear-gradient(145deg,#7547ff,#db56b9 55%,#00aaca);
+  box-shadow:0 0 15px rgba(255,79,216,.22),inset 0 0 10px rgba(255,255,255,.18);
+}
+.vinyl-disc{
+  width:29px;height:29px;border-radius:50%;border:2px solid rgba(255,255,255,.7);
+  background:repeating-radial-gradient(circle,#252044 0 3px,#554078 4px 5px);
+  box-shadow:0 0 0 2px rgba(12,15,43,.6);
+}
+.vinyl-disc:after{content:"";position:absolute;left:20px;top:20px;width:7px;height:7px;border-radius:50%;background:#ffb9d5;border:1px solid white}
+.art-heart{position:absolute;right:2px;top:0;color:#fff;font:14px "DM Sans",sans-serif;text-shadow:0 0 7px #ff4fd8}
+.music-main{min-width:0}
+.music-topline{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.music-label{font:6px "Press Start 2P",monospace;letter-spacing:.5px;color:#8feaff}
+.music-loop{font:7px "Press Start 2P",monospace;color:#ff9bdc}
+.track-title{font:600 11px "DM Sans",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff4fa}
+.track-title span{color:#c9c5f3}
+.music-progress{height:5px;margin-top:7px;border-radius:8px;background:rgba(255,255,255,.17);overflow:hidden;cursor:pointer;box-shadow:inset 0 1px 2px rgba(0,0,0,.3)}
+.music-progress-fill{width:0;height:100%;border-radius:8px;background:linear-gradient(90deg,#00e5ff,#8d78ff,#ff65cb);box-shadow:0 0 10px rgba(0,229,255,.65);transition:width .12s linear}
+.music-progress:focus-visible{outline:2px solid #ff9bea;outline-offset:4px}
+.music-time{display:flex;justify-content:space-between;margin-top:3px;color:#c5c8e9;font:8px "DM Sans",sans-serif;font-variant-numeric:tabular-nums}
+#status{display:block;margin-top:5px;font:6px "Press Start 2P",monospace;letter-spacing:.2px;color:#9feaff!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.music button#play{
+  width:40px!important;height:40px!important;border-radius:10px!important;display:grid;place-items:center;
+  border:1px solid #fff0fa!important;background:linear-gradient(145deg,#ffb9d5,#bca5ff)!important;
+  color:#241b45!important;font:14px "Press Start 2P",monospace!important;
+  box-shadow:0 4px 0 #7253a3,0 0 16px rgba(255,185,213,.32)!important;
+  transition:transform .15s,filter .15s;cursor:pointer;
+}
+.music button#play:hover{filter:brightness(1.12);transform:translateY(-2px)}
+.music button#play:active{transform:translateY(2px);box-shadow:0 1px 0 #7253a3!important}
+.music-equalizer{position:absolute;right:61px;top:-7px;height:8px;display:flex;align-items:end;gap:2px;opacity:.28}
+.music-equalizer i{width:3px;height:4px;background:#8ceaff;border-radius:2px}
+.music.is-playing .music-equalizer{opacity:1}
+.music.is-playing .music-equalizer i{animation:eq .55s ease-in-out infinite alternate}
+.music.is-playing .music-equalizer i:nth-child(2){animation-delay:.12s}
+.music.is-playing .music-equalizer i:nth-child(3){animation-delay:.24s}
+.music.is-playing .music-equalizer i:nth-child(4){animation-delay:.08s}
+.music.is-playing .music-equalizer i:nth-child(5){animation-delay:.19s}
+@keyframes eq{from{height:2px}to{height:9px}}
+@media(max-width:520px){
+  .music{width:calc(100% - 22px)!important;grid-template-columns:38px minmax(0,1fr) 36px!important;gap:9px!important;padding:8px 10px!important}
+  .music-art{width:36px;height:36px}.vinyl-disc{width:24px;height:24px}
+  .vinyl-disc:after{left:16px;top:16px;width:6px;height:6px}
+  .music button#play{width:35px!important;height:35px!important;font-size:11px!important}
+  .track-title{font-size:10px}#status{font-size:5px}.music-label,.music-loop{font-size:5px}
+}
+@media(prefers-reduced-motion:reduce){.gift-princess,.music.is-playing .music-equalizer i{animation:none!important}}
+
+
+/* RESTORED PIXEL GIFT BOX — no 1-UP block or mushroom */
+.gift-area .box,.gift-area .lid{display:block!important}
+.gift-area .box{
+  width:160px;height:96px;position:absolute;bottom:22px;
+  border:4px solid #00e5ff!important;border-radius:4px;
+  background:linear-gradient(110deg,#27205e,#55318b,#241d55)!important;
+  box-shadow:0 0 15px rgba(0,229,255,.35),0 0 35px rgba(117,71,255,.3)!important;
+}
+.gift-area .box:before{content:"";position:absolute;inset:8px;border:2px dashed #ff8ce9!important}
+.gift-area .box:after{content:"♥"!important;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff!important;background:radial-gradient(circle,#ff4fd8,#7547ff);border:2px solid #00e5ff;box-shadow:0 0 18px #ff4fd8;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-size:22px}
+.gift-area .lid{bottom:113px;width:176px;height:36px;border:2px solid #00e5ff!important;border-radius:4px;background:linear-gradient(100deg,#7547ff,#a33fd0,#472c91)!important;box-shadow:0 0 18px rgba(117,71,255,.5)!important;transition:transform .8s;z-index:2}
+.gift-area .lid:before{content:"";position:absolute;inset:5px;border:2px dashed #fff0d1!important}
+.gift-area .lid:after{content:"✦"!important;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff0d1;font-size:20px;background:none;border:0;box-shadow:none}
+.gift-area.open .lid{transform:translate(35px,-58px) rotate(18deg)}
+
+/* =========================================================
+   ENCHANTED PIXEL KINGDOM — visual theme pass
+   Keeps all original copy, games, navigation and interactions.
+   ========================================================= */
+:root{
+  --night:#090b25;
+  --plum:#171039;
+  --purple:#39205f;
+  --pink:#ff8bd7;
+  --pink2:#f05ac6;
+  --blue:#a9eaff;
+  --blue2:#6eafff;
+  --lilac:#d9b7ff;
+  --cream:#fff0e9;
+  --ink:#26164e;
+  --gold:#ffe2a8;
+}
+html,body{min-height:100%;background:#090b25}
+body{
+  background:
+    radial-gradient(ellipse at 50% 18%,rgba(99,49,155,.35),transparent 42%),
+    radial-gradient(ellipse at 8% 58%,rgba(111,47,150,.23),transparent 28%),
+    radial-gradient(ellipse at 94% 54%,rgba(48,70,153,.22),transparent 28%),
+    linear-gradient(180deg,#080b24 0%,#130d35 48%,#0b1234 82%,#111033 100%);
+  background-attachment:fixed;
+}
+/* Pixel castle silhouettes and a luminous perspective floor. */
+body:before{
+  content:"";position:fixed;z-index:0;pointer-events:none;left:0;right:0;bottom:0;height:34vh;opacity:.72;
+  background:
+    linear-gradient(#211345,#211345) 5% 58%/7% 42%,
+    linear-gradient(#211345,#211345) 9% 34%/3% 66%,
+    linear-gradient(#211345,#211345) 13% 48%/5% 52%,
+    linear-gradient(#24164b,#24164b) 84% 52%/6% 48%,
+    linear-gradient(#24164b,#24164b) 88% 22%/3% 78%,
+    linear-gradient(#24164b,#24164b) 93% 42%/5% 58%,
+    linear-gradient(180deg,transparent 0 70%,rgba(9,13,43,.88) 70% 100%);
+  background-repeat:no-repeat;
+  filter:drop-shadow(0 0 12px rgba(168,117,255,.22));
+}
+body:after{
+  content:"";position:fixed;z-index:0;pointer-events:none;left:-10%;right:-10%;bottom:-2px;height:23vh;
+  background:
+    linear-gradient(rgba(111,150,255,.28) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(111,150,255,.28) 1px,transparent 1px);
+  background-size:38px 24px;
+  transform:perspective(180px) rotateX(48deg);transform-origin:bottom;
+  mask-image:linear-gradient(to top,black,transparent 90%);
+  opacity:.5;
+}
+#sky{z-index:0;overflow:hidden}
+#sky .star{filter:drop-shadow(0 0 5px rgba(255,191,255,.9));}
+#sky .petal{box-shadow:0 0 8px rgba(255,130,220,.45),2px 2px 0 #a45aa9}
+.wrap{z-index:1;isolation:isolate}
+.top{
+  color:#aeeaff;text-shadow:0 0 12px rgba(120,200,255,.65);
+  padding:10px 10px 20px;
+}
+.brand{color:#ff9ce2;text-shadow:0 0 12px rgba(255,94,210,.8)}
+.panel{
+  border:4px solid #a9eaff;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(104,65,157,.34),transparent 58%),
+    linear-gradient(155deg,rgba(19,14,54,.97),rgba(14,13,46,.98) 58%,rgba(23,13,57,.98));
+  box-shadow:
+    0 0 0 2px rgba(255,146,225,.68),
+    0 0 22px rgba(101,174,255,.42),
+    0 0 52px rgba(190,89,255,.18),
+    7px 7px 0 #100b2c,
+    11px 11px 0 #d76acb,
+    inset 0 0 0 3px rgba(255,255,255,.08);
+}
+.panel:before{
+  inset:12px;border:2px dashed rgba(255,145,221,.68);
+  box-shadow:inset 0 0 18px rgba(255,124,218,.06);
+}
+.panel:after{
+  color:#ff9ce2;text-shadow:0 0 9px #ff69d2,0 0 20px #ff69d2;
+}
+.level-hud{
+  border-color:#b4eaff!important;
+  background:linear-gradient(100deg,rgba(10,12,42,.96),rgba(37,20,72,.96))!important;
+  box-shadow:0 0 0 2px rgba(255,139,215,.55),0 0 18px rgba(111,190,255,.3),inset 0 0 14px rgba(255,255,255,.05)!important;
+}
+.level-top{color:#fff0e9!important;text-shadow:0 0 9px rgba(255,255,255,.35)}
+.level-top span:nth-child(2){color:#ff9de1!important}
+.level-track{background:#20153f!important;border-color:#9fdfff!important;box-shadow:0 0 10px rgba(114,184,255,.25)}
+.level-track i{background:linear-gradient(90deg,#ff8bd7,#ffb0e8,#a9eaff)!important;box-shadow:0 0 12px #ff8bd7}
+.eyebrow{color:#a9eaff;text-shadow:0 0 12px rgba(120,213,255,.55)}
+h1,h2{color:#fff1e9;text-shadow:3px 3px 0 #5b367e,0 0 16px rgba(255,186,233,.28)}
+h1 em,h2 em{color:#ff91dc;text-shadow:3px 3px 0 #713d91,0 0 20px rgba(255,91,209,.48)}
+.lead{color:#eadffb;text-shadow:0 1px 5px rgba(10,5,35,.55)}
+.script{color:#ff9de1;text-shadow:0 0 12px rgba(255,105,211,.3)}
+.date{color:#a9eaff;text-shadow:0 0 10px rgba(100,194,255,.4)}
+.seal{
+  border-color:#ff9de1;color:#ffb5e8;background:linear-gradient(145deg,#38215d,#211443);
+  box-shadow:0 0 0 2px #a9eaff,0 0 22px rgba(255,106,214,.35),5px 5px 0 #6eafff,9px 9px 0 #100b2c;
+}
+.btn{
+  border-color:#a9eaff;color:#fff0f6;
+  background:linear-gradient(145deg,#211545,#35205d);
+  box-shadow:0 0 0 1px rgba(255,150,225,.6),0 0 14px rgba(104,184,255,.25),4px 4px 0 #100b2c;
+}
+.btn.primary{
+  color:#351448;border-color:#ffe4f5;
+  background:linear-gradient(100deg,#ff9cde,#f477cb 55%,#b9caff);
+  box-shadow:0 0 0 1px #a9eaff,0 0 18px rgba(255,111,211,.42),4px 4px 0 #6c3d91;
+}
+.btn:hover{filter:brightness(1.14);box-shadow:0 0 18px rgba(255,120,218,.48),2px 2px 0 #100b2c}
+.counter{color:#a9eaff;text-shadow:0 0 10px rgba(106,194,255,.5)}
+.tile{
+  color:#28164e;background:linear-gradient(145deg,#ffe8f6,#e9dfff);
+  border:3px solid #ff9de1;box-shadow:0 0 0 2px #a9eaff,0 0 16px rgba(255,111,211,.18),4px 4px 0 #4a286d;
+}
+.tile h3{color:#63316f;text-shadow:1px 1px rgba(255,255,255,.65)}
+.tile p{color:#493260}
+.tile .symbol{color:#d64da9;text-shadow:0 0 8px rgba(255,93,207,.4)}
+.promise{
+  border:2px solid #a9eaff;
+  background:linear-gradient(120deg,rgba(33,20,69,.97),rgba(50,27,82,.96));
+  color:#f0e6ff;box-shadow:0 0 0 1px rgba(255,143,220,.45),0 0 14px rgba(99,174,255,.15),4px 4px 0 #0b0926;
+}
+.promise b{color:#ff9de1;text-shadow:0 0 9px rgba(255,105,211,.35)}
+.note{
+  color:#29164f;
+  border:4px solid #a9eaff;
+  outline:2px solid #ff9de1;outline-offset:3px;
+  background:linear-gradient(145deg,#fff0f8,#f1e3ff 72%,#ffeaf5);
+  box-shadow:0 0 0 2px rgba(255,150,225,.65),0 0 24px rgba(115,184,255,.3),7px 7px 0 #48276c;
+}
+.note:before{border:2px dashed #e77ac6;inset:9px}
+.note p{color:#30204f}
+.note .script{color:#a343a4}
+.gift-area{filter:drop-shadow(0 0 18px rgba(255,117,219,.2))}
+.gift-area .box,.gift-area .lid{filter:drop-shadow(0 0 8px rgba(255,112,219,.3))}
+.gift-area .box{border-color:#a9eaff!important;background:linear-gradient(110deg,#47246f,#a34d9d,#42236e)!important;box-shadow:0 0 15px rgba(169,234,255,.42),0 0 36px rgba(255,101,213,.24)!important}
+.gift-area .lid{border-color:#a9eaff!important;background:linear-gradient(100deg,#8a4bb0,#f17acb,#7346a4)!important;box-shadow:0 0 18px rgba(255,139,215,.55)!important}
+.game-stage{
+  border-color:rgba(169,234,255,.78)!important;
+  background:linear-gradient(145deg,rgba(13,13,49,.97),rgba(51,27,83,.95))!important;
+  box-shadow:0 0 0 1px rgba(255,139,215,.4),0 0 18px rgba(100,175,255,.16),4px 4px 0 #0c0928!important;
+}
+.catch-field{background:linear-gradient(#15143e,#38225d)!important;border-color:#a9eaff!important}
+.bridge-stone,.sequence-lights button,.vault-slot,.vault-runes button,.dodge-controls button{
+  border-color:#a9eaff!important;box-shadow:3px 3px 0 #0c0928,0 0 10px rgba(102,184,255,.18)!important;
+}
+#gameIntro{background:radial-gradient(ellipse at 50% 35%,rgba(94,45,143,.35),transparent 45%),linear-gradient(180deg,#080b24,#160e3a 65%,#090d2c)!important}
+.intro-content{
+  border:3px solid #a9eaff!important;
+  background:linear-gradient(145deg,rgba(13,12,47,.96),rgba(35,17,66,.96))!important;
+  box-shadow:0 0 0 2px #ff91dc,0 0 25px rgba(111,187,255,.38),0 0 65px rgba(222,82,202,.22),inset 0 0 28px rgba(255,255,255,.05)!important;
+}
+.intro-content h1{color:#fff0e9!important;text-shadow:3px 3px #69408e,0 0 24px rgba(255,146,220,.5)!important}
+.intro-content h1 span,.intro-pixel-heart{color:#ff91dc!important;text-shadow:0 0 12px #ff55c9,0 0 32px #ff55c9!important}
+.intro-label,.intro-subtitle,.intro-footer{color:#a9eaff!important}
+.intro-console{border-color:rgba(255,145,220,.6)!important;background:rgba(169,234,255,.055)!important;color:#f3e7ff!important}
+#levelGate{background:rgba(7,8,30,.94)!important;backdrop-filter:blur(5px)}
+.gate-card{
+  border-color:#a9eaff!important;
+  background:linear-gradient(145deg,#15103e,#29154f)!important;
+  box-shadow:0 0 0 2px #ff91dc,0 0 25px rgba(110,182,255,.35),7px 7px 0 #100b2c!important;
+}
+.gate-kicker{color:#a9eaff!important}.gate-card h2{color:#fff0e9!important}.gate-instructions{color:#f0e3ff!important}
+.music{
+  border-color:rgba(169,234,255,.9)!important;
+  background:linear-gradient(125deg,rgba(8,10,39,.97),rgba(35,19,72,.97) 58%,rgba(67,25,80,.97))!important;
+  box-shadow:0 9px 28px rgba(0,0,0,.42),0 0 0 2px rgba(255,145,220,.18),0 0 24px rgba(120,185,255,.25),inset 0 1px rgba(255,255,255,.12)!important;
+}
+.music-art{background:linear-gradient(145deg,#7547a8,#e66cc4 55%,#4f79c9)!important;border-color:#ffb6e9!important}
+.music-progress-fill{background:linear-gradient(90deg,#a9eaff,#9a8cff,#ff76d5)!important}
+.music button#play{background:linear-gradient(145deg,#ffb9e7,#b9caff)!important}
+.pixel-party,.pixel-princess{filter:drop-shadow(0 0 8px rgba(255,126,219,.22))}
+/* Small ambient glints, with no extra timers or particle loops. */
+.panel:before{animation:borderGlimmer 7s ease-in-out infinite alternate}
+@keyframes borderGlimmer{from{opacity:.58}to{opacity:1;filter:drop-shadow(0 0 5px rgba(255,139,215,.28))}}
+.page.active .panel{animation:panelArrive .55s steps(5) both}
+@keyframes panelArrive{from{opacity:.35;transform:translateY(9px)}to{opacity:1;transform:none}}
+.page.active .eyebrow{animation:eyebrowGlow 3.8s ease-in-out infinite alternate}
+@keyframes eyebrowGlow{from{text-shadow:0 0 3px rgba(169,234,255,.2)}to{text-shadow:0 0 13px rgba(169,234,255,.75)}}
+@media(max-width:520px){
+  body:before{height:24vh;opacity:.48}
+  body:after{height:15vh;background-size:30px 20px;opacity:.35}
+  .panel{box-shadow:0 0 0 1px rgba(255,146,225,.65),0 0 14px rgba(101,174,255,.3),5px 5px 0 #100b2c,8px 8px 0 #d76acb,inset 0 0 0 2px rgba(255,255,255,.07)}
+  .note{box-shadow:0 0 0 1px rgba(255,150,225,.65),0 0 14px rgba(115,184,255,.25),5px 5px 0 #48276c}
+}
+@media(hover:none) and (pointer:coarse){
+  #sky .star:nth-child(n+13),#sky .petal:nth-child(n+9){display:none!important}
+  .panel:before{animation:none}
+  .page.active .eyebrow{animation:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .panel:before,.page.active .panel,.page.active .eyebrow{animation:none!important}
+}
+
+
+/* FINAL PAGE MESSAGES: reveal only after the gift is opened */
+#p6 .gift-reveal{display:none;width:100%;max-width:590px;margin:8px auto 0}
+#p6 .gift-reveal.show{display:block;animation:giftMessageReveal .85s cubic-bezier(.16,1,.3,1) both}
+#p6 .gift-reveal .hidden-note{margin:0 auto 20px}
+@keyframes giftMessageReveal{
+  0%{opacity:0;transform:translateY(22px) scale(.97);filter:blur(5px)}
+  65%{opacity:1;filter:blur(0)}
+  100%{opacity:1;transform:none;filter:blur(0)}
+}
+
+
+/* PAGE PANEL BACKGROUND UPGRADE — enchanted pixel-night atmosphere only. */
+.panel{
+  background-color:#100d31!important;
+  background-image:
+    radial-gradient(ellipse at 50% 4%,rgba(166,91,255,.34) 0%,transparent 42%),
+    radial-gradient(ellipse at 5% 54%,rgba(63,143,255,.22) 0%,transparent 34%),
+    radial-gradient(ellipse at 96% 72%,rgba(255,83,199,.20) 0%,transparent 33%),
+    radial-gradient(ellipse at 50% 110%,rgba(69,49,164,.34) 0%,transparent 48%),
+    linear-gradient(90deg,rgba(145,116,255,.055) 1px,transparent 1px),
+    linear-gradient(rgba(145,116,255,.045) 1px,transparent 1px),
+    linear-gradient(155deg,#17113f 0%,#100d31 48%,#1a1041 100%)!important;
+  background-size:auto,auto,auto,auto,24px 24px,24px 24px,auto!important;
+  background-position:center,center,center,center,0 0,0 0,center!important;
+}
+/* Give the six page panels subtle alternating magical color glows, without changing layout. */
+#p2 .panel{background-image:radial-gradient(ellipse at 12% 15%,rgba(69,151,255,.28),transparent 42%),radial-gradient(ellipse at 88% 85%,rgba(255,91,200,.18),transparent 40%),linear-gradient(145deg,#15123c,#100d31 58%,#1a1041)!important}
+#p3 .panel{background-image:radial-gradient(ellipse at 82% 12%,rgba(255,111,207,.24),transparent 42%),radial-gradient(ellipse at 12% 90%,rgba(111,139,255,.22),transparent 42%),linear-gradient(145deg,#19103e,#100d31 58%,#21113e)!important}
+#p4 .panel{background-image:radial-gradient(ellipse at 50% 0%,rgba(173,111,255,.30),transparent 44%),radial-gradient(ellipse at 8% 78%,rgba(72,155,255,.18),transparent 38%),linear-gradient(145deg,#17103d,#100d31 58%,#1a123f)!important}
+#p5 .panel{background-image:radial-gradient(ellipse at 10% 18%,rgba(70,159,255,.25),transparent 40%),radial-gradient(ellipse at 92% 78%,rgba(255,83,199,.23),transparent 40%),linear-gradient(145deg,#12143d,#100d31 56%,#21113e)!important}
+#p6 .panel{background-image:radial-gradient(ellipse at 50% 8%,rgba(255,100,211,.30),transparent 40%),radial-gradient(ellipse at 12% 88%,rgba(92,145,255,.24),transparent 40%),radial-gradient(ellipse at 90% 88%,rgba(166,91,255,.24),transparent 40%),linear-gradient(145deg,#1c103e,#100d31 58%,#21113e)!important}
+
+/* SIDE-ONLY PIXEL CASTLE BACKDROP — keeps the center calm behind the pages */
+html{
+  min-height:100%;
+  background-color:#080b24!important;
+  background-image:
+    radial-gradient(circle,rgba(222,222,255,.72) 1px,transparent 1.8px),
+    radial-gradient(circle,rgba(134,218,255,.6) 1px,transparent 1.8px),
+    radial-gradient(circle,rgba(255,145,220,.52) 1px,transparent 1.8px),
+    linear-gradient(90deg,rgba(7,10,30,.05) 0%,rgba(8,11,33,.94) 20%,rgba(8,11,33,.97) 50%,rgba(8,11,33,.94) 80%,rgba(7,10,30,.05) 100%),
+    url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDEwMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89InhNaWRZTWlkIHNsaWNlIj48ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJzdG9uZSIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjNTU1MDhlIi8+PHN0b3Agb2Zmc2V0PSIuNDIiIHN0b3AtY29sb3I9IiMyODI2NTMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxMTE1MmYiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InJvb2YiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmYjRkZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzhjNWJjNCIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iYmx1ZVJvb2YiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2E4ZThmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzUyNjhiNiIvPjwvbGluZWFyR3JhZGllbnQ+CjxmaWx0ZXIgaWQ9Imdsb3ciPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjkiLz48L2ZpbHRlcj4KPC9kZWZzPjxlbGxpcHNlIGN4PSIxMTAiIGN5PSI1MzAiIHJ4PSIyMjAiIHJ5PSIzOTAiIGZpbGw9IiM2YjkxZmYiIG9wYWNpdHk9Ii4xMyIgZmlsdGVyPSJ1cmwoI2dsb3cpIi8+PGVsbGlwc2UgY3g9IjE0OTAiIGN5PSI1MTAiIHJ4PSIyMzAiIHJ5PSIzOTAiIGZpbGw9IiNmZjgyZDAiIG9wYWNpdHk9Ii4xMyIgZmlsdGVyPSJ1cmwoI2dsb3cpIi8+PHJlY3QgeD0iMCIgeT0iNDU1IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjU0NSIgZmlsbD0idXJsKCNzdG9uZSkiIG9wYWNpdHk9IjAuOTgiLz48cmVjdCB4PSIyNCIgeT0iMzg1IiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjYxNSIgZmlsbD0idXJsKCNzdG9uZSkiIG9wYWNpdHk9IjEiIHN0cm9rZT0iIzgyNzZiZCIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHJlY3QgeD0iMTc0IiB5PSIzMTUiIHdpZHRoPSIxMTIiIGhlaWdodD0iNjg1IiBmaWxsPSJ1cmwoI3N0b25lKSIgb3BhY2l0eT0iMSIgc3Ryb2tlPSIjOGI4MGM0IiBzdHJva2Utd2lkdGg9IjQiLz48cmVjdCB4PSIxOCIgeT0iMzYwIiB3aWR0aD0iMjgiIGhlaWdodD0iMzgiIGZpbGw9IiM3NzcwYWEiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSI1NSIgeT0iMzYwIiB3aWR0aD0iMjgiIGhlaWdodD0iMzgiIGZpbGw9IiM3NzcwYWEiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSI5MiIgeT0iMzYwIiB3aWR0aD0iMjgiIGhlaWdodD0iMzgiIGZpbGw9IiM3NzcwYWEiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSIxNjkiIHk9IjI5MCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjM4IiBmaWxsPSIjNzc3MGFhIiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMjA3IiB5PSIyOTAiIHdpZHRoPSIyOCIgaGVpZ2h0PSIzOCIgZmlsbD0iIzc3NzBhYSIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjI0NSIgeT0iMjkwIiB3aWR0aD0iMjgiIGhlaWdodD0iMzgiIGZpbGw9IiM3NzcwYWEiIG9wYWNpdHk9IjEiLz48cG9seWdvbiBwb2ludHM9IjEwLDM5MCA3NiwyNjUgMTQyLDM5MCIgZmlsbD0idXJsKCNyb29mKSIgb3BhY2l0eT0iMSIvPjxwb2x5Z29uIHBvaW50cz0iMTU4LDMyMiAyMzAsMTc4IDMwMiwzMjIiIGZpbGw9InVybCgjYmx1ZVJvb2YpIiBvcGFjaXR5PSIxIi8+PHBvbHlnb24gcG9pbnRzPSIyNSwzODUgNzYsMjg1IDEyNywzODUiIGZpbGw9IiMzNTJkNjgiIG9wYWNpdHk9IjAuNjUiLz48cG9seWdvbiBwb2ludHM9IjE3NCwzMTYgMjMwLDIwNCAyODYsMzE2IiBmaWxsPSIjMzUyZDY4IiBvcGFjaXR5PSIwLjU1Ii8+PHJlY3QgeD0iNzMiIHk9IjIzNSIgd2lkdGg9IjYiIGhlaWdodD0iNDAiIGZpbGw9IiNmZmU1YTgiIG9wYWNpdHk9IjEiLz48cG9seWdvbiBwb2ludHM9Ijc5LDIzNyAxMTgsMjUwIDc5LDI2MyIgZmlsbD0iI2ZmOGZjOSIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjIyNyIgeT0iMTQ4IiB3aWR0aD0iNiIgaGVpZ2h0PSI0MiIgZmlsbD0iI2ZmZTVhOCIgb3BhY2l0eT0iMSIvPjxwb2x5Z29uIHBvaW50cz0iMjMzLDE1MSAyNzEsMTY1IDIzMywxNzgiIGZpbGw9IiM4ZmUyZmYiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSIzMiIgeT0iNDIwIiB3aWR0aD0iODgiIGhlaWdodD0iOSIgZmlsbD0iI2FhYTBkYiIgb3BhY2l0eT0iMC4zNSIvPjxyZWN0IHg9IjE4NCIgeT0iMzUyIiB3aWR0aD0iOTIiIGhlaWdodD0iOSIgZmlsbD0iI2I5YTdlOCIgb3BhY2l0eT0iMC4zMiIvPjxyZWN0IHg9IjAiIHk9IjUwMCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI1IiBmaWxsPSIjNzQ3MmE3IiBvcGFjaXR5PSIwLjM2Ii8+PHJlY3QgeD0iMCIgeT0iNTg1IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjUiIGZpbGw9IiM3NDcyYTciIG9wYWNpdHk9IjAuMzYiLz48cmVjdCB4PSIwIiB5PSI2NzAiIHdpZHRoPSIzMDAiIGhlaWdodD0iNSIgZmlsbD0iIzc0NzJhNyIgb3BhY2l0eT0iMC4zNiIvPjxyZWN0IHg9IjAiIHk9Ijc1NSIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI1IiBmaWxsPSIjNzQ3MmE3IiBvcGFjaXR5PSIwLjM2Ii8+PHJlY3QgeD0iMCIgeT0iODQwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjUiIGZpbGw9IiM3NDcyYTciIG9wYWNpdHk9IjAuMzYiLz48cmVjdCB4PSIwIiB5PSI5MjUiIHdpZHRoPSIzMDAiIGhlaWdodD0iNSIgZmlsbD0iIzc0NzJhNyIgb3BhY2l0eT0iMC4zNiIvPjxyZWN0IHg9IjQ1IiB5PSI0MzciIHdpZHRoPSIzNiIgaGVpZ2h0PSI2NiIgZmlsbD0iIzhkZTVmZiIgb3BhY2l0eT0iMC4xNSIvPjxyZWN0IHg9IjU0IiB5PSI0NDUiIHdpZHRoPSIxOCIgaGVpZ2h0PSI0MiIgZmlsbD0iIzE3MTkzNiIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjU4IiB5PSI0NTAiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMiIgZmlsbD0iIzhkZTVmZiIgb3BhY2l0eT0iMC45NSIvPjxyZWN0IHg9IjUwIiB5PSI0NjIiIHdpZHRoPSIyNiIgaGVpZ2h0PSI1IiBmaWxsPSIjZjhlN2ZmIiBvcGFjaXR5PSIwLjc1Ii8+PHJlY3QgeD0iNjEiIHk9IjQzOCIgd2lkdGg9IjQiIGhlaWdodD0iNTYiIGZpbGw9IiNmZmYwYzYiIG9wYWNpdHk9IjAuOCIvPjxyZWN0IHg9IjE5NiIgeT0iMzcyIiB3aWR0aD0iMzYiIGhlaWdodD0iNjYiIGZpbGw9IiNmZmFjZDkiIG9wYWNpdHk9IjAuMTUiLz48cmVjdCB4PSIyMDUiIHk9IjM4MCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjQyIiBmaWxsPSIjMTcxOTM2IiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMjA5IiB5PSIzODUiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMiIgZmlsbD0iI2ZmYWNkOSIgb3BhY2l0eT0iMC45NSIvPjxyZWN0IHg9IjIwMSIgeT0iMzk3IiB3aWR0aD0iMjYiIGhlaWdodD0iNSIgZmlsbD0iI2Y4ZTdmZiIgb3BhY2l0eT0iMC43NSIvPjxyZWN0IHg9IjIxMiIgeT0iMzczIiB3aWR0aD0iNCIgaGVpZ2h0PSI1NiIgZmlsbD0iI2ZmZjBjNiIgb3BhY2l0eT0iMC44Ii8+PHJlY3QgeD0iNDUiIHk9IjU5MiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjY2IiBmaWxsPSIjZmZhY2Q5IiBvcGFjaXR5PSIwLjE1Ii8+PHJlY3QgeD0iNTQiIHk9IjYwMCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjQyIiBmaWxsPSIjMTcxOTM2IiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iNTgiIHk9IjYwNSIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMyIiBmaWxsPSIjZmZhY2Q5IiBvcGFjaXR5PSIwLjk1Ii8+PHJlY3QgeD0iNTAiIHk9IjYxNyIgd2lkdGg9IjI2IiBoZWlnaHQ9IjUiIGZpbGw9IiNmOGU3ZmYiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSI2MSIgeT0iNTkzIiB3aWR0aD0iNCIgaGVpZ2h0PSI1NiIgZmlsbD0iI2ZmZjBjNiIgb3BhY2l0eT0iMC44Ii8+PHJlY3QgeD0iMTk2IiB5PSI1NTIiIHdpZHRoPSIzNiIgaGVpZ2h0PSI2NiIgZmlsbD0iIzljZWFmZiIgb3BhY2l0eT0iMC4xNSIvPjxyZWN0IHg9IjIwNSIgeT0iNTYwIiB3aWR0aD0iMTgiIGhlaWdodD0iNDIiIGZpbGw9IiMxNzE5MzYiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSIyMDkiIHk9IjU2NSIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMyIiBmaWxsPSIjOWNlYWZmIiBvcGFjaXR5PSIwLjk1Ii8+PHJlY3QgeD0iMjAxIiB5PSI1NzciIHdpZHRoPSIyNiIgaGVpZ2h0PSI1IiBmaWxsPSIjZjhlN2ZmIiBvcGFjaXR5PSIwLjc1Ii8+PHJlY3QgeD0iMjEyIiB5PSI1NTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjU2IiBmaWxsPSIjZmZmMGM2IiBvcGFjaXR5PSIwLjgiLz48cmVjdCB4PSI0NSIgeT0iNzUyIiB3aWR0aD0iMzYiIGhlaWdodD0iNjYiIGZpbGw9IiNhNmU5ZmYiIG9wYWNpdHk9IjAuMTUiLz48cmVjdCB4PSI1NCIgeT0iNzYwIiB3aWR0aD0iMTgiIGhlaWdodD0iNDIiIGZpbGw9IiMxNzE5MzYiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSI1OCIgeT0iNzY1IiB3aWR0aD0iMTAiIGhlaWdodD0iMzIiIGZpbGw9IiNhNmU5ZmYiIG9wYWNpdHk9IjAuOTUiLz48cmVjdCB4PSI1MCIgeT0iNzc3IiB3aWR0aD0iMjYiIGhlaWdodD0iNSIgZmlsbD0iI2Y4ZTdmZiIgb3BhY2l0eT0iMC43NSIvPjxyZWN0IHg9IjYxIiB5PSI3NTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjU2IiBmaWxsPSIjZmZmMGM2IiBvcGFjaXR5PSIwLjgiLz48cmVjdCB4PSIxOTYiIHk9IjcyNyIgd2lkdGg9IjM2IiBoZWlnaHQ9IjY2IiBmaWxsPSIjZmZkOTkxIiBvcGFjaXR5PSIwLjE1Ii8+PHJlY3QgeD0iMjA1IiB5PSI3MzUiIHdpZHRoPSIxOCIgaGVpZ2h0PSI0MiIgZmlsbD0iIzE3MTkzNiIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjIwOSIgeT0iNzQwIiB3aWR0aD0iMTAiIGhlaWdodD0iMzIiIGZpbGw9IiNmZmQ5OTEiIG9wYWNpdHk9IjAuOTUiLz48cmVjdCB4PSIyMDEiIHk9Ijc1MiIgd2lkdGg9IjI2IiBoZWlnaHQ9IjUiIGZpbGw9IiNmOGU3ZmYiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSIyMTIiIHk9IjcyOCIgd2lkdGg9IjQiIGhlaWdodD0iNTYiIGZpbGw9IiNmZmYwYzYiIG9wYWNpdHk9IjAuOCIvPjxyZWN0IHg9Ijk1IiB5PSI3OTUiIHdpZHRoPSI5MiIgaGVpZ2h0PSIyMDUiIGZpbGw9IiMwOTBmMmIiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSI4MyIgeT0iNzgwIiB3aWR0aD0iMTE2IiBoZWlnaHQ9IjIyIiBmaWxsPSIjOGQ4M2JmIiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMTA1IiB5PSI4MTAiIHdpZHRoPSI3MiIgaGVpZ2h0PSIxOTAiIGZpbGw9IiMyNDFiNDUiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSIxMTYiIHk9IjgzMCIgd2lkdGg9IjUwIiBoZWlnaHQ9IjE3MCIgZmlsbD0iIzExMTMyZiIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjExOSIgeT0iODMyIiB3aWR0aD0iNSIgaGVpZ2h0PSIxNjgiIGZpbGw9IiNmNmI3ZGMiIG9wYWNpdHk9IjAuNDUiLz48cmVjdCB4PSIxNDMiIHk9Ijg2MCIgd2lkdGg9IjUiIGhlaWdodD0iMTQwIiBmaWxsPSIjOGZlNmZmIiBvcGFjaXR5PSIwLjU1Ii8+PHJlY3QgeD0iMCIgeT0iNDQ1IiB3aWR0aD0iMjciIGhlaWdodD0iMjQiIGZpbGw9IiM4MTc4YjUiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSI0NCIgeT0iNDQ1IiB3aWR0aD0iMjciIGhlaWdodD0iMjQiIGZpbGw9IiM4MTc4YjUiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSI4OCIgeT0iNDQ1IiB3aWR0aD0iMjciIGhlaWdodD0iMjQiIGZpbGw9IiM4MTc4YjUiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSIxMzIiIHk9IjQ0NSIgd2lkdGg9IjI3IiBoZWlnaHQ9IjI0IiBmaWxsPSIjODE3OGI1IiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMTc2IiB5PSI0NDUiIHdpZHRoPSIyNyIgaGVpZ2h0PSIyNCIgZmlsbD0iIzgxNzhiNSIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjIyMCIgeT0iNDQ1IiB3aWR0aD0iMjciIGhlaWdodD0iMjQiIGZpbGw9IiM4MTc4YjUiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSIyNjQiIHk9IjQ0NSIgd2lkdGg9IjI3IiBoZWlnaHQ9IjI0IiBmaWxsPSIjODE3OGI1IiBvcGFjaXR5PSIxIi8+PHBvbHlnb24gcG9pbnRzPSIyMCw0ODAgNDgsNDgwIDQ4LDU2MCAzNCw1ODAgMjAsNTYwIiBmaWxsPSIjZmY5ZWQ0IiBvcGFjaXR5PSIwLjkiLz48cG9seWdvbiBwb2ludHM9IjI1Miw0ODAgMjc4LDQ4MCAyNzgsNTYwIDI2NSw1ODAgMjUyLDU2MCIgZmlsbD0iIzhjZTRmZiIgb3BhY2l0eT0iMC45Ii8+PHJlY3QgeD0iOCIgeT0iNjIwIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIGZpbGw9IiM1NWJkYTgiIG9wYWNpdHk9IjAuNzgiLz48cmVjdCB4PSIxNyIgeT0iNjMwIiB3aWR0aD0iMTMiIGhlaWdodD0iOCIgZmlsbD0iIzZmZDBhZCIgb3BhY2l0eT0iMC44Ii8+PHJlY3QgeD0iMjIiIHk9IjY1NSIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0IiBmaWxsPSIjNTViZGE4IiBvcGFjaXR5PSIwLjc4Ii8+PHJlY3QgeD0iMzEiIHk9IjY2NSIgd2lkdGg9IjEzIiBoZWlnaHQ9IjgiIGZpbGw9IiM2ZmQwYWQiIG9wYWNpdHk9IjAuOCIvPjxyZWN0IHg9IjgiIHk9IjY5MCIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0IiBmaWxsPSIjNTViZGE4IiBvcGFjaXR5PSIwLjc4Ii8+PHJlY3QgeD0iMTciIHk9IjcwMCIgd2lkdGg9IjEzIiBoZWlnaHQ9IjgiIGZpbGw9IiM2ZmQwYWQiIG9wYWNpdHk9IjAuOCIvPjxyZWN0IHg9IjM1IiB5PSI3MjUiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgZmlsbD0iIzU1YmRhOCIgb3BhY2l0eT0iMC43OCIvPjxyZWN0IHg9IjQ0IiB5PSI3MzUiIHdpZHRoPSIxMyIgaGVpZ2h0PSI4IiBmaWxsPSIjNmZkMGFkIiBvcGFjaXR5PSIwLjgiLz48cmVjdCB4PSIxOCIgeT0iNzYwIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIGZpbGw9IiM1NWJkYTgiIG9wYWNpdHk9IjAuNzgiLz48cmVjdCB4PSIyNyIgeT0iNzcwIiB3aWR0aD0iMTMiIGhlaWdodD0iOCIgZmlsbD0iIzZmZDBhZCIgb3BhY2l0eT0iMC44Ii8+PHJlY3QgeD0iNDQiIHk9Ijc5MCIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0IiBmaWxsPSIjNTViZGE4IiBvcGFjaXR5PSIwLjc4Ii8+PHJlY3QgeD0iNTMiIHk9IjgwMCIgd2lkdGg9IjEzIiBoZWlnaHQ9IjgiIGZpbGw9IiM2ZmQwYWQiIG9wYWNpdHk9IjAuOCIvPjxyZWN0IHg9IjE1IiB5PSI4MzAiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgZmlsbD0iIzU1YmRhOCIgb3BhY2l0eT0iMC43OCIvPjxyZWN0IHg9IjI0IiB5PSI4NDAiIHdpZHRoPSIxMyIgaGVpZ2h0PSI4IiBmaWxsPSIjNmZkMGFkIiBvcGFjaXR5PSIwLjgiLz48cmVjdCB4PSIxMzAwIiB5PSI0NTUiIHdpZHRoPSIzMDAiIGhlaWdodD0iNTQ1IiBmaWxsPSJ1cmwoI3N0b25lKSIgb3BhY2l0eT0iMC45OCIvPjxyZWN0IHg9IjE0NzIiIHk9IjM4NSIgd2lkdGg9IjEwNCIgaGVpZ2h0PSI2MTUiIGZpbGw9InVybCgjc3RvbmUpIiBvcGFjaXR5PSIxIiBzdHJva2U9IiM4Mjc2YmQiIHN0cm9rZS13aWR0aD0iNCIvPjxyZWN0IHg9IjEzMTQiIHk9IjMxNSIgd2lkdGg9IjExMiIgaGVpZ2h0PSI2ODUiIGZpbGw9InVybCgjc3RvbmUpIiBvcGFjaXR5PSIxIiBzdHJva2U9IiM4YjgwYzQiIHN0cm9rZS13aWR0aD0iNCIvPjxyZWN0IHg9IjE1NTQiIHk9IjM2MCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjM4IiBmaWxsPSIjNzc3MGFhIiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMTUxNyIgeT0iMzYwIiB3aWR0aD0iMjgiIGhlaWdodD0iMzgiIGZpbGw9IiM3NzcwYWEiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSIxNDgwIiB5PSIzNjAiIHdpZHRoPSIyOCIgaGVpZ2h0PSIzOCIgZmlsbD0iIzc3NzBhYSIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjE0MDMiIHk9IjI5MCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjM4IiBmaWxsPSIjNzc3MGFhIiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMTM2NSIgeT0iMjkwIiB3aWR0aD0iMjgiIGhlaWdodD0iMzgiIGZpbGw9IiM3NzcwYWEiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSIxMzI3IiB5PSIyOTAiIHdpZHRoPSIyOCIgaGVpZ2h0PSIzOCIgZmlsbD0iIzc3NzBhYSIgb3BhY2l0eT0iMSIvPjxwb2x5Z29uIHBvaW50cz0iMTU5MCwzOTAgMTUyNCwyNjUgMTQ1OCwzOTAiIGZpbGw9InVybCgjYmx1ZVJvb2YpIiBvcGFjaXR5PSIxIi8+PHBvbHlnb24gcG9pbnRzPSIxNDQyLDMyMiAxMzcwLDE3OCAxMjk4LDMyMiIgZmlsbD0idXJsKCNyb29mKSIgb3BhY2l0eT0iMSIvPjxwb2x5Z29uIHBvaW50cz0iMTU3NSwzODUgMTUyNCwyODUgMTQ3MywzODUiIGZpbGw9IiMzNTJkNjgiIG9wYWNpdHk9IjAuNjUiLz48cG9seWdvbiBwb2ludHM9IjE0MjYsMzE2IDEzNzAsMjA0IDEzMTQsMzE2IiBmaWxsPSIjMzUyZDY4IiBvcGFjaXR5PSIwLjU1Ii8+PHJlY3QgeD0iMTUyMSIgeT0iMjM1IiB3aWR0aD0iNiIgaGVpZ2h0PSI0MCIgZmlsbD0iI2ZmZTVhOCIgb3BhY2l0eT0iMSIvPjxwb2x5Z29uIHBvaW50cz0iMTUyMSwyMzcgMTQ4MiwyNTAgMTUyMSwyNjMiIGZpbGw9IiNmZjhmYzkiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSIxMzY3IiB5PSIxNDgiIHdpZHRoPSI2IiBoZWlnaHQ9IjQyIiBmaWxsPSIjZmZlNWE4IiBvcGFjaXR5PSIxIi8+PHBvbHlnb24gcG9pbnRzPSIxMzY3LDE1MSAxMzI5LDE2NSAxMzY3LDE3OCIgZmlsbD0iIzhmZTJmZiIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjE0ODAiIHk9IjQyMCIgd2lkdGg9Ijg4IiBoZWlnaHQ9IjkiIGZpbGw9IiNhYWEwZGIiIG9wYWNpdHk9IjAuMzUiLz48cmVjdCB4PSIxMzI0IiB5PSIzNTIiIHdpZHRoPSI5MiIgaGVpZ2h0PSI5IiBmaWxsPSIjYjlhN2U4IiBvcGFjaXR5PSIwLjMyIi8+PHJlY3QgeD0iMTMwMCIgeT0iNTAwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjUiIGZpbGw9IiM3NDcyYTciIG9wYWNpdHk9IjAuMzYiLz48cmVjdCB4PSIxMzAwIiB5PSI1ODUiIHdpZHRoPSIzMDAiIGhlaWdodD0iNSIgZmlsbD0iIzc0NzJhNyIgb3BhY2l0eT0iMC4zNiIvPjxyZWN0IHg9IjEzMDAiIHk9IjY3MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI1IiBmaWxsPSIjNzQ3MmE3IiBvcGFjaXR5PSIwLjM2Ii8+PHJlY3QgeD0iMTMwMCIgeT0iNzU1IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjUiIGZpbGw9IiM3NDcyYTciIG9wYWNpdHk9IjAuMzYiLz48cmVjdCB4PSIxMzAwIiB5PSI4NDAiIHdpZHRoPSIzMDAiIGhlaWdodD0iNSIgZmlsbD0iIzc0NzJhNyIgb3BhY2l0eT0iMC4zNiIvPjxyZWN0IHg9IjEzMDAiIHk9IjkyNSIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI1IiBmaWxsPSIjNzQ3MmE3IiBvcGFjaXR5PSIwLjM2Ii8+PHJlY3QgeD0iMTUxOSIgeT0iNDM3IiB3aWR0aD0iMzYiIGhlaWdodD0iNjYiIGZpbGw9IiM4ZGU1ZmYiIG9wYWNpdHk9IjAuMTUiLz48cmVjdCB4PSIxNTI4IiB5PSI0NDUiIHdpZHRoPSIxOCIgaGVpZ2h0PSI0MiIgZmlsbD0iIzE3MTkzNiIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjE1MzIiIHk9IjQ1MCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMyIiBmaWxsPSIjOGRlNWZmIiBvcGFjaXR5PSIwLjk1Ii8+PHJlY3QgeD0iMTUyNCIgeT0iNDYyIiB3aWR0aD0iMjYiIGhlaWdodD0iNSIgZmlsbD0iI2Y4ZTdmZiIgb3BhY2l0eT0iMC43NSIvPjxyZWN0IHg9IjE1MzUiIHk9IjQzOCIgd2lkdGg9IjQiIGhlaWdodD0iNTYiIGZpbGw9IiNmZmYwYzYiIG9wYWNpdHk9IjAuOCIvPjxyZWN0IHg9IjEzNjgiIHk9IjM3MiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjY2IiBmaWxsPSIjZmZhY2Q5IiBvcGFjaXR5PSIwLjE1Ii8+PHJlY3QgeD0iMTM3NyIgeT0iMzgwIiB3aWR0aD0iMTgiIGhlaWdodD0iNDIiIGZpbGw9IiMxNzE5MzYiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSIxMzgxIiB5PSIzODUiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMiIgZmlsbD0iI2ZmYWNkOSIgb3BhY2l0eT0iMC45NSIvPjxyZWN0IHg9IjEzNzMiIHk9IjM5NyIgd2lkdGg9IjI2IiBoZWlnaHQ9IjUiIGZpbGw9IiNmOGU3ZmYiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSIxMzg0IiB5PSIzNzMiIHdpZHRoPSI0IiBoZWlnaHQ9IjU2IiBmaWxsPSIjZmZmMGM2IiBvcGFjaXR5PSIwLjgiLz48cmVjdCB4PSIxNTE5IiB5PSI1OTIiIHdpZHRoPSIzNiIgaGVpZ2h0PSI2NiIgZmlsbD0iI2ZmYWNkOSIgb3BhY2l0eT0iMC4xNSIvPjxyZWN0IHg9IjE1MjgiIHk9IjYwMCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjQyIiBmaWxsPSIjMTcxOTM2IiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMTUzMiIgeT0iNjA1IiB3aWR0aD0iMTAiIGhlaWdodD0iMzIiIGZpbGw9IiNmZmFjZDkiIG9wYWNpdHk9IjAuOTUiLz48cmVjdCB4PSIxNTI0IiB5PSI2MTciIHdpZHRoPSIyNiIgaGVpZ2h0PSI1IiBmaWxsPSIjZjhlN2ZmIiBvcGFjaXR5PSIwLjc1Ii8+PHJlY3QgeD0iMTUzNSIgeT0iNTkzIiB3aWR0aD0iNCIgaGVpZ2h0PSI1NiIgZmlsbD0iI2ZmZjBjNiIgb3BhY2l0eT0iMC44Ii8+PHJlY3QgeD0iMTM2OCIgeT0iNTUyIiB3aWR0aD0iMzYiIGhlaWdodD0iNjYiIGZpbGw9IiM5Y2VhZmYiIG9wYWNpdHk9IjAuMTUiLz48cmVjdCB4PSIxMzc3IiB5PSI1NjAiIHdpZHRoPSIxOCIgaGVpZ2h0PSI0MiIgZmlsbD0iIzE3MTkzNiIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjEzODEiIHk9IjU2NSIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMyIiBmaWxsPSIjOWNlYWZmIiBvcGFjaXR5PSIwLjk1Ii8+PHJlY3QgeD0iMTM3MyIgeT0iNTc3IiB3aWR0aD0iMjYiIGhlaWdodD0iNSIgZmlsbD0iI2Y4ZTdmZiIgb3BhY2l0eT0iMC43NSIvPjxyZWN0IHg9IjEzODQiIHk9IjU1MyIgd2lkdGg9IjQiIGhlaWdodD0iNTYiIGZpbGw9IiNmZmYwYzYiIG9wYWNpdHk9IjAuOCIvPjxyZWN0IHg9IjE1MTkiIHk9Ijc1MiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjY2IiBmaWxsPSIjYTZlOWZmIiBvcGFjaXR5PSIwLjE1Ii8+PHJlY3QgeD0iMTUyOCIgeT0iNzYwIiB3aWR0aD0iMTgiIGhlaWdodD0iNDIiIGZpbGw9IiMxNzE5MzYiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSIxNTMyIiB5PSI3NjUiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMiIgZmlsbD0iI2E2ZTlmZiIgb3BhY2l0eT0iMC45NSIvPjxyZWN0IHg9IjE1MjQiIHk9Ijc3NyIgd2lkdGg9IjI2IiBoZWlnaHQ9IjUiIGZpbGw9IiNmOGU3ZmYiIG9wYWNpdHk9IjAuNzUiLz48cmVjdCB4PSIxNTM1IiB5PSI3NTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjU2IiBmaWxsPSIjZmZmMGM2IiBvcGFjaXR5PSIwLjgiLz48cmVjdCB4PSIxMzY4IiB5PSI3MjciIHdpZHRoPSIzNiIgaGVpZ2h0PSI2NiIgZmlsbD0iI2ZmZDk5MSIgb3BhY2l0eT0iMC4xNSIvPjxyZWN0IHg9IjEzNzciIHk9IjczNSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjQyIiBmaWxsPSIjMTcxOTM2IiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMTM4MSIgeT0iNzQwIiB3aWR0aD0iMTAiIGhlaWdodD0iMzIiIGZpbGw9IiNmZmQ5OTEiIG9wYWNpdHk9IjAuOTUiLz48cmVjdCB4PSIxMzczIiB5PSI3NTIiIHdpZHRoPSIyNiIgaGVpZ2h0PSI1IiBmaWxsPSIjZjhlN2ZmIiBvcGFjaXR5PSIwLjc1Ii8+PHJlY3QgeD0iMTM4NCIgeT0iNzI4IiB3aWR0aD0iNCIgaGVpZ2h0PSI1NiIgZmlsbD0iI2ZmZjBjNiIgb3BhY2l0eT0iMC44Ii8+PHJlY3QgeD0iMTQxMyIgeT0iNzk1IiB3aWR0aD0iOTIiIGhlaWdodD0iMjA1IiBmaWxsPSIjMDkwZjJiIiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMTQwMSIgeT0iNzgwIiB3aWR0aD0iMTE2IiBoZWlnaHQ9IjIyIiBmaWxsPSIjOGQ4M2JmIiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMTQyMyIgeT0iODEwIiB3aWR0aD0iNzIiIGhlaWdodD0iMTkwIiBmaWxsPSIjMjQxYjQ1IiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMTQzNCIgeT0iODMwIiB3aWR0aD0iNTAiIGhlaWdodD0iMTcwIiBmaWxsPSIjMTExMzJmIiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMTQ3NiIgeT0iODMyIiB3aWR0aD0iNSIgaGVpZ2h0PSIxNjgiIGZpbGw9IiNmNmI3ZGMiIG9wYWNpdHk9IjAuNDUiLz48cmVjdCB4PSIxNDUyIiB5PSI4NjAiIHdpZHRoPSI1IiBoZWlnaHQ9IjE0MCIgZmlsbD0iIzhmZTZmZiIgb3BhY2l0eT0iMC41NSIvPjxyZWN0IHg9IjE1NzMiIHk9IjQ0NSIgd2lkdGg9IjI3IiBoZWlnaHQ9IjI0IiBmaWxsPSIjODE3OGI1IiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMTUyOSIgeT0iNDQ1IiB3aWR0aD0iMjciIGhlaWdodD0iMjQiIGZpbGw9IiM4MTc4YjUiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSIxNDg1IiB5PSI0NDUiIHdpZHRoPSIyNyIgaGVpZ2h0PSIyNCIgZmlsbD0iIzgxNzhiNSIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjE0NDEiIHk9IjQ0NSIgd2lkdGg9IjI3IiBoZWlnaHQ9IjI0IiBmaWxsPSIjODE3OGI1IiBvcGFjaXR5PSIxIi8+PHJlY3QgeD0iMTM5NyIgeT0iNDQ1IiB3aWR0aD0iMjciIGhlaWdodD0iMjQiIGZpbGw9IiM4MTc4YjUiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSIxMzUzIiB5PSI0NDUiIHdpZHRoPSIyNyIgaGVpZ2h0PSIyNCIgZmlsbD0iIzgxNzhiNSIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjEzMDkiIHk9IjQ0NSIgd2lkdGg9IjI3IiBoZWlnaHQ9IjI0IiBmaWxsPSIjODE3OGI1IiBvcGFjaXR5PSIxIi8+PHBvbHlnb24gcG9pbnRzPSIxNTgwLDQ4MCAxNTUyLDQ4MCAxNTUyLDU2MCAxNTY2LDU4MCAxNTgwLDU2MCIgZmlsbD0iI2ZmOWVkNCIgb3BhY2l0eT0iMC45Ii8+PHBvbHlnb24gcG9pbnRzPSIxMzQ4LDQ4MCAxMzIyLDQ4MCAxMzIyLDU2MCAxMzM1LDU4MCAxMzQ4LDU2MCIgZmlsbD0iIzhjZTRmZiIgb3BhY2l0eT0iMC45Ii8+PHJlY3QgeD0iMTU3OCIgeT0iNjIwIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIGZpbGw9IiM1NWJkYTgiIG9wYWNpdHk9IjAuNzgiLz48cmVjdCB4PSIxNTcwIiB5PSI2MzAiIHdpZHRoPSIxMyIgaGVpZ2h0PSI4IiBmaWxsPSIjNmZkMGFkIiBvcGFjaXR5PSIwLjgiLz48cmVjdCB4PSIxNTY0IiB5PSI2NTUiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgZmlsbD0iIzU1YmRhOCIgb3BhY2l0eT0iMC43OCIvPjxyZWN0IHg9IjE1NTYiIHk9IjY2NSIgd2lkdGg9IjEzIiBoZWlnaHQ9IjgiIGZpbGw9IiM2ZmQwYWQiIG9wYWNpdHk9IjAuOCIvPjxyZWN0IHg9IjE1NzgiIHk9IjY5MCIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0IiBmaWxsPSIjNTViZGE4IiBvcGFjaXR5PSIwLjc4Ii8+PHJlY3QgeD0iMTU3MCIgeT0iNzAwIiB3aWR0aD0iMTMiIGhlaWdodD0iOCIgZmlsbD0iIzZmZDBhZCIgb3BhY2l0eT0iMC44Ii8+PHJlY3QgeD0iMTU1MSIgeT0iNzI1IiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIGZpbGw9IiM1NWJkYTgiIG9wYWNpdHk9IjAuNzgiLz48cmVjdCB4PSIxNTQzIiB5PSI3MzUiIHdpZHRoPSIxMyIgaGVpZ2h0PSI4IiBmaWxsPSIjNmZkMGFkIiBvcGFjaXR5PSIwLjgiLz48cmVjdCB4PSIxNTY4IiB5PSI3NjAiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgZmlsbD0iIzU1YmRhOCIgb3BhY2l0eT0iMC43OCIvPjxyZWN0IHg9IjE1NjAiIHk9Ijc3MCIgd2lkdGg9IjEzIiBoZWlnaHQ9IjgiIGZpbGw9IiM2ZmQwYWQiIG9wYWNpdHk9IjAuOCIvPjxyZWN0IHg9IjE1NDIiIHk9Ijc5MCIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0IiBmaWxsPSIjNTViZGE4IiBvcGFjaXR5PSIwLjc4Ii8+PHJlY3QgeD0iMTUzNCIgeT0iODAwIiB3aWR0aD0iMTMiIGhlaWdodD0iOCIgZmlsbD0iIzZmZDBhZCIgb3BhY2l0eT0iMC44Ii8+PHJlY3QgeD0iMTU3MSIgeT0iODMwIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIGZpbGw9IiM1NWJkYTgiIG9wYWNpdHk9IjAuNzgiLz48cmVjdCB4PSIxNTYzIiB5PSI4NDAiIHdpZHRoPSIxMyIgaGVpZ2h0PSI4IiBmaWxsPSIjNmZkMGFkIiBvcGFjaXR5PSIwLjgiLz48cGF0aCBkPSJNMCA5MjBoMzEwdjgwSDB6TTEyOTAgOTIwaDMxMHY4MGgtMzEweiIgZmlsbD0iIzBiMTAyYiIvPjxwYXRoIGQ9Ik0wIDkyMGgzMTB2MTBIMHpNMTI5MCA5MjBoMzEwdjEwaC0zMTB6IiBmaWxsPSIjN2I2Y2IyIiBvcGFjaXR5PSIuNjUiLz48cGF0aCBkPSJNMjg1IDI0MGg4djEwaDh2OGgtOHYxMGgtOHYtMTBoLTh2LThoOHoiIGZpbGw9IiM5YmU4ZmYiIG9wYWNpdHk9Ii43OCIvPjxwYXRoIGQ9Ik0zMjAgNDAwaDh2MTBoOHY4aC04djEwaC04di0xMGgtOHYtOGg4eiIgZmlsbD0iI2ZmYjRkYyIgb3BhY2l0eT0iLjc4Ii8+PHBhdGggZD0iTTI3NSA2ODBoOHYxMGg4djhoLTh2MTBoLTh2LTEwaC04di04aDh6IiBmaWxsPSIjZmZlMzljIiBvcGFjaXR5PSIuNzgiLz48cGF0aCBkPSJNMTMxMCAzMDBoOHYxMGg4djhoLTh2MTBoLTh2LTEwaC04di04aDh6IiBmaWxsPSIjZmZiNGRjIiBvcGFjaXR5PSIuNzgiLz48cGF0aCBkPSJNMTI4MCA2NDBoOHYxMGg4djhoLTh2MTBoLTh2LTEwaC04di04aDh6IiBmaWxsPSIjOWJlOGZmIiBvcGFjaXR5PSIuNzgiLz48cGF0aCBkPSJNMTMyNSA4MDBoOHYxMGg4djhoLTh2MTBoLTh2LTEwaC04di04aDh6IiBmaWxsPSIjZmZlMzljIiBvcGFjaXR5PSIuNzgiLz48L3N2Zz4="),
+    linear-gradient(180deg,#080b24 0%,#11143a 52%,#080d29 100%)!important;
+  background-size:151px 137px,211px 173px,257px 197px,100% 100%,100% 100%,cover!important;
+  background-position:13px 17px,81px 49px,39px 101px,center,center,center!important;
+  background-attachment:fixed,fixed,fixed,fixed,fixed,fixed!important;
+  background-repeat:repeat,repeat,repeat,no-repeat,no-repeat,no-repeat!important;
+}
+body{background:transparent!important;background-attachment:initial!important}
+body:before,body:after{position:fixed!important;pointer-events:none!important}
+@media(max-width:700px){
+ html{background-size:137px 127px,193px 157px,241px 181px,100% 100%,auto 100%,cover!important;background-attachment:fixed!important}
+}
+
+
+
+
+/* ROYAL CASTLE FRAME — coordinated with the side castle backdrop */
+.panel{
+  border:5px solid #b99bd8 !important;
+  border-image:linear-gradient(135deg,#f5d9a0 0%,#d7b7ed 24%,#f4b9d5 52%,#a8c9f2 78%,#f5d9a0 100%) 1 !important;
+  border-radius:0 !important;
+  outline:2px solid rgba(245,217,160,.78);
+  outline-offset:4px;
+  box-shadow:
+    0 0 0 7px rgba(30,20,48,.92),
+    0 0 0 10px rgba(184,151,215,.58),
+    0 0 24px rgba(197,157,235,.24),
+    0 0 38px rgba(255,185,213,.13),
+    inset 0 0 0 4px rgba(245,217,160,.12),
+    inset 0 0 34px rgba(117,71,255,.08) !important;
+}
+.panel:before{
+  inset:13px !important;
+  border:2px solid rgba(245,217,160,.92) !important;
+  outline:1px dashed rgba(255,185,213,.78);
+  outline-offset:-7px;
+  border-radius:0 !important;
+  background:
+    linear-gradient(90deg,#f5d9a0 0 4px,transparent 4px 100%) left top/18px 18px no-repeat,
+    linear-gradient(180deg,#f5d9a0 0 4px,transparent 4px 100%) left top/18px 18px no-repeat,
+    linear-gradient(270deg,#f5d9a0 0 4px,transparent 4px 100%) right top/18px 18px no-repeat,
+    linear-gradient(180deg,#f5d9a0 0 4px,transparent 4px 100%) right top/18px 18px no-repeat,
+    linear-gradient(90deg,#f5d9a0 0 4px,transparent 4px 100%) left bottom/18px 18px no-repeat,
+    linear-gradient(0deg,#f5d9a0 0 4px,transparent 4px 100%) left bottom/18px 18px no-repeat,
+    linear-gradient(270deg,#f5d9a0 0 4px,transparent 4px 100%) right bottom/18px 18px no-repeat,
+    linear-gradient(0deg,#f5d9a0 0 4px,transparent 4px 100%) right bottom/18px 18px no-repeat;
+  pointer-events:none;
+}
+.panel:after{
+  color:#f6d99f !important;
+  text-shadow:0 0 7px rgba(245,217,160,.9),0 0 15px rgba(255,185,213,.7) !important;
+}
+@media(max-width:600px){
+  .panel{outline-offset:2px;box-shadow:0 0 0 5px rgba(30,20,48,.92),0 0 0 7px rgba(184,151,215,.5),0 0 18px rgba(197,157,235,.2),inset 0 0 0 3px rgba(245,217,160,.1)!important}
+  .panel:before{inset:9px!important;outline-offset:-6px}
+}
+
+
+
+/* ROYAL CASTLE PAGE SURFACES — rich, opaque panels that match the castle sides */
+.panel,
+#p1 .panel, #p2 .panel, #p3 .panel, #p4 .panel, #p5 .panel, #p6 .panel {
+  background-color: #100d2b !important;
+  background-image:
+    /* tiny enchanted pixel stars */
+    radial-gradient(circle, rgba(255,226,174,.78) 1px, transparent 1.8px),
+    radial-gradient(circle, rgba(169,223,255,.60) 1px, transparent 1.8px),
+    radial-gradient(circle, rgba(255,157,225,.48) 1px, transparent 1.8px),
+    /* distant castle turrets and battlements along the top edge */
+    linear-gradient(90deg, transparent 0 5%, rgba(101,77,151,.24) 5% 8%, transparent 8% 12%, rgba(101,77,151,.22) 12% 15%, transparent 15% 85%, rgba(101,77,151,.22) 85% 88%, transparent 88% 92%, rgba(101,77,151,.24) 92% 95%, transparent 95%),
+    linear-gradient(180deg, rgba(119,91,169,.24) 0 5px, transparent 5px 100%),
+    /* stained-glass light and moonlit depth */
+    radial-gradient(ellipse at 12% 22%, rgba(70,147,226,.24), transparent 34%),
+    radial-gradient(ellipse at 88% 28%, rgba(227,91,181,.20), transparent 36%),
+    radial-gradient(ellipse at 50% 0%, rgba(145,94,205,.32), transparent 48%),
+    radial-gradient(ellipse at 50% 100%, rgba(54,49,119,.42), transparent 52%),
+    linear-gradient(145deg, #211642 0%, #15102f 43%, #201238 72%, #100d2b 100%) !important;
+  background-size: 137px 127px, 193px 157px, 241px 181px, 100% 100%, 100% 100%, auto, auto, auto, auto, 100% 100% !important;
+  background-position: 13px 17px, 81px 49px, 39px 101px, center, top, left top, right top, center top, center bottom, center !important;
+  background-repeat: repeat, repeat, repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow:
+    0 0 0 2px rgba(255, 224, 155, .78),
+    0 0 0 5px rgba(169, 137, 218, .62),
+    0 0 22px rgba(255, 185, 213, .26),
+    0 0 34px rgba(169, 223, 255, .20),
+    inset 0 0 0 2px rgba(255,238,204,.10),
+    inset 0 0 36px rgba(135,91,191,.16) !important;
+}
+/* Keep the castle-inspired ornamental frame, not a transparent panel */
+.panel:before {
+  background: transparent !important;
+  border-color: rgba(255, 190, 226, .52) !important;
+  box-shadow: inset 0 0 24px rgba(170,133,220,.08) !important;
+}
+
+/* TRUE ROYAL PARCHMENT SCROLL — twin rollers + unfolding paper */
+.letter-reveal{width:min(100%,650px);margin:28px auto 24px;position:relative;isolation:isolate}
+.royal-letter-trigger{width:100%;min-height:108px;display:flex;align-items:center;justify-content:center;gap:18px;padding:18px 22px;cursor:pointer;color:#fff1d2;text-align:left;border:2px solid #e8cf91;border-radius:7px;background:radial-gradient(ellipse at 50% 0%,rgba(255,218,154,.16),transparent 65%),linear-gradient(135deg,#211532,#49305d 52%,#201936);box-shadow:inset 0 0 0 4px rgba(255,224,161,.09),inset 0 0 28px rgba(255,194,119,.1),0 0 0 2px rgba(238,157,211,.38),0 12px 28px rgba(0,0,0,.28);transition:transform .3s,box-shadow .3s}
+.royal-letter-trigger:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 4px rgba(255,224,161,.14),0 0 0 2px rgba(255,190,225,.6),0 0 30px rgba(255,190,122,.25),0 15px 32px rgba(0,0,0,.3)}
+.scroll-seal{width:54px;height:54px;flex:0 0 54px;display:grid;place-items:center;border:3px double #ffe6a7;border-radius:50%;color:#fff0bc;font:25px Georgia,serif;background:radial-gradient(circle at 35% 30%,#d47ab5,#783b83 62%,#42204e);box-shadow:0 0 0 5px rgba(255,220,160,.1),0 0 22px rgba(255,188,124,.4)}
+.trigger-copy{display:flex;flex-direction:column;gap:9px;flex:1}.trigger-copy strong{font:9px/1.8 "Press Start 2P",monospace;letter-spacing:.5px;color:#ffe7ad;text-shadow:0 0 12px rgba(255,211,135,.45)}.trigger-copy small{font:19px "Parisienne",cursive;color:#f4c7e8}.scroll-arrow{font:28px Georgia,serif;color:#a9eaff;transition:transform .45s}.letter-reveal.open .scroll-arrow{transform:rotate(180deg)}
+.royal-scroll{position:relative!important;display:block!important;box-sizing:border-box;width:calc(100% - 18px);max-height:0;overflow:hidden;visibility:hidden;opacity:0;margin:0 auto!important;padding:0!important;border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;transform:none!important;transition:max-height 1.35s cubic-bezier(.18,.78,.22,1),opacity .45s ease,visibility 0s linear 1.35s}
+.letter-reveal.open .royal-scroll{max-height:3600px;visibility:visible;opacity:1;margin:0 auto!important;padding:0!important;overflow:hidden;transition:max-height 1.65s cubic-bezier(.2,.82,.18,1),opacity .3s ease,visibility 0s;animation:none!important}
+.scroll-rod{height:22px;position:relative;z-index:3;margin:0 -3px;background:linear-gradient(180deg,#fff2c9 0%,#d7a45e 23%,#8d573e 48%,#f3d18d 70%,#9b6546 100%);border:2px solid #ffe8b0;border-radius:12px;box-shadow:0 4px 8px rgba(24,12,35,.38),inset 0 2px 2px rgba(255,255,255,.7),0 0 14px rgba(255,211,137,.28)}
+.scroll-rod:before,.scroll-rod:after{content:"";position:absolute;top:3px;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3c5,#b77949 65%,#633b42);border:1px solid #fff0bd;box-shadow:0 0 5px rgba(255,225,160,.5)}.scroll-rod:before{left:5px}.scroll-rod:after{right:5px}.scroll-rod i{position:absolute;left:50%;top:4px;transform:translateX(-50%);width:66px;height:9px;border-radius:8px;background:linear-gradient(90deg,#7e3c7c,#f6c0df,#7e3c7c);border:1px solid #ffe8b0}
+.scroll-paper{position:relative;transform-origin:top center;transform:scaleY(.015);opacity:.25;padding:28px clamp(17px,4vw,34px) 26px;background:repeating-linear-gradient(0deg,rgba(142,91,112,.035) 0 1px,transparent 1px 5px),linear-gradient(90deg,#e7cfa9 0%,#fff3d9 8%,#fff8e9 50%,#f9e8d2 92%,#dfc39e 100%);border-left:2px solid #c79c69;border-right:2px solid #c79c69;box-shadow:inset 0 0 28px rgba(131,78,91,.13),inset 0 0 0 5px rgba(255,255,255,.24);transition:transform 1.1s cubic-bezier(.18,.78,.2,1),opacity .45s ease;}
+.letter-reveal.open .scroll-paper{transform:scaleY(1);opacity:1;transition-delay:.16s;}
+.scroll-paper:before,.scroll-paper:after{content:"✦";position:absolute;color:#b88958;font:16px Georgia,serif;opacity:.7}.scroll-paper:before{top:12px;left:14px}.scroll-paper:after{right:14px;bottom:10px}
+.royal-scroll p{font-family:"DM Sans",sans-serif!important;font-size:14px!important;line-height:1.95!important;color:#463047!important;text-align:left!important;margin:17px 0!important;position:relative;z-index:1}.royal-scroll .signoff-message{font:9px/2 "Press Start 2P",monospace!important;color:#9d438e!important;text-align:center!important}.royal-scroll .signoff-name{font:32px "Parisienne",cursive!important;color:#75418b!important;text-align:right!important}
+.royal-scroll .letter-signoff{margin-top:22px;padding-top:12px;border-top:1px solid rgba(151,105,116,.35)}
+.scroll-rod-bottom{margin-top:0;transform:translateY(-1px)}
+@keyframes parchmentGlint{0%,100%{filter:brightness(1)}50%{filter:brightness(1.08)}}
+.letter-reveal.open .scroll-rod-top,.letter-reveal.open .scroll-rod-bottom{animation:parchmentGlint 3.2s ease-in-out 1.1s 2}
+@media(max-width:520px){.royal-letter-trigger{min-height:92px;padding:14px 12px;gap:12px}.scroll-seal{width:44px;height:44px;flex-basis:44px}.trigger-copy strong{font-size:8px}.trigger-copy small{font-size:17px}.royal-scroll{width:calc(100% - 10px)}.scroll-paper{padding:23px 14px 23px}.royal-scroll p{font-size:13px!important;line-height:1.85!important}.scroll-rod{height:19px}}
+@media(prefers-reduced-motion:reduce){.royal-scroll,.scroll-paper,.royal-letter-trigger,.scroll-arrow,.scroll-rod{transition:none!important;animation:none!important}.letter-reveal.open .scroll-paper{transform:none!important;opacity:1!important}}
+.letter-reveal.open .royal-scroll{animation:none!important}}
+
+
+/* ENHANCED INNER ROYAL LETTER — ornate illuminated parchment */
+.scroll-paper{
+  position:relative;
+  padding:clamp(30px,5vw,48px) clamp(20px,5.5vw,48px) 34px!important;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.92),transparent 48%),
+    radial-gradient(circle at 12% 18%,rgba(198,145,91,.10) 0 1px,transparent 2px),
+    radial-gradient(circle at 88% 72%,rgba(198,145,91,.10) 0 1px,transparent 2px),
+    repeating-linear-gradient(0deg,rgba(120,76,67,.025) 0 1px,transparent 1px 6px),
+    linear-gradient(90deg,#d9b98c 0%,#f6e5c6 5%,#fff8e9 16%,#fff9ec 50%,#fff4df 84%,#e8cda5 96%,#caa477 100%)!important;
+  border-left:3px solid #b98550!important;border-right:3px solid #b98550!important;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.75),inset 0 0 0 7px rgba(169,119,74,.10),inset 0 0 42px rgba(123,75,54,.12),0 8px 18px rgba(18,10,25,.18)!important;
+}
+.scroll-paper:before{
+  content:'✧  FOR ALL THE DAYS YET TO COME  ✧'!important;position:relative!important;display:block!important;
+  inset:auto!important;width:auto!important;height:auto!important;margin:0 auto 27px!important;
+  padding:0 0 15px!important;text-align:center;color:#a16d48!important;opacity:1!important;
+  font:700 9px/1.8 'DM Sans',sans-serif!important;letter-spacing:3px!important;
+  border-bottom:1px solid rgba(154,105,69,.38);text-shadow:0 1px #fff8e9;
+}
+.scroll-paper:after{
+  content:'✦  ❦  ✦'!important;position:relative!important;display:block!important;
+  inset:auto!important;width:auto!important;height:auto!important;margin:26px auto 0!important;
+  text-align:center;color:#b17a52!important;opacity:.9!important;font:22px/1 Georgia,serif!important;
+}
+.royal-scroll p{
+  color:#594239!important;font-family:'Cormorant Garamond','DM Sans',Georgia,serif!important;
+  font-size:clamp(16px,2vw,19px)!important;line-height:1.9!important;letter-spacing:.12px!important;
+  text-align:left!important;margin:0 0 21px!important;text-wrap:pretty;
+}
+.royal-scroll p:first-of-type:first-letter{
+  float:left;font: bold 3.2em/.82 Georgia,serif;color:#9b5d78;padding:7px 9px 0 0;
+  text-shadow:1px 1px 0 #f8dfbd,2px 2px 0 rgba(146,91,61,.18);
+}
+.royal-scroll .letter-signoff{
+  position:relative;margin:30px 0 0!important;padding:23px 18px 15px!important;
+  border:1px solid rgba(163,111,72,.52)!important;
+  background:linear-gradient(135deg,rgba(255,255,255,.46),rgba(235,207,171,.28))!important;
+  box-shadow:inset 0 0 0 4px rgba(255,255,255,.24),0 4px 12px rgba(113,72,52,.08);
+}
+.royal-scroll .letter-signoff:before{
+  content:'♡';position:absolute;left:50%;top:-15px;transform:translateX(-50%);
+  width:30px;height:30px;display:grid;place-items:center;border-radius:50%;
+  color:#fff0dc;background:linear-gradient(145deg,#b86f91,#754b83);border:2px solid #f7dfb7;
+  box-shadow:0 2px 8px rgba(91,48,70,.24);font:17px Georgia,serif;
+}
+.royal-scroll .signoff-message{font:700 9px/2 'DM Sans',sans-serif!important;letter-spacing:1px!important;color:#925b72!important;text-align:center!important;margin:0 0 5px!important}
+.royal-scroll .signoff-name{font:clamp(34px,5vw,43px) 'Parisienne',cursive!important;color:#71477f!important;text-align:right!important;margin:0!important;text-shadow:0 1px #fff!important}
+.scroll-rod{height:25px!important;border-color:#f9e4b2!important;background:linear-gradient(180deg,#fff4d4 0%,#d7ad70 18%,#8e5b43 45%,#e8c38b 72%,#9b6448 100%)!important;box-shadow:0 5px 10px rgba(24,12,35,.32),inset 0 2px 3px rgba(255,255,255,.78),0 0 18px rgba(255,211,137,.35)!important}
+@media(max-width:520px){.scroll-paper{padding:27px 17px 28px!important}.royal-scroll p{font-size:16px!important;line-height:1.85!important;margin-bottom:18px!important}.scroll-paper:before{font-size:8px!important;letter-spacing:2px!important}}
+
+
+
+/* ROYAL LETTER — refined lower edge, balanced signature and scroll finish */
+#p3 .letter-reveal{max-width:650px;margin:28px auto 30px;}
+#p3 .royal-letter-trigger{
+  position:relative;isolation:isolate;overflow:hidden;
+  border:2px solid #f5c7ee!important;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.16),transparent 55%),
+    linear-gradient(115deg,#21113f 0%,#38205f 48%,#1a2857 100%)!important;
+  box-shadow:0 0 0 3px rgba(120,185,255,.28),0 0 28px rgba(210,105,255,.22),7px 7px 0 #090b25,inset 0 0 22px rgba(255,255,255,.06)!important;
+}
+#p3 .royal-letter-trigger:before{
+  content:"";position:absolute;inset:7px;z-index:-1;pointer-events:none;
+  border:1px solid rgba(255,220,249,.34);
+}
+#p3 .scroll-seal{
+  background:radial-gradient(circle at 35% 28%,#fff0d2,#d98ac8 38%,#74458e 78%)!important;
+  color:#fff8e8!important;border:2px solid #ffe8c5!important;
+  box-shadow:0 0 0 3px rgba(255,151,224,.22),0 0 22px rgba(255,137,218,.42)!important;
+}
+#p3 .trigger-copy strong{color:#ffe9f8!important;text-shadow:0 0 12px rgba(255,130,218,.45)}
+#p3 .trigger-copy small{color:#bfeaff!important}
+#p3 .scroll-arrow{color:#ffe1f5!important}
+#p3 .royal-scroll{overflow:hidden!important;filter:drop-shadow(0 13px 18px rgba(0,0,0,.28));}
+#p3 .letter-reveal.open .royal-scroll{overflow:visible!important;}
+#p3 .scroll-paper{
+  padding:clamp(32px,5vw,48px) clamp(21px,5.5vw,48px) 30px!important;
+  border-left:3px solid #bd8c5b!important;border-right:3px solid #bd8c5b!important;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.98),transparent 48%),
+    radial-gradient(ellipse at 50% 100%,rgba(205,157,105,.20),transparent 46%),
+    repeating-linear-gradient(0deg,rgba(120,76,67,.025) 0 1px,transparent 1px 6px),
+    linear-gradient(90deg,#d9b98c 0%,#f7e8ce 6%,#fff9ec 17%,#fffaf0 50%,#fff6e5 83%,#eddbbd 95%,#caa477 100%)!important;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.85),inset 0 0 0 7px rgba(169,119,74,.10),inset 0 0 48px rgba(123,75,54,.13),0 4px 18px rgba(18,10,25,.22)!important;
+}
+#p3 .scroll-paper:before{
+  margin-bottom:30px!important;padding-bottom:16px!important;
+  color:#986844!important;letter-spacing:3.2px!important;
+}
+#p3 .royal-scroll p{max-width:unset!important;color:#594239!important;}
+#p3 .royal-scroll .letter-signoff{
+  margin:34px 0 4px!important;padding:24px clamp(14px,4vw,28px) 17px!important;
+  border:1px solid rgba(163,111,72,.62)!important;
+  outline:1px solid rgba(255,255,255,.7);outline-offset:-5px;
+  background:linear-gradient(135deg,rgba(255,255,255,.62),rgba(235,207,171,.34))!important;
+  box-shadow:0 8px 18px rgba(113,72,52,.09),inset 0 1px rgba(255,255,255,.85)!important;
+}
+#p3 .royal-scroll .letter-signoff:before{
+  width:34px;height:34px;top:-18px;
+  background:radial-gradient(circle at 32% 25%,#f8d8ef,#bd6f9e 48%,#70447f 100%)!important;
+  border:2px solid #fff0d4!important;
+  box-shadow:0 0 0 3px rgba(176,124,91,.16),0 4px 10px rgba(91,48,70,.28)!important;
+}
+#p3 .royal-scroll .signoff-message{
+  display:block!important;width:100%!important;max-width:none!important;
+  margin:0 0 7px!important;padding:0!important;
+  font:600 clamp(11px,1.75vw,13px)/1.65 'Cormorant Garamond',Georgia,serif!important;
+  letter-spacing:.12px!important;word-spacing:normal!important;
+  white-space:normal!important;text-indent:0!important;
+  text-align:center!important;color:#92536f!important;text-shadow:none!important;
+}
+#p3 .royal-scroll .signoff-name{
+  display:block!important;width:100%!important;
+  text-align:right!important;margin:0 3px 0 0!important;padding:0 5px 0 0!important;
+  font:clamp(39px,6vw,49px) 'Parisienne',cursive!important;
+  line-height:1.05!important;letter-spacing:0!important;
+  color:#70427d!important;text-shadow:0 1px #fff!important;
+}
+#p3 .scroll-paper:after{
+  content:'✧  ·  ❦  ·  ✧'!important;
+  margin:28px auto 0!important;padding-top:17px!important;
+  width:min(240px,75%)!important;
+  border-top:1px solid rgba(154,105,69,.3);
+  color:#a87955!important;font:21px/1 Georgia,serif!important;
+}
+#p3 .scroll-rod{height:27px!important;border-radius:14px!important;}
+#p3 .scroll-rod-bottom{
+  position:relative;margin:0 -2px 4px!important;transform:none!important;
+  box-shadow:0 7px 12px rgba(13,8,27,.34),inset 0 2px 3px rgba(255,255,255,.78),0 0 20px rgba(255,211,137,.32)!important;
+}
+#p3 .scroll-rod-bottom:after{
+  content:'✦';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:27px;height:27px;display:grid;place-items:center;border-radius:50%;
+  color:#fff3d5;font:13px Georgia,serif;
+  background:radial-gradient(circle at 35% 28%,#fff1c9,#c28b58 55%,#75445a 100%);
+  border:2px solid #fff0c8;box-shadow:0 0 0 2px rgba(103,55,76,.35),0 0 12px rgba(255,221,160,.4);
+}
+#p3 .actions{margin-top:30px;}
+@media(max-width:520px){
+  #p3 .letter-reveal{margin:22px auto 25px;}
+  #p3 .scroll-paper{padding:28px 17px 26px!important;}
+  #p3 .scroll-paper:before{font-size:7px!important;letter-spacing:1.7px!important;margin-bottom:24px!important;}
+  #p3 .royal-scroll p{font-size:15.5px!important;line-height:1.82!important;margin-bottom:18px!important;}
+  #p3 .royal-scroll .letter-signoff{margin-top:29px!important;padding:23px 15px 14px!important;}
+  #p3 .royal-scroll .signoff-message{font-size:11px!important;letter-spacing:0!important;}
+  #p3 .royal-scroll .signoff-name{font-size:39px!important;padding-right:3px!important;}
+  #p3 .scroll-rod{height:22px!important;}
+  #p3 .scroll-rod-bottom:after{width:24px;height:24px;}
+}
+
+
+/* Final signature alignment: centered closing line, gently offset signature */
+#p3 .royal-scroll .letter-signoff{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:15px!important;
+  padding:25px clamp(18px,4vw,30px) 19px!important;
+}
+#p3 .royal-scroll .signoff-message{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  margin:0 auto!important;
+  padding:0!important;
+  text-align:center!important;
+  text-indent:0!important;
+  transform:none!important;
+  letter-spacing:0!important;
+  word-spacing:normal!important;
+  line-height:1.7!important;
+}
+#p3 .royal-scroll .signoff-name{
+  display:block!important;
+  width:auto!important;
+  min-width:0!important;
+  align-self:flex-end!important;
+  margin:0 5px 0 0!important;
+  padding:0!important;
+  text-align:right!important;
+  line-height:1.05!important;
+}
+@media(max-width:520px){
+  #p3 .royal-scroll .letter-signoff{gap:14px!important;padding:22px 16px 16px!important;}
+  #p3 .royal-scroll .signoff-message{font-size:11px!important;line-height:1.75!important;text-align:center!important;}
+  #p3 .royal-scroll .signoff-name{font-size:39px!important;margin-right:4px!important;}
+}
+
+
+/* FIX: keep the closing sentence's initial I at normal size and inline.
+   The decorative drop cap is only for the first paragraph of the letter. */
+#p3 .royal-scroll .letter-signoff .signoff-message:first-letter{
+  float:none!important;
+  display:inline!important;
+  font:inherit!important;
+  line-height:inherit!important;
+  color:inherit!important;
+  padding:0!important;
+  margin:0!important;
+  text-shadow:none!important;
+  vertical-align:baseline!important;
+}
+#p3 .royal-scroll > .scroll-paper > p:first-of-type:first-letter{
+  float:left;
+}
+
+
+/* Elegant, unboxed closing: keep the line centered and Gabby softly tucked below-right. */
+#p3 .royal-scroll .letter-signoff{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  justify-content:center!important;
+  gap:17px!important;
+  margin:30px 0 3px!important;
+  padding:8px 5px 0!important;
+  border:0!important;
+  outline:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  border-radius:0!important;
+}
+#p3 .royal-scroll .letter-signoff:before{
+  display:none!important;
+  content:none!important;
+}
+#p3 .royal-scroll .signoff-message{
+  width:100%!important;
+  margin:0 auto!important;
+  padding:0!important;
+  font-family:'Cormorant Garamond',Georgia,serif!important;
+  font-size:clamp(10px,1.45vw,12px)!important;
+  font-weight:600!important;
+  line-height:1.65!important;
+  letter-spacing:0!important;
+  text-align:center!important;
+  color:#92536f!important;
+}
+#p3 .royal-scroll .signoff-name{
+  align-self:flex-end!important;
+  width:auto!important;
+  margin:0 8px 0 0!important;
+  padding:0!important;
+  font-family:'Parisienne',cursive!important;
+  font-size:clamp(30px,4.3vw,36px)!important;
+  line-height:1!important;
+  text-align:right!important;
+  color:#70427d!important;
+}
+@media(max-width:520px){
+  #p3 .royal-scroll .letter-signoff{gap:15px!important;margin-top:26px!important;padding:6px 3px 0!important;}
+  #p3 .royal-scroll .signoff-message{font-size:10.5px!important;}
+  #p3 .royal-scroll .signoff-name{font-size:31px!important;margin-right:5px!important;}
+}
+
+
+
+/* FINAL PAGE CLOSING — emotional, playful, and revealed only after opening the gift. */
+#p6 .ending-kicker{
+  margin:0 auto 13px;color:#9deaff;font:9px "Press Start 2P",monospace;
+  line-height:2;letter-spacing:1px;text-align:center;text-shadow:0 0 12px rgba(0,229,255,.38)
+}
+#p6 .ending-title{
+  margin:0 auto 10px;color:#fff0fa;text-align:center;
+  font:clamp(23px,4.6vw,37px)/1.55 "Press Start 2P",monospace;
+  text-shadow:0 0 18px rgba(255,79,216,.28),3px 3px 0 rgba(82,47,128,.8)
+}
+#p6 .ending-title em{color:#ffb9dc;font-style:normal}
+#p6 .ending-heartline{
+  margin:7px auto 20px;color:#ffe09b;text-align:center;
+  font:10px "Press Start 2P",monospace;letter-spacing:.6px;line-height:2
+}
+#p6 .ending-lead{
+  max-width:535px;margin:0 auto;color:#f4e9ff;text-align:center;
+  font:clamp(16px,2.1vw,19px)/1.9 "DM Sans",sans-serif;
+  text-shadow:0 1px 8px rgba(5,5,30,.6)
+}
+#p6 .ending-divider{
+  display:flex;align-items:center;gap:14px;max-width:230px;margin:18px auto 12px;
+  color:#ffb9dc;font-size:20px;text-shadow:0 0 12px rgba(255,105,211,.6)
+}
+#p6 .ending-divider:before,#p6 .ending-divider:after{
+  content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#8bdfff)
+}
+#p6 .ending-divider:after{background:linear-gradient(90deg,#ff9ed9,transparent)}
+#p6 .ending-script{
+  max-width:535px;margin:0 auto;color:#ffb9dc;text-align:center;
+  font:clamp(16px,2.8vw,25px)/1.75 "DM Sans",sans-serif;
+  text-shadow:0 0 14px rgba(255,105,211,.22)
+}
+#p6 .ending-signoff{
+  margin:18px auto 0;color:#9deaff;text-align:center;
+  font:9px "Press Start 2P",monospace;letter-spacing:1px;line-height:2
+}
+@media(max-width:520px){
+  #p6 .ending-kicker{font-size:7px}
+  #p6 .ending-title{font-size:clamp(19px,5.2vw,27px)}
+  #p6 .ending-heartline{font-size:8px}
+  #p6 .ending-lead{font-size:16px;line-height:1.8}
+  #p6 .ending-script{font-size:19px;line-height:1.65}
+  #p6 .ending-signoff{font-size:7px}
+}
+
+
+
+/* PAGE 6 — CINEMATIC FINAL REVEAL */
+#p6 .panel{position:relative;overflow:hidden}
+#p6 .final-prelude{max-width:650px;margin:4px auto 0;text-align:center;transition:opacity .55s ease,transform .55s ease}
+#p6 .final-overline{margin:16px auto 18px;color:#ffe09b;font:8px "Press Start 2P",monospace;letter-spacing:1px;line-height:2.1;text-shadow:0 0 14px rgba(255,224,155,.3)}
+#p6 .final-prompt{margin:0 auto;color:#fff3fa;font:clamp(24px,4.4vw,38px)/1.45 "DM Sans",sans-serif;font-weight:600;letter-spacing:-1px;text-shadow:0 3px 20px rgba(255,185,213,.18)}
+#p6 .final-prompt em{color:#ffc4df;font-family:Georgia,serif;font-weight:400;font-style:italic}
+#p6 .final-instruction{max-width:430px;margin:17px auto 0;color:#d9c9ec;font:15px/1.8 "DM Sans",sans-serif}
+#p6 .final-rule{display:flex;align-items:center;justify-content:center;gap:14px;margin:17px auto 8px;color:#ffe09b;font-size:18px}
+#p6 .final-rule:before,#p6 .final-rule:after{content:"";width:62px;height:1px;background:linear-gradient(90deg,transparent,rgba(255,224,155,.7))}
+#p6 .final-rule:after{transform:scaleX(-1)}
+#p6 .gift-area{margin:4px auto 0;cursor:pointer;position:relative;z-index:1}
+#p6 .gift-hint{display:block;margin:0 auto 8px;padding:12px 17px;border:1px solid rgba(255,224,155,.58);border-radius:3px;background:linear-gradient(110deg,rgba(86,52,117,.8),rgba(42,35,82,.9));color:#fff0fa;font:8px "Press Start 2P",monospace;letter-spacing:.6px;line-height:1.8;box-shadow:0 0 18px rgba(255,185,213,.12),3px 3px 0 rgba(9,7,30,.65);cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}
+#p6 .gift-hint:hover{transform:translateY(-2px);box-shadow:0 0 24px rgba(255,185,213,.25),3px 3px 0 rgba(9,7,30,.65)}
+#p6 .gift-hint span{color:#ffe09b;margin-left:8px}
+#p6 .final-unlocked .final-prelude,#p6 .final-unlocked .gift-hint{display:none}
+#p6 .final-unlocked .gift-area{margin:0 auto 10px;transform:scale(.72);transform-origin:top center;height:140px}
+#p6 .gift-reveal{max-width:680px;margin:0 auto 8px}
+#p6 .reveal-ornament{display:flex;align-items:center;justify-content:center;gap:13px;margin:0 auto 14px;color:#ffe09b;font-size:17px;text-shadow:0 0 14px rgba(255,224,155,.5)}
+#p6 .reveal-ornament span{width:54px;height:1px;background:linear-gradient(90deg,transparent,#ffe09b)}
+#p6 .reveal-ornament span:last-child{transform:scaleX(-1)}
+#p6 .ending-kicker{font:7px "Press Start 2P",monospace;letter-spacing:1px;color:#a9dfff;line-height:2.1;margin-bottom:12px}
+#p6 .ending-title{font:clamp(22px,4vw,34px)/1.45 "DM Sans",sans-serif;font-weight:700;letter-spacing:-.8px;color:#fff6fb;text-shadow:0 0 22px rgba(255,185,213,.2)}
+#p6 .ending-title em{font:italic 1.12em Georgia,serif;color:#ffc5df}
+#p6 .ending-heartline{font:7px "Press Start 2P",monospace;color:#ffe09b;line-height:2.2;margin:7px auto 18px}
+#p6 .ending-letter{position:relative;max-width:610px;margin:0 auto;padding:clamp(22px,4vw,38px) clamp(20px,5vw,48px);text-align:left;border:1px solid rgba(255,224,155,.38);border-radius:4px;background:linear-gradient(145deg,rgba(255,246,237,.97),rgba(246,225,238,.96));box-shadow:0 0 0 5px rgba(255,224,155,.055),0 15px 45px rgba(0,0,0,.24);color:#46334d}
+#p6 .ending-letter:before{content:"";position:absolute;inset:8px;border:1px solid rgba(163,112,146,.22);pointer-events:none}
+#p6 .letter-salutation{position:relative;margin:0 0 14px;color:#80506f;font:italic 25px Georgia,serif}
+#p6 .ending-lead{position:relative;max-width:none;margin:0 0 14px;color:#514254;text-align:left;font:15px/1.85 "DM Sans",sans-serif;text-shadow:none}
+#p6 .ending-lead-second{margin-bottom:0}
+#p6 .ending-divider{margin:20px auto 13px;color:#a95f91}
+#p6 .ending-divider:before,#p6 .ending-divider:after{background:linear-gradient(90deg,transparent,rgba(169,95,145,.5))}
+#p6 .ending-divider:after{transform:scaleX(-1)}
+#p6 .ending-script{position:relative;margin:0;color:#79516e;text-align:center;font:italic clamp(18px,2.8vw,23px)/1.65 Georgia,serif}
+#p6 .ending-signoff{position:relative;margin:22px 0 0;color:#93617f;text-align:right;font:8px "Press Start 2P",monospace;letter-spacing:.7px;line-height:2}
+#p6 .ending-signoff strong{display:inline-block;color:#5c3c59;margin-left:5px}
+#p6 .ending-footnote{margin:16px auto 0;color:#cbb6df;text-align:center;font:7px "Press Start 2P",monospace;letter-spacing:.5px;line-height:2}
+@media(max-width:520px){
+ #p6 .final-overline{font-size:6px;line-height:2.2}
+ #p6 .final-prompt{font-size:24px}
+ #p6 .final-instruction{font-size:14px;padding:0 8px}
+ #p6 .gift-hint{font-size:7px;padding:11px 12px}
+ #p6 .final-unlocked .gift-area{transform:scale(.58);height:112px;margin-bottom:0}
+ #p6 .ending-kicker{font-size:6px}
+ #p6 .ending-heartline{font-size:6px;line-height:2.3}
+ #p6 .ending-letter{padding:22px 19px}
+ #p6 .ending-lead{font-size:14px;line-height:1.8}
+ #p6 .letter-salutation{font-size:22px}
+ #p6 .ending-script{font-size:18px;line-height:1.6}
+ #p6 .ending-signoff{font-size:6px}
+ #p6 .ending-footnote{font-size:6px}
+}
+@media(prefers-reduced-motion:reduce){#p6 .final-prelude,#p6 .gift-hint{transition:none}}
+/* FINAL PAGE — SAME PIXEL FONT, LARGER AND CLEARER */
+#p6 .ending-lead-second,
+#p6 .ending-signoff,
+#p6 .ending-signoff strong {
+  font-family: 'Press Start 2P', monospace !important;
+}
+
+#p6 .ending-lead-second {
+  font-size: 9px !important;
+  line-height: 2.5 !important;
+  letter-spacing: .2px !important;
+}
+
+#p6 .ending-signoff {
+  font-size: 8px !important;
+  line-height: 2.3 !important;
+  letter-spacing: .7px !important;
+}
+
+@media(max-width:520px) {
+  #p6 .ending-lead-second {
+    font-size: 7px !important;
+    line-height: 2.5 !important;
+  }
+
+  #p6 .ending-signoff {
+    font-size: 6px !important;
+  }
+}
+#p6 .ending-script{
+  font-size:14px !important;
+  line-height:2.2 !important;
+}
+
+@media(max-width:520px){
+  #p6 .ending-script{
+    font-size:11px !important;
+    line-height:2.3 !important;
+  }
+}
+</style>
+
+<style id="gift-lid-clearance-fix">
+/* Keep the original gift layout; lower only the opened lid so it clears FINAL LEVEL 06. */
+#p6 .gift-area.open .lid{transform:translate(35px,-12px) rotate(18deg)!important}
+</style>
+</head>
+
+<body>
+
+<div id="gameIntro">
+  <div class="intro-scan"></div>
+  <div class="intro-content">
+    <div class="intro-pixel-heart">♥</div>
+    <p class="intro-label">A SPECIAL QUEST FOR</p>
+    <h1>PLAYER <span>JO</span></h1>
+    <div class="intro-line"></div>
+    <p class="intro-subtitle">THREE MONTHS OF US</p>
+
+    <div class="intro-console">
+    <span>♡ PLAYER JO: LEGENDARY RARITY</span>
+    <span>✦ LOVE XP: +9999</span>
+    <span>♡ ACHIEVEMENT: FOUND MY PERSON</span>
+    </div>
+
+    <button class="start-game" onclick="enterGame()">
+      ▶ PRESS START
+    </button>
+    <p class="intro-footer">TWO PLAYERS. ONE LOVE STORY.</p>
+  </div>
+</div>
+
+<div id="sky" aria-hidden="true"></div>
+
+<div id="levelGate" role="dialog" aria-modal="true" aria-label="Mini game before opening the page">
+  <div class="gate-card">
+    <div class="gate-kicker" id="gateLevel">LEVEL 01 · PIXEL QUEST</div>
+    <h2 id="gateTitle">COLLECT THE HEARTS!</h2>
+    <div class="gate-party" aria-hidden="true">
+      <span class="gate-character gate-princess"><svg viewBox="0 0 32 40" shape-rendering="crispEdges"><rect x="7" y="1" width="5" height="5" fill="#ffe68e"/><rect x="20" y="1" width="5" height="5" fill="#ffe68e"/><rect x="5" y="6" width="22" height="4" fill="#ffd86f"/><rect x="7" y="10" width="18" height="8" fill="#a85c8c"/><rect x="9" y="15" width="14" height="10" fill="#ffd8c5"/><rect x="11" y="18" width="2" height="3" fill="#55334b"/><rect x="19" y="18" width="2" height="3" fill="#55334b"/><rect x="8" y="25" width="16" height="8" fill="#ff8fca"/><rect x="4" y="32" width="24" height="5" fill="#d96eae"/><rect x="10" y="37" width="5" height="3" fill="#6f4a8d"/><rect x="18" y="37" width="5" height="3" fill="#6f4a8d"/></svg></span>
+      <span class="gate-character"><svg viewBox="0 0 32 36" shape-rendering="crispEdges"><rect x="5" y="2" width="7" height="8" fill="#ffc2df"/><rect x="20" y="2" width="7" height="8" fill="#ffc2df"/><rect x="8" y="8" width="16" height="4" fill="#f5a4ce"/><rect x="4" y="12" width="24" height="17" fill="#f5a4ce"/><rect x="8" y="17" width="4" height="4" fill="#49364f"/><rect x="20" y="17" width="4" height="4" fill="#49364f"/><rect x="14" y="22" width="4" height="3" fill="#fff4e8"/><rect x="1" y="27" width="5" height="5" fill="#f5a4ce"/><rect x="26" y="27" width="5" height="5" fill="#f5a4ce"/></svg></span>
+      <span class="gate-character"><svg viewBox="0 0 32 36" shape-rendering="crispEdges"><rect x="7" y="2" width="18" height="5" fill="#d9c4ff"/><rect x="4" y="7" width="24" height="15" fill="#8e83bd"/><rect x="8" y="11" width="16" height="8" fill="#ffe0c8"/><rect x="10" y="13" width="3" height="3" fill="#49364f"/><rect x="19" y="13" width="3" height="3" fill="#49364f"/><rect x="9" y="22" width="14" height="8" fill="#70bce8"/><rect x="5" y="29" width="8" height="5" fill="#ffe09b"/><rect x="19" y="29" width="8" height="5" fill="#ffe09b"/></svg></span>
+    </div>
+    <p class="gate-instructions" id="gateInstruction">Help the princess and her friends collect 3 magic hearts to unlock this page.</p>
+    <div class="game-stage" id="gameStage" aria-live="polite"></div>
+    <div class="gate-status" id="gateStatus">HEARTS FOUND: 0 / 3</div>
+    <div class="gate-progress"><i id="gateProgress"></i></div>
+    <button class="btn primary gate-start" id="gateStart" onclick="unlockLevel()">UNLOCK PAGE ▶</button>
+  </div>
+</div>
+<div class="pixel-feedback" id="pixelFeedback" role="alertdialog" aria-modal="true" aria-labelledby="pixelFeedbackTitle">
+  <div class="pixel-feedback-card error" id="pixelFeedbackCard">
+    <div class="pixel-feedback-icon" id="pixelFeedbackIcon">!</div>
+    <h3 class="pixel-feedback-title" id="pixelFeedbackTitle">NOT QUITE!</h3>
+    <p class="pixel-feedback-copy" id="pixelFeedbackCopy">Try again, player!</p>
+    <button class="pixel-feedback-btn" onclick="closePixelFeedback()">OKAY ▶</button>
+  </div>
+</div>
+
+<main class="wrap">
+<header class="top">
+  <span>AN ONLINE KEEPSAKE</span>
+  <span class="brand">for Jo ♡</span>
+  <span>23 · 12 · 26</span>
+</header>
+
+<section class="page active" id="p1">
+<div class="panel opening-panel">
+  <div class="level-hud" aria-label="THE BEGINNING">
+    <div class="level-top"><span>START</span><span>THE BEGINNING</span><span>♡  ♥  ♡</span></div>
+    <div class="level-track"><i style="--progress:16.666666666666664%"></i></div>
+  </div>
+ 
+<div class="seal">♡</div>
+<p class="eyebrow">✦ LEVEL 03 CLEARED · DECEMBER 23, 2026</p>
+
+<h1>Three Months,<br><em>No Return Policy.</em></h1>
+
+<div class="rule"></div>
+
+<p class="pixel-note">WARNING: CONTAINS EXCESSIVE LOVE FOR JO. ♡</p>
+<p class="lead">
+Congratulations! <br> You've officially survived three months with me. <br> Your reward? More love, more random messages, <br> and absolutely no escape button.
+</p>
+
+<div class="date">23 · 09 · 26 — 23 · 12 · 26</div>
+
+<div class="actions">
+  <button class="btn primary" onclick="go(2)">CONTINUE GAME →</button>
+</div>
+
+<div class="counter">01 / 06</div>
+</div>
+</div>
+</section>
+
+<section class="page" id="p2">
+<div class="panel">
+
+  <div class="level-hud" aria-label="LEVEL 02: ACHIEVEMENT UNLOCKED">
+    <div class="level-top">
+      <span>LEVEL 02</span>
+      <span>ACHIEVEMENT ROOM</span>
+      <span>♡ ♥ ♡</span>
+    </div>
+    <div class="level-track">
+      <i style="--progress:33.33333333333333%"></i>
+    </div>
+  </div>
+
+  <p class="eyebrow">✦ THREE MONTHS OF US · LITTLE MILESTONES</p>
+
+<h2>Three Months<br><em>With You</em></h2>
+
+<p class="lead">
+  Three months may seem like a small chapter, but somehow,
+  you've given me so many reasons to smile, so much to look
+  forward to, and countless little moments worth keeping.
+</p>
+
+<div class="promises">
+
+  <div class="promise">
+    <b>♡ 01 / MILES MEAN NOTHING</b><br>
+    No matter how far apart we are, we always find our way into
+    each other's day. I'd say we're doing pretty well, considering
+    the time zones aren't exactly on our side.
+  </div>
+
+  <div class="promise">
+    <b>♡ 02 / MY DAILY HIGHLIGHT</b><br>
+    Your calls, your stories, and even your most random updates
+    have become things I genuinely look forward to. <br>You're
+    basically my favorite notification.
+  </div>
+
+  <div class="promise">
+    <b>♡ 03 / BETTER, TOGETHER</b><br>
+    We're still learning about each other, figuring things out,
+    <br>and growing along the way. I wouldn't trade the effort
+    we put into understanding one another.
+  </div>
+
+  <div class="promise">
+    <b>♡ 04 / A LOVE WORTH KEEPING</b><br>
+    Through the sweet days and the not-so-easy ones, I'm glad
+    we're building something honest. Something that feels like
+    home, <br>even from miles away.
+  </div>
+
+</div>
+
+
+  </div>
+
+  <div class="actions">
+    <button class="btn" onclick="go(1)">← BACK</button>
+    <button class="btn primary" onclick="go(3)">CLAIM NEXT REWARD →</button>
+  </div>
+
+  <div class="counter">02 / 06</div>
+
+</div>
+</section>
+
+<section class="page" id="p3">
+<div class="panel">
+  <div class="level-hud" aria-label="LEVEL 03: LOVE LETTER">
+    <div class="level-top"><span>LEVEL 03</span><span>LOVE LETTER</span><span>♡ ♥ ♡</span></div>
+    <div class="level-track"><i style="--progress:50.0%"></i></div>
+  </div>
+
+  <p class="eyebrow">03 · UNLOCKED: WHAT YOU MEAN TO ME</p>
+  <h2>Dear Jo,<br><em>my favorite person.</em></h2>
+
+  <div class="letter-reveal" id="royalLetterReveal">
+    <button class="royal-letter-trigger" type="button" aria-expanded="false" aria-controls="royalLetter" onclick="toggleRoyalLetter()">
+      <span class="scroll-seal" aria-hidden="true">✦</span>
+      <span class="trigger-copy"><strong>TAP TO OPEN</strong><small>A royal message, sealed for you</small></span>
+      <span class="scroll-arrow" aria-hidden="true">⌄</span>
+    </button>
+    <div class="note royal-scroll" id="royalLetter" aria-hidden="true">
+      <div class="scroll-rod scroll-rod-top" aria-hidden="true"><i></i></div>
+      <div class="scroll-paper">
+    
+<p>
+  Before you came into my life, I had no way of knowing that someone
+  so far away would eventually become part of so many of my everyday
+  thoughts. I never imagined that I would grow attached to the sound
+  of your voice, become curious about the smallest details of your
+  day, or find myself wishing I could be present for moments I only
+  get to hear about afterwards. It is a peculiar kind of closeness,
+  knowing someone through a screen and yet finding that their
+  presence has reached places in your life you never expected.
+</p>
+
+<p>
+  I hope I never stop being curious about the person you are.
+  There are stories from your past I have yet to hear, dreams
+  I have yet to learn about, and countless little things that
+  make up the person I am still getting to know. I want to remember
+  the details you mention in passing, the things that make your
+  eyes light up, and even the subjects you could talk about for
+  hours. And yes, I am prepared for the possibility of hearing
+  the same story more than once. Some things are worth a repeat
+  performance, apparently.
+</p>
+
+<p>
+  Still, I would be lying if I said I never wished the circumstances
+  were different. There are moments when hearing about your day
+  simply makes me wish I could have been there to witness it.
+  I wish some conversations did not have to end because of time
+  zones, and that sharing an ordinary moment did not require
+  coordinating two lives across the world. Yet I have come to
+  understand that the absence of those experiences does not make
+  what we have any less meaningful. If anything,  it has taught
+  me to appreciate the moments we do get, even the briefest ones.
+</p>
+
+<p>
+  Perhaps the most beautiful thing about being at the beginning
+  of something is knowing how much remains unwritten. There are
+  versions of our lives we have not yet shared, memories that
+  have not yet become ours, and ordinary days that may someday
+  mean more to us than we could ever anticipate. I hope that,
+  when we eventually look back on this chapter, we will recognise
+  just how much love, patience, and hope went into building it.
+  For now, I find comfort in the thought that this is only the
+  beginning, and that there is still so much of you and us
+  left for me to discover.
+</p>
+
+<p class="signoff-message">
+  Whatever the days may bring, <br>I hope you always carry this with you: you are someone I will never love halfway. 
+</p>
+<br>
+  <p class="signoff-name">Yours, always,<br>Gabby</p>
+</div>
+      </div>
+      <div class="scroll-rod scroll-rod-bottom" aria-hidden="true"><i></i></div>
+    </div>
+  </div>
+  <div class="actions">
+    <button class="btn" onclick="go(2)">← BACK</button>
+    <button class="btn primary" onclick="go(4)">NEXT: MY PROMISE →</button>
+  </div>
+  <div class="counter">03 / 06</div>
+</div>
+</section>
+
+<section class="page" id="p4">
+<div class="panel">
+  <div class="level-hud" aria-label="LEVEL 04: PROMISE MODE">
+    <div class="level-top"><span>LEVEL 04</span><span>PROMISE MODE</span><span>♡  ♥  ♡</span></div>
+    <div class="level-track"><i style="--progress:66.66666666666666%"></i></div>
+  </div>
+  <p class="eyebrow">04 · not perfect, but intentional</p>
+  <h2>What I want<br><em>to keep giving.</em></h2>
+  <p class="lead">Not grand promises. Just the kind of love that is built through the ordinary choices.</p>
+  <div class="promises">
+    <div class="promise">I want to <b>listen</b>, not just wait for my turn to speak.</div>
+    <div class="promise">I want to <b>communicate</b>, especially when something feels difficult.</div>
+    <div class="promise">I want to <b>celebrate you</b> on the loud days and be gentle with you on the quiet ones.</div>
+    <div class="promise">I want us to keep making space for <b>both of us</b> to grow.</div>
+  </div>
+  <div class="actions">
+    <button class="btn" onclick="go(3)">Back</button>
+    <button class="btn primary" onclick="go(5)">There's a gift →</button>
+  </div>
+  <div class="counter">04 / 06</div>
+</div>
+</section>
+
+<section class="page" id="p5">
+<div class="panel">
+  <div class="level-hud" aria-label="LEVEL 05: FAVORITE PERSON">
+    <div class="level-top">
+      <span>LEVEL 05</span>
+      <span>FAVORITE PERSON</span>
+      <span>♡ ♥ ♡</span>
+    </div>
+    <div class="level-track">
+      <i style="--progress:83.33333333333334%"></i>
+    </div>
+  </div>
+
+
+<p class="eyebrow">05 · AN UNDENIABLE OBSERVATION</p>
+
+<h2>The Formula<br><em>Behind My Admiration.</em></h2>
+
+<p class="lead">
+  There are several things that make you remarkable,
+  <br>some obvious, others hidden in the smallest details.
+  <br>I've narrowed them down to four, though even that
+  hardly does you justice.
+</p>
+  <div class="grid">
+    <article class="tile">
+      <span class="symbol">01</span>
+      <h3>Unlimited Yapping</h3>
+      <p>
+        You could tell me the most random story ever and somehow
+        I'd still be interested. Honestly, I hope you never run
+        out of things to tell me.
+      </p>
+    </article>
+
+    <article class="tile">
+  <span class="symbol">02</span>
+  <h3>Unparalleled Allure</h3>
+  <p>
+    You captivated me without the slightest warning,
+    left me utterly enamoured, and somehow made surrendering
+    my heart seem entirely reasonable. Quite impressive, really.
+  </p>
+</article>
+
+    <article class="tile">
+      <span class="symbol">03</span>
+      <h3>Sweetest Distraction</h3>
+      <p>
+        Your name pops up on my screen and suddenly,
+        whatever I was doing can wait. 
+        <br><br>Priorities, you know?
+      </p>
+    </article>
+
+   <article class="tile">
+  <span class="symbol">04</span>
+  <h3>Serendipity</h3>
+  <p>
+    I never realised my story had a missing chapter until
+    you became part of it. Now, it's difficult to imagine
+    a version of my favourite story without you in it.
+  </p>
+</article>
+  </div>
+
+   <p class="lead">
+    And so, the conclusion is rather simple:
+    <br>
+    you're someone I'll never run out of reasons
+    to appreciate, adore, and choose. ♡
+  </p>
+
+  <div class="actions">
+    <button class="btn" onclick="go(4)">← BACK</button>
+    <button class="btn primary" onclick="go(6)">UNLOCK YOUR SURPRISE →</button>
+  </div>
+
+  <div class="counter">05 / 06</div>
+</div>
+</section>
+
+<section class="page" id="p6">
+<div class="panel">
+  <div class="level-hud" aria-label="FINAL LEVEL 06: THE GIFT">
+    <div class="level-top">
+      <span>FINAL LEVEL 06</span>
+      <span>THE GIFT</span>
+      <span>♡ ♥ ♡</span>
+    </div>
+    <div class="level-track">
+      <i style="--progress:100%"></i>
+    </div>
+  </div>
+
+  <div class="final-prelude" id="finalPrelude">
+    <p class="eyebrow">06 · THE FINAL SAVE POINT</p>
+
+    <h2>Before the Credits<br><em>There's Something for You.</em></h2>
+
+    <p class="lead">
+      You have unlocked every level. <br>This last one is simple:
+      open what I've kept for you.
+    </p>
+  </div>
+
+  <div class="gift-area" id="gift" onclick="openGift()">
+    <div class="gift-confetti" aria-hidden="true"></div>
+
+    <div class="gift-princess" aria-hidden="true">
+      <svg viewBox="0 0 120 150" role="presentation" shape-rendering="crispEdges">
+        <!-- crown and flowing hair -->
+        <rect x="43" y="3" width="8" height="10" fill="#ffe68e"/>
+        <rect x="59" y="0" width="8" height="13" fill="#ffe68e"/>
+        <rect x="75" y="3" width="8" height="10" fill="#ffe68e"/>
+        <rect x="39" y="12" width="48" height="8" fill="#ffd45e"/>
+        <rect x="35" y="20" width="56" height="16" fill="#a94e8a"/>
+        <rect x="27" y="31" width="72" height="43" fill="#c46ba4"/>
+        <rect x="21" y="45" width="13" height="47" fill="#a94e8a"/>
+        <rect x="92" y="45" width="13" height="47" fill="#a94e8a"/>
+        <!-- face -->
+        <rect x="39" y="29" width="42" height="43" fill="#ffe0cc"/>
+        <rect x="44" y="47" width="7" height="8" fill="#49304a"/>
+        <rect x="69" y="47" width="7" height="8" fill="#49304a"/>
+        <rect x="55" y="62" width="12" height="4" fill="#d86e99"/>
+        <rect x="34" y="35" width="8" height="30" fill="#c46ba4"/>
+        <rect x="78" y="35" width="8" height="30" fill="#c46ba4"/>
+        <!-- shoulders and dress -->
+        <rect x="43" y="73" width="34" height="13" fill="#a9dfff"/>
+        <rect x="31" y="84" width="58" height="15" fill="#ff9bcf"/>
+        <rect x="24" y="98" width="72" height="15" fill="#f47fbd"/>
+        <rect x="17" y="112" width="86" height="15" fill="#d95eaa"/>
+        <rect x="10" y="126" width="100" height="10" fill="#b94b91"/>
+        <rect x="52" y="86" width="16" height="10" fill="#ffe68e"/>
+        <!-- arms holding the bouquet -->
+        <rect x="27" y="83" width="12" height="27" fill="#ffe0cc"/>
+        <rect x="81" y="83" width="12" height="23" fill="#ffe0cc"/>
+        <rect x="32" y="101" width="30" height="9" fill="#ffe0cc"/>
+        <rect x="68" y="98" width="23" height="9" fill="#ffe0cc"/>
+        <!-- bouquet stems -->
+        <rect x="67" y="88" width="3" height="29" fill="#79ad83"/>
+        <rect x="76" y="86" width="3" height="31" fill="#79ad83"/>
+        <rect x="84" y="91" width="3" height="26" fill="#79ad83"/>
+        <rect x="62" y="105" width="30" height="13" fill="#9acb91"/>
+        <!-- bouquet wrap and ribbon -->
+        <path d="M61 112 L94 112 L83 139 L72 139 Z" fill="#f7b8d4"/>
+        <rect x="72" y="117" width="12" height="4" fill="#fff0f7"/>
+        <rect x="75" y="122" width="6" height="7" fill="#fff0f7"/>
+        <!-- flowers -->
+        <g>
+          <rect x="58" y="72" width="12" height="12" fill="#ff8fc9"/><rect x="62" y="68" width="5" height="21" fill="#ffd9ed"/><rect x="54" y="76" width="21" height="5" fill="#ffd9ed"/>
+          <rect x="72" y="65" width="12" height="12" fill="#b9a2ff"/><rect x="76" y="61" width="5" height="21" fill="#eee5ff"/><rect x="68" y="69" width="21" height="5" fill="#eee5ff"/>
+          <rect x="85" y="75" width="12" height="12" fill="#ffb2a5"/><rect x="89" y="71" width="5" height="21" fill="#ffe2d8"/><rect x="81" y="79" width="21" height="5" fill="#ffe2d8"/>
+          <rect x="70" y="81" width="12" height="12" fill="#ff8fc9"/><rect x="74" y="77" width="5" height="21" fill="#ffd9ed"/><rect x="66" y="85" width="21" height="5" fill="#ffd9ed"/>
+        </g>
+        <rect x="12" y="137" width="24" height="7" fill="#6e4d8b"/>
+        <rect x="83" y="137" width="24" height="7" fill="#6e4d8b"/>
+      </svg>
+      <span class="gift-princess-glint"></span>
+    </div>
+
+    <div class="lid"><span class="lid-ribbon"></span></div>
+    <div class="box">
+      <span class="box-ribbon"></span>
+      <i class="box-corner tl"></i><i class="box-corner tr"></i>
+      <i class="box-corner bl"></i><i class="box-corner br"></i>
+    </div>
+  </div>
+  <button class="gift-hint" type="button" onclick="openGift()" aria-label="Open your anniversary gift">OPEN YOUR FINAL REWARD <span>↗</span></button>
+
+  <div class="gift-reveal" id="giftReveal">
+    <div class="reveal-ornament" aria-hidden="true"><span></span> ✦ <span></span></div>
+    <div class="ending-kicker">A LETTER FOR EVERY VERSION OF YOU</div>
+    <h2 class="ending-title">HAPPY THIRD MONTHSARY,<br><em>MY LOVE.</em></h2>
+    <p class="ending-heartline">AND IF YOU EVER FORGET, PLEASE READ THIS AGAIN.</p>
+
+    <div class="ending-letter">
+      <p class="letter-salutation">My dearest Jo,</p>
+      
+<p class="ending-lead ending-lead-second">
+ <br> I hope that, even on the days when you struggle to see your own
+  worth, you never forget that someone sees so much in you. I wish
+  you could borrow my perspective for a moment, just to understand
+  how deeply you are appreciated, how effortlessly you make ordinary
+  moments feel special, and how much your presence means to me.
+  You don't have to be extraordinary every day to be someone I
+  consider extraordinary. <br>Being you has always been more than enough.
+</p>
+
+<div class="ending-divider"><span>♡</span></div>
+
+<p class="script ending-script">
+  Somehow, three months have passed, and I'm still looking forward
+  to every conversation, every laugh, and every unexpected little
+  moment with you. I hope we never run out of reasons to make each
+  other smile. And if loving you is a habit, I have absolutely no
+  intention of getting better.<br> In fact, I intend to make it worse. 
+
+  <br> Pinangga kaayo tika, Gang!
+
+      </p>
+      <div class="ending-signoff">ALWAYS IN YOUR CORNER, <strong>GABBY</strong></div>
+    </div>
+    <div class="ending-footnote">SAVE THIS PAGE FOR THE DAYS YOU NEED A REMINDER. ♡</div>
+  </div>
+  </div>
+
+  <div class="actions">
+    <button class="btn" onclick="go(5)">← BACK</button>
+    <button class="btn primary" onclick="go(1)">READ IT AGAIN ↺</button>
+  </div>
+
+  <div class="counter">06 / 06</div>
+</div>
+</section>
+</main>
+
+
+<!-- PIXEL PRINCESS COMPANION -->
+<div class="pixel-princess" id="pixelPrincess" aria-hidden="true">
+  <svg viewBox="0 0 64 88" role="img" shape-rendering="crispEdges">
+    <!-- crown -->
+    <rect x="23" y="2" width="6" height="6" fill="#ffe68e"/>
+    <rect x="35" y="2" width="6" height="6" fill="#ffe68e"/>
+    <rect x="17" y="8" width="30" height="6" fill="#ffd86f"/>
+    <rect x="23" y="8" width="6" height="4" fill="#fff4c5"/>
+    <rect x="35" y="8" width="6" height="4" fill="#fff4c5"/>
+    <!-- hair -->
+    <rect x="17" y="14" width="30" height="8" fill="#8a4778"/>
+    <rect x="11" y="20" width="42" height="25" fill="#a85c8c"/>
+    <rect x="8" y="28" width="8" height="25" fill="#8a4778"/>
+    <rect x="48" y="28" width="8" height="25" fill="#8a4778"/>
+    <rect x="14" y="44" width="8" height="14" fill="#8a4778"/>
+    <rect x="42" y="44" width="8" height="14" fill="#8a4778"/>
+    <!-- face -->
+    <rect x="19" y="20" width="26" height="25" fill="#ffd8c5"/>
+    <rect x="22" y="30" width="4" height="5" fill="#55334b"/>
+    <rect x="38" y="30" width="4" height="5" fill="#55334b"/>
+    <rect x="28" y="38" width="8" height="3" fill="#d86d91"/>
+    <rect x="16" y="22" width="5" height="17" fill="#a85c8c"/>
+    <rect x="43" y="22" width="5" height="17" fill="#a85c8c"/>
+    <!-- dress -->
+    <rect x="23" y="46" width="18" height="8" fill="#8bdcff"/>
+    <rect x="17" y="54" width="30" height="7" fill="#ff8fca"/>
+    <rect x="12" y="61" width="40" height="8" fill="#ff8fca"/>
+    <rect x="8" y="69" width="48" height="7" fill="#d96eae"/>
+    <rect x="23" y="54" width="18" height="5" fill="#fff0fa"/>
+    <rect x="29" y="55" width="6" height="6" fill="#ffe68e"/>
+    <!-- shoes -->
+    <rect x="16" y="77" width="13" height="6" fill="#6f4a8d"/>
+    <rect x="36" y="77" width="13" height="6" fill="#6f4a8d"/>
+    <!-- wand -->
+    <rect x="53" y="38" width="3" height="20" fill="#ffe68e"/>
+    <rect x="50" y="32" width="9" height="3" fill="#ffe68e"/>
+    <rect x="53" y="29" width="3" height="9" fill="#ffe68e"/>
+  </svg>
+  <span class="princess-spark"></span>
+</div>
+
+<!-- PIXEL PARTY: tiny arcade friends -->
+<div class="pixel-party" aria-hidden="true">
+  <div class="pixel-mascot" title="Pixel slime">
+    <svg viewBox="0 0 32 36"><rect x="9" y="3" width="14" height="5" fill="#a8f4dc"/><rect x="5" y="8" width="22" height="5" fill="#78d9bd"/><rect x="2" y="13" width="28" height="15" fill="#65cba9"/><rect x="6" y="28" width="20" height="4" fill="#65cba9"/><rect x="9" y="17" width="4" height="5" fill="#26334a"/><rect x="20" y="17" width="4" height="5" fill="#26334a"/><rect x="13" y="25" width="6" height="2" fill="#fff1f7"/><rect x="4" y="12" width="4" height="4" fill="#b8ffe8"/></svg>
+  </div>
+  <div class="pixel-mascot" title="Pixel kitty">
+    <svg viewBox="0 0 32 36"><rect x="5" y="2" width="7" height="8" fill="#ffc2df"/><rect x="20" y="2" width="7" height="8" fill="#ffc2df"/><rect x="8" y="8" width="16" height="4" fill="#f5a4ce"/><rect x="4" y="12" width="24" height="17" fill="#f5a4ce"/><rect x="8" y="17" width="4" height="4" fill="#49364f"/><rect x="20" y="17" width="4" height="4" fill="#49364f"/><rect x="14" y="22" width="4" height="3" fill="#fff4e8"/><rect x="1" y="27" width="5" height="5" fill="#f5a4ce"/><rect x="26" y="27" width="5" height="5" fill="#f5a4ce"/><rect x="13" y="10" width="6" height="3" fill="#ffe09b"/></svg>
+  </div>
+  <div class="pixel-mascot" title="Pixel knight">
+    <svg viewBox="0 0 32 36"><rect x="7" y="2" width="18" height="5" fill="#d9c4ff"/><rect x="4" y="7" width="24" height="15" fill="#8e83bd"/><rect x="8" y="11" width="16" height="8" fill="#ffe0c8"/><rect x="10" y="13" width="3" height="3" fill="#49364f"/><rect x="19" y="13" width="3" height="3" fill="#49364f"/><rect x="9" y="22" width="14" height="8" fill="#70bce8"/><rect x="5" y="29" width="8" height="5" fill="#ffe09b"/><rect x="19" y="29" width="8" height="5" fill="#ffe09b"/><rect x="1" y="14" width="4" height="12" fill="#ffb9d5"/><rect x="27" y="14" width="4" height="12" fill="#ffb9d5"/></svg>
+  </div>
+</div>
+
+<div class="music" id="musicPlayer">
+  <div class="music-art" aria-hidden="true"><span class="vinyl-disc"></span><span class="art-heart">♡</span></div>
+  <div class="music-main">
+    <div class="music-topline"><span class="music-label">NOW PLAYING</span><span class="music-loop">↻ LOOP</span></div>
+    <div class="track-title">Bastille <span>— Flaws </span></div>
+    <div class="music-progress" id="musicProgress" role="progressbar" aria-label="Music progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+      <div class="music-progress-fill" id="musicProgressFill"></div>
+    </div>
+    <div class="music-time"><span id="musicCurrent">0:00</span><span id="musicDuration">0:00</span></div>
+    <small id="status">READY WHEN YOU ARE · TAP PLAY</small>
+  </div>
+  <button id="play" aria-label="Play music" onclick="toggleMusic()"><span class="play-glyph">▶</span></button>
+  <div class="music-equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+
+<audio id="audio" autoplay loop preload="auto"></audio>
+
+<script>
+
+function enterGame(){
+  // Retry audible autoplay from the Start-button gesture if the browser blocked it on load.
+  if(audio.paused) audio.play().catch(()=>{ status.textContent="TAP PLAY TO START THE MUSIC"; });
+  const intro=document.getElementById('gameIntro');
+  intro.classList.add('hide');
+  setTimeout(()=>{
+    intro.style.display='none';
+    document.body.classList.remove("first-quest-pending");
+    document.getElementById('p1').classList.add('active');
+    current=1;
+    window.scrollTo({top:0,behavior:lowPowerTouch?'auto':'smooth'});
+  },950);
+}
+
+
+function princessCheer(){
+  const p=document.getElementById('pixelPrincess');
+  p.classList.remove('cheer');
+  void p.offsetWidth;
+  p.classList.add('cheer');
+  setTimeout(()=>p.classList.remove('cheer'),700);
+}
+
+const sky=document.getElementById('sky');
+
+const lowPowerTouch=window.matchMedia('(hover: none) and (pointer: coarse)').matches;
+for(let i=0;i<(lowPowerTouch?12:45);i++){
+  const s=document.createElement('span');
+  s.className='star';
+  s.innerHTML=pixelSprite(['star','heart','diamond'][i%3]);
+  s.style.left=Math.random()*100+'%';
+  s.style.top=Math.random()*100+'%';
+  s.style.width=(9+Math.random()*5)+'px';
+  s.style.height=s.style.width;
+  s.style.animationDelay=(Math.random()*4)+'s';
+  sky.appendChild(s);
+}
+
+for(let i=0;i<(lowPowerTouch?8:30);i++){
+  const p=document.createElement('span');
+  p.className='petal';
+  p.style.left=Math.random()*100+'%';
+  p.style.animationDuration=(11+Math.random()*15)+'s';
+  p.style.animationDelay=(-Math.random()*22)+'s';
+  p.style.setProperty('--drift',(Math.random()*180-90)+'px');
+  p.style.opacity=(.25+Math.random()*.55);
+  p.style.width=(7+Math.random()*7)+'px';
+  p.style.height=(7+Math.random()*7)+'px';
+  sky.appendChild(p);
+}
+
+let current=1;
+let pendingLevel=2;
+let pendingPage=2;
+const pageGameLevel={2:2,3:3,4:4,5:6,6:5};
+let heartsFound=0;
+let gameState={};
+const levelNames=['THE BEGINNING','MEMORY QUEST','LOVE LETTER','PROMISE MODE','FAVORITE PERSON','THE GIFT'];
+const gameNames=[
+  'PIXEL VAULT CRACKER',
+  'PIXEL MEMORY MATCH',
+  'MESSAGE SPELL',
+  'PROMISE SEQUENCE',
+  'PIXEL METEOR DODGE',
+  'TREASURE CHEST'
+];
+function drawDodge(){
+  const board=document.getElementById('dodgeBoard');
+  if(!board)return;
+
+  board.innerHTML='';
+
+  for(let r=0;r<5;r++){
+    for(let c=0;c<5;c++){
+      const cell=document.createElement('div');
+      cell.className='dodge-cell';
+
+      if(r===gameState.meteorRow && gameState.meteorCols.includes(c)){
+        cell.innerHTML=pixelSprite('meteor');
+        cell.classList.add('danger');
+      }
+
+      if(r===4 && c===gameState.player){
+        cell.innerHTML=pixelSprite('shield');
+      }
+
+      board.appendChild(cell);
+    }
+  }
+
+  const lives=document.getElementById('dodgeLives');
+  if(lives){
+    lives.innerHTML=Array.from({length:3},(_,i)=>
+      `<i class="dodge-heart ${i>=gameState.lives?'lost':''}">
+        ${pixelSprite('heart')}
+      </i>`
+    ).join('');
+  }
+
+  const wave=document.getElementById('dodgeWave');
+  if(wave)wave.textContent=`STAGE ${Math.min(gameState.wave+1,5)} / 5`;
+}
+
+function moveDodge(dir){
+  if(gameState.done || gameState.dodgeOver || gameState.wave>=5)return;
+
+  gameState.player=Math.max(0,Math.min(4,gameState.player+dir));
+  drawDodge();
+}
+
+function nextMeteorWave(){
+  const upcoming=gameState.wave+1;
+
+  // Alternate between 2 and 3 glitches.
+  // Stage 5 is the final, harder stage.
+  const count=upcoming===5?4:(upcoming%2===1?2:3);
+
+  const lanes=[0,1,2,3,4];
+
+  for(let i=lanes.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [lanes[i],lanes[j]]=[lanes[j],lanes[i]];
+  }
+
+  gameState.meteorCols=lanes.slice(0,count);
+  gameState.meteorRow=0;
+
+  const hint=document.getElementById('dodgeHint');
+
+  if(hint){
+    hint.textContent=upcoming===5
+      ?'FINAL STAGE! FOUR GLITCHES — MOVE FAST!'
+      :`${count} GLITCHES INCOMING! FIND A SAFE LANE!`;
+  }
+}
+
+function startDodge(){
+  if(gameState.dodgeTimer){
+    clearTimeout(gameState.dodgeTimer);
+  }
+
+  nextMeteorWave();
+  drawDodge();
+
+  const tick=()=>{
+    if(gameState.done || gameState.dodgeOver)return;
+
+    gameState.meteorRow++;
+
+    if(gameState.meteorRow>=4){
+
+      const hit=gameState.meteorCols.includes(gameState.player);
+
+      if(hit){
+        gameState.lives--;
+
+        pixelMessage(
+          'error',
+          'GLITCH HIT!',
+          'You lost one heart! Watch the falling lanes and dodge the next wave.'
+        );
+      }
+
+      gameState.wave++;
+
+      setProgress(
+        gameState.wave,
+        5,
+        `STAGES SURVIVED: ${gameState.wave} / 5`
+      );
+
+      drawDodge();
+
+      if(gameState.lives<=0){
+        gameState.dodgeOver=true;
+
+        pixelMessage(
+          'error',
+          'GAME OVER!',
+          'All three hearts are gone. Try the dodge course again.'
+        );
+
+        setTimeout(()=>launchLevel(5),1450);
+        return;
+      }
+
+      if(gameState.wave>=5){
+        gameComplete(
+          'You survived all five glitch stages. Pixel champion!'
+        );
+        return;
+      }
+
+      nextMeteorWave();
+      drawDodge();
+
+    }else{
+      drawDodge();
+    }
+
+    // Gradually increase speed.
+    const delay=Math.max(210,500-gameState.wave*45);
+
+    gameState.dodgeTimer=setTimeout(tick,delay);
+  };
+
+  gameState.dodgeTimer=setTimeout(tick,500);
+}
+function stage(){return document.getElementById('gameStage')}
+function setProgress(done,total,label){
+  const pct=Math.min(100,Math.round(done/total*100));
+  document.getElementById('gateStatus').textContent=label;
+  document.getElementById('gateProgress').style.width=pct+'%';
+}
+let feedbackTimer=null;
+function pixelMessage(type,title,message){
+  const wrap=document.getElementById('pixelFeedback');
+  const card=document.getElementById('pixelFeedbackCard');
+  card.className='pixel-feedback-card '+(type==='success'?'success':'error');
+  document.getElementById('pixelFeedbackIcon').innerHTML=type==='success'?pixelSprite('star'):'!';
+  document.getElementById('pixelFeedbackTitle').textContent=title;
+  document.getElementById('pixelFeedbackCopy').textContent=message;
+  const feedbackBtn=wrap.querySelector('.pixel-feedback-btn');
+  if(feedbackBtn){feedbackBtn.textContent='OKAY ▶';feedbackBtn.onclick=closePixelFeedback;}
+  wrap.classList.add('show');
+  if(feedbackTimer)clearTimeout(feedbackTimer);
+  if(type==='error')feedbackTimer=setTimeout(closePixelFeedback,1700);
+}
+function closePixelFeedback(){
+  const wrap=document.getElementById('pixelFeedback');
+  if(wrap)wrap.classList.remove('show');
+  if(feedbackTimer)clearTimeout(feedbackTimer);
+  feedbackTimer=null;
+}
+function retryDodge(){
+  closePixelFeedback();
+  launchLevel(5,pendingPage);
+}
+function pixelConfetti(){
+  const colors=['#ffb9d5','#bde5ff','#ffe4a8','#dfd0ff','#ffd5bd','#ffffff'];
+  for(let i=0;i<76;i++){
+    const bit=document.createElement('i');bit.className='pixel-confetti';
+    bit.style.left=(Math.random()*100)+'vw';bit.style.background=colors[i%colors.length];
+    bit.style.setProperty('--fall',(2.1+Math.random()*2.1)+'s');
+    bit.style.setProperty('--drift',(Math.random()*240-120)+'px');
+    bit.style.setProperty('--turn',(Math.random()*90)+'deg');
+    bit.style.setProperty('--spin',(Math.random()*900-450)+'deg');
+    bit.style.animationDelay=(Math.random()*.45)+'s';
+    document.body.appendChild(bit);setTimeout(()=>bit.remove(),5000);
+  }
+}
+function gameComplete(message){
+  gameState.done=true;
+  document.getElementById('gateTitle').textContent='QUEST COMPLETE!';
+  document.getElementById('gateInstruction').textContent=message;
+  document.getElementById('gateStart').classList.add('ready');
+  document.getElementById('gateStart').textContent='OPEN PAGE ▶';
+  princessCheer();
+  pixelConfetti();
+  pixelMessage('success','QUEST CLEARED!',message);
+}
+const gameInstructions = [
+  'Crack the royal vault! Set the four runes in the right order. You have six attempts.',
+  'Flip the tiles and match all 3 pairs.',
+  'Type the secret message to power up the letter.',
+  'Watch the symbols, then repeat the 5-step promise code.',
+  'Dodge 5 stages of falling glitches. You only get 3 hits, so keep moving!',
+  'Choose the one treasure chest hiding the final surprise.'
+];
+function launchLevel(n,page){
+  if(n<2||n>6)return;
+  pendingLevel=n;
+  pendingPage=page || (n===5?6:n===6?5:n);
+  gameState={done:false,step:0};
+  document.getElementById('gateLevel').textContent=`LEVEL 0${n} · ${gameNames[n-1]}`;
+  document.getElementById('gateTitle').textContent=levelNames[n-1];
+  document.getElementById('gateInstruction').textContent=gameInstructions[n-1];
+  document.getElementById('gateStart').classList.remove('ready');
+  document.getElementById('gateStart').textContent='FINISH THE QUEST FIRST';
+  setProgress(0,[6,3,1,5,10,1][n-1],['ATTEMPTS: 0 / 6','MATCHES: 0 / 3','MESSAGE: 0%','CODE: 0 / 5','GLITCHES DODGED: 0 / 5','TREASURE: NOT FOUND'][n-1]);
+  document.getElementById('levelGate').classList.add('show');
+  renderMiniGame(n);
+}
+function pixelSprite(kind){
+  const art={
+    heart:['.rr..rr.','rrrrrrrr','rrrrrrrr','.rrrrrr.','..rrrr..','...rr...','....r...'],
+    star:['...y...','...y...','..yyy..','yyyyyyy','.yyyyy.','..y.y..','.y...y.'],
+    diamond:['...c...','..ccc..','.ccccc.','ccccccc','.ccccc.','..ccc..','...c...'],
+    crown:['y...y...y','yy..y..yy','yyyyyyyyy','y.y.y.y.y','yyyyyyyyy','.........'],
+    cat:['.k....k.','kkk..kkk','kkkkkkkk','kpk..kpk','kkkkkkkk','.k.kk.k.','..kkkk..','...kk...'],
+    flower:['...p...','..ppp..','.ppppp.','..ppp..','...g...','..ggg..','...g...'],
+    meteor:['....o...','...ooo..','..ooooo.','.oooooo.','..oooo..','...oo...','....b...'],
+    shield:['..bbbb..','.bbbbbb.','bbbbbbbb','bbbbbbbb','.bbbbbb.','..bbbb..','...bb...'],
+    chest:['.yyyyyy.','yyyyyyyy','yy....yy','yyyyyyyy','yybbbb yy'.replaceAll(' ',''),'yyyyyyyy','.yyyyyy.']
+  };
+  const colors={r:'#ff6f9e',y:'#ffe18a',c:'#8be0ff',p:'#ff9ed0',g:'#83d9a5',o:'#ff9d58',b:'#8bc7ff',k:'#28213f'};
+  const rows=art[kind]||art.star;let rects='';
+  rows.forEach((row,y)=>[...row].forEach((ch,x)=>{if(ch!=='.')rects+=`<rect x="${x+1}" y="${y+1}" width="1" height="1" fill="${colors[ch]||'#fff'}"/>`}));
+  return `<svg class="pixel-sprite" viewBox="0 0 10 10" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges"><rect x="0" y="0" width="10" height="10" fill="none"/>${rects}</svg>`;
+}
+function renderMiniGame(n){
+  const s=stage();
+  if(n===1){
+    gameState.step=0;gameState.attempts=0;gameState.vaultCode=[2,0,3,1];gameState.guess=[-1,-1,-1,-1];
+    s.innerHTML=`<div class="mini-score">CRACK THE ROYAL VAULT!</div><div class="mini-hint">Set all 4 runes, then press UNLOCK. Gold means right rune AND right place.</div><div class="vault-slots" id="vaultSlots"></div><div class="vault-runes" id="vaultRunes"><button onclick="pickRune(0)" aria-label="Heart rune">${pixelSprite('heart')}</button><button onclick="pickRune(1)" aria-label="Star rune">${pixelSprite('star')}</button><button onclick="pickRune(2)" aria-label="Crown rune">${pixelSprite('crown')}</button><button onclick="pickRune(3)" aria-label="Diamond rune">${pixelSprite('diamond')}</button></div><button class="mini-action" onclick="submitVault()">UNLOCK VAULT ▶</button><div class="mini-hint" id="vaultHint">6 ATTEMPTS · NO REPEATS</div><div class="vault-history" id="vaultHistory"></div>`;
+    drawVault();
+  }else if(n===2){
+    gameState.step=0;gameState.flipped=[];gameState.matched=[];
+    const vals=['crown','cat','flower','crown','cat','flower'].sort(()=>Math.random()-.5);
+    s.innerHTML='<div class="mini-score">FIND THE THREE MATCHING PAIRS</div><div class="memory-grid" id="memoryGrid"></div>';
+    vals.forEach((v,i)=>{
+      const b=document.createElement('button');b.className='memory-tile';b.textContent='?';b.dataset.value=v;b.dataset.index=i;
+      b.onclick=()=>flipMemory(b);document.getElementById('memoryGrid').appendChild(b);
+    });
+  }else if(n===3){
+    s.innerHTML=`<div class="mini-score">UNLOCK THE LOVE LETTER</div><div class="spell-lock">${pixelSprite('heart')} ${pixelSprite('star')} ${pixelSprite('heart')}</div><input class="spell-input" id="spellInput" maxlength="12" placeholder="TYPE THE SECRET..." autocomplete="off"><button class="mini-action" onclick="checkSpell()">CAST SPELL ▶</button><div class="mini-hint">Hint: 10 letters · NO SPACES</div>`;
+    document.getElementById('spellInput').addEventListener('keydown',e=>{if(e.key==='Enter')checkSpell()});
+  }else if(n===4){
+    gameState.sequence=Array.from({length:5},()=>Math.floor(Math.random()*4));gameState.step=0;
+    s.innerHTML=`<div class="mini-score">REMEMBER THE PROMISE CODE</div><div class="sequence-lights" id="sequenceLights"><button data-v="0" aria-label="Heart">${pixelSprite('heart')}</button><button data-v="1" aria-label="Star">${pixelSprite('star')}</button><button data-v="2" aria-label="Crown">${pixelSprite('crown')}</button><button data-v="3" aria-label="Diamond">${pixelSprite('diamond')}</button></div><button class="mini-action" onclick="showSequence()">SHOW MY CODE</button><div class="mini-hint" id="sequenceHint">Watch the 5-symbol pattern, then repeat it!</div>`;
+    document.querySelectorAll('#sequenceLights button').forEach(b=>b.onclick=()=>tapSequence(+b.dataset.v));
+  }else if(n===5){
+    gameState.step=0;gameState.lives=3;gameState.player=2;gameState.wave=0;gameState.meteorRow=0;gameState.meteorCols=[];gameState.dodgeTimer=null;gameState.dodgeOver=false;
+    s.innerHTML=`<div class="mini-score">DODGE THE PIXEL GLITCHES!</div><div class="dodge-hud"><span id="dodgeLives"><i class="dodge-heart">${pixelSprite('heart')}</i><i class="dodge-heart">${pixelSprite('heart')}</i><i class="dodge-heart">${pixelSprite('heart')}</i></span><span id="dodgeWave">WAVE 1 / 10</span></div><div class="dodge-board" id="dodgeBoard"></div><div class="dodge-controls"><button onclick="moveDodge(-1)">◀ LEFT</button><button onclick="moveDodge(1)">RIGHT ▶</button></div><div class="mini-hint" id="dodgeHint">2 glitches first, then 3 — the final wave is tougher!</div>`;
+    drawDodge();startDodge();
+  }else{
+    const correct=Math.floor(Math.random()*3);gameState.correct=correct;
+    s.innerHTML='<div class="mini-score">ONE CHEST HOLDS YOUR SURPRISE</div><div class="chest-row">'+[0,1,2].map(i=>`<button class="treasure-chest" onclick="openChest(${i})">${pixelSprite('chest')}<small>CHEST 0${i+1}</small></button>`).join('')+'</div><div class="mini-hint">Choose wisely, adventurer!</div>';
+  }
+}
+function drawVault(){
+  const slots=document.getElementById('vaultSlots');if(!slots)return;
+  const kinds=['heart','star','crown','diamond'];slots.innerHTML=gameState.guess.map((v,i)=>`<button class="vault-slot" onclick="clearRune(${i})">${v<0?'_':pixelSprite(kinds[v])}</button>`).join('');
+}
+function pickRune(v){if(gameState.done)return;const i=gameState.guess.indexOf(-1);if(i<0){pixelMessage('error','SLOTS FULL!','Clear a rune first, then choose another.');return;}if(gameState.guess.includes(v)){pixelMessage('error','RUNE ALREADY USED!','Each rune can only be used once.');return;}gameState.guess[i]=v;drawVault();}
+function clearRune(i){if(gameState.done)return;gameState.guess[i]=-1;drawVault();}
+function submitVault(){
+  if(gameState.done)return;
+  if(gameState.guess.includes(-1)){pixelMessage('error','CODE INCOMPLETE!','Fill all four rune slots before unlocking.');return;}
+  gameState.attempts++;const exact=gameState.guess.filter((v,i)=>v===gameState.vaultCode[i]).length;
+  const hint=document.getElementById('vaultHint');hint.textContent=`ATTEMPT ${gameState.attempts} / 6 · ${exact} RUNE(S) IN THE RIGHT PLACE`;
+  const hist=document.getElementById('vaultHistory');const line=document.createElement('div');line.className='vault-history-line';line.textContent=gameState.guess.map(v=>['HEART','STAR','CROWN','DIAMOND'][v]).join(' · ')+'  ·  '+exact+'/4';hist.prepend(line);
+  setProgress(gameState.attempts,6,`ATTEMPTS: ${gameState.attempts} / 6`);
+  if(exact===4){gameComplete('Vault unlocked! You cracked the royal code.');return;}
+  if(gameState.attempts>=6){pixelMessage('error','VAULT LOCKED!','No attempts left. The vault reset—try a fresh code!');setTimeout(()=>launchLevel(1),1100);return;}
+  pixelMessage('error','ACCESS DENIED!','Not quite! The clue tells you how many runes are in the exact right position.');gameState.guess=[-1,-1,-1,-1];drawVault();
+}
+function flipMemory(b){
+  if(gameState.done||b.classList.contains('matched')||b.classList.contains('revealed')||gameState.flipped.length===2)return;
+  b.classList.add('revealed');b.innerHTML=pixelSprite(b.dataset.value);gameState.flipped.push(b);
+  if(gameState.flipped.length===2){
+    const [a,c]=gameState.flipped;
+    if(a.dataset.value===c.dataset.value){
+      a.classList.add('matched');c.classList.add('matched');gameState.step++;
+      setProgress(gameState.step,3,`PAIRS FOUND: ${gameState.step} / 3`);gameState.flipped=[];
+      if(gameState.step===3)gameComplete('Memory unlocked! You found every matching pair.');
+    }else{pixelMessage('error','NO MATCH!','Those pixels do not match. Give it another try!');setTimeout(()=>{a.classList.remove('revealed');c.classList.remove('revealed');a.textContent='?';c.textContent='?';gameState.flipped=[]},650);}
+  }
+}
+function checkSpell(){
+  const v=(document.getElementById('spellInput').value||'').toUpperCase().replace(/[^A-Z]/g,'');
+  if(v==='ILOVEYOUJO'){setProgress(1,1,'MESSAGE ACCEPTED');gameComplete('Correct! A little message, with a whole lot of love.');}
+  else{document.getElementById('gateStatus').textContent='NOT QUITE — TRY AGAIN!';document.getElementById('spellInput').classList.add('wrong');pixelMessage('error','WRONG SPELL!','That is not the secret message. Try again!');setTimeout(()=>document.getElementById('spellInput')?.classList.remove('wrong'),350)}
+}
+function showSequence(){
+  if(gameState.done)return;
+  const hint=document.getElementById('sequenceHint');hint.textContent='WATCH CLOSELY...';
+  const buttons=[...document.querySelectorAll('#sequenceLights button')];
+  buttons.forEach(b=>b.disabled=true);
+  gameState.sequence.forEach((v,i)=>setTimeout(()=>{buttons[v].classList.add('lit');setTimeout(()=>buttons[v].classList.remove('lit'),330);if(i===gameState.sequence.length-1){setTimeout(()=>{buttons.forEach(b=>b.disabled=false);hint.textContent='YOUR TURN! REPEAT ALL 5 SYMBOLS.'},420)}},i*560));
+  gameState.step=0;gameState.playing=true;
+}
+function tapSequence(v){
+  if(!gameState.playing||gameState.done)return;
+  if(v!==gameState.sequence[gameState.step]){gameState.step=0;setProgress(0,5,'WRONG ORDER — TRY THE CODE AGAIN');pixelMessage('error','WRONG ORDER!','Oops! Watch the sequence again and try once more.');return}
+  gameState.step++;setProgress(gameState.step,5,`CODE MATCHED: ${gameState.step} / 5`);
+  if(gameState.step===5){gameState.playing=false;gameComplete('Perfect sequence! You remembered all five symbols.')}
+}
+function drawDodge(){
+  const board=document.getElementById('dodgeBoard');
+  if(!board)return;
+
+  board.innerHTML='';
+
+  for(let r=0;r<5;r++){
+    for(let c=0;c<5;c++){
+      const cell=document.createElement('div');
+      cell.className='dodge-cell';
+
+      if(r===gameState.meteorRow && gameState.meteorCols.includes(c)){
+        cell.innerHTML=pixelSprite('meteor');
+        cell.classList.add('danger');
+      }
+
+      if(r===4 && c===gameState.player){
+        cell.innerHTML=pixelSprite('shield');
+      }
+
+      board.appendChild(cell);
+    }
+  }
+
+  const lives=document.getElementById('dodgeLives');
+  if(lives){
+    lives.innerHTML=Array.from({length:3},(_,i)=>
+      `<i class="dodge-heart ${i>=gameState.lives?'lost':''}">
+        ${pixelSprite('heart')}
+      </i>`
+    ).join('');
+  }
+
+  const wave=document.getElementById('dodgeWave');
+  if(wave)wave.textContent=`STAGE ${Math.min(gameState.wave+1,5)} / 5`;
+}
+
+function moveDodge(dir){
+  if(gameState.done || gameState.dodgeOver || gameState.wave>=5)return;
+
+  gameState.player=Math.max(0,Math.min(4,gameState.player+dir));
+  drawDodge();
+}
+
+function nextMeteorWave(){
+  const upcoming=gameState.wave+1;
+
+  // Alternate between 2 and 3 glitches.
+  // Stage 5 is the final, harder stage.
+  const count=upcoming===5?4:(upcoming%2===1?2:3);
+
+  const lanes=[0,1,2,3,4];
+
+  for(let i=lanes.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [lanes[i],lanes[j]]=[lanes[j],lanes[i]];
+  }
+
+  gameState.meteorCols=lanes.slice(0,count);
+  gameState.meteorRow=0;
+
+  const hint=document.getElementById('dodgeHint');
+
+  if(hint){
+    hint.textContent=upcoming===5
+      ?'FINAL STAGE! FOUR GLITCHES — MOVE FAST!'
+      :`${count} GLITCHES INCOMING! FIND A SAFE LANE!`;
+  }
+}
+
+function startDodge(){
+  if(gameState.dodgeTimer){
+    clearTimeout(gameState.dodgeTimer);
+  }
+
+  nextMeteorWave();
+  drawDodge();
+
+  const tick=()=>{
+    if(gameState.done || gameState.dodgeOver)return;
+
+    gameState.meteorRow++;
+
+    if(gameState.meteorRow>=4){
+
+      const hit=gameState.meteorCols.includes(gameState.player);
+
+      if(hit){
+        gameState.lives--;
+
+        pixelMessage(
+          'error',
+          'GLITCH HIT!',
+          'You lost one heart! Watch the falling lanes and dodge the next wave.'
+        );
+      }
+
+      gameState.wave++;
+
+      setProgress(
+        gameState.wave,
+        5,
+        `STAGES SURVIVED: ${gameState.wave} / 5`
+      );
+
+      drawDodge();
+
+      if(gameState.lives<=0){
+        gameState.dodgeOver=true;
+
+        pixelMessage(
+          'error',
+          'GAME OVER!',
+          'All three hearts are gone. Try the dodge course again.'
+        );
+
+        setTimeout(()=>launchLevel(5),1450);
+        return;
+      }
+
+      if(gameState.wave>=5){
+        gameComplete(
+          'You survived all five glitch stages. Pixel champion!'
+        );
+        return;
+      }
+
+      nextMeteorWave();
+      drawDodge();
+
+    }else{
+      drawDodge();
+    }
+
+    // Gradually increase speed.
+    const delay=Math.max(210,500-gameState.wave*45);
+
+    gameState.dodgeTimer=setTimeout(tick,delay);
+  };
+
+  gameState.dodgeTimer=setTimeout(tick,500);
+}
+function openChest(i){
+  if(gameState.done)return;
+  const chests=[...document.querySelectorAll('.treasure-chest')];
+  chests.forEach(b=>b.disabled=true);
+  if(i===gameState.correct){chests[i].classList.add('treasure-win');chests[i].innerHTML=pixelSprite('diamond')+'<small>CHEST 0'+(i+1)+'</small>';setProgress(1,1,'TREASURE FOUND!');gameComplete('You found the final treasure. It was you all along, Jo. ♡')}
+  else{chests[i].classList.add('treasure-empty');chests[i].innerHTML=pixelSprite('meteor')+'<small>EMPTY</small>';document.getElementById('gateStatus').textContent='EMPTY CHEST! TRY ANOTHER.';pixelMessage('error','EMPTY CHEST!','No treasure here! Pick another chest, player.');chests.forEach((b,j)=>{if(j!==i)b.disabled=false})}
+}
+
+document.addEventListener('keydown',e=>{if(document.getElementById('levelGate')?.classList.contains('show')&&pendingLevel===5){if(e.key==='ArrowLeft'||e.key.toLowerCase()==='a'){e.preventDefault();moveDodge(-1)}if(e.key==='ArrowRight'||e.key.toLowerCase()==='d'){e.preventDefault();moveDodge(1)}}});
+function unlockLevel(){
+  if(!gameState.done)return;
+  document.getElementById('levelGate').classList.remove('show');
+  if(current!==pendingPage){
+    if(current===6&&pendingPage!==6)document.getElementById('gift').classList.remove('confetti-active');
+    document.getElementById('p'+current).classList.remove('active');
+    current=pendingPage;
+    document.getElementById('p'+current).classList.add('active');
+  }
+  window.scrollTo({top:0,behavior:lowPowerTouch?'auto':'smooth'});
+}
+function go(n){
+  if(n<1||n>6||n===current)return;
+  // The opening page is now game-free. The final page hosts Level 5 (Meteor Dodge).
+  if(n===1){
+    document.getElementById('levelGate').classList.remove('show');
+    if(current===6)document.getElementById('gift').classList.remove('confetti-active');
+    document.getElementById('p'+current).classList.remove('active');
+    current=1;document.getElementById('p1').classList.add('active');
+    window.scrollTo({top:0,behavior:lowPowerTouch?'auto':'smooth'});
+    return;
+  }
+  launchLevel(pageGameLevel[n],n);
+}
+
+function openGift(){
+  const g=document.getElementById('gift');
+  if(g.classList.contains('open'))return;
+
+  g.classList.add('open','confetti-active');
+  document.getElementById('giftNote')?.classList.add('show');
+  document.getElementById('giftReveal').classList.add('show');
+  document.querySelector('#p6 .panel').classList.add('final-unlocked');
+  // The gift opens and the pixel princess rises out holding her bouquet.
+
+  const confetti=g.querySelector('.gift-confetti');
+  const confettiColors=[
+    'var(--pink)','var(--blue)','var(--gold)',
+    'var(--cream)','var(--lilac)'
+  ];
+
+  for(let i=0;i<42;i++){
+    const bit=document.createElement('i');
+    bit.style.setProperty('--confetti',confettiColors[i%confettiColors.length]);
+    bit.style.setProperty('--x',`${(Math.random()-.5)*290}px`);
+    bit.style.setProperty('--y',`${-45-Math.random()*190}px`);
+    bit.style.setProperty('--spin',`${Math.random()*540-270}deg`);
+    bit.style.setProperty('--delay',`${Math.random()*2.8}s`);
+    bit.style.width=`${8+Math.random()*4}px`;
+    bit.style.height=`${8+Math.random()*4}px`;
+
+    if(i%6===0){
+      bit.style.borderRadius='0';
+    }
+    confetti.appendChild(bit);
+  }
+}
+
+const audio=document.getElementById('audio');
+const play=document.getElementById('play');
+const status=document.getElementById('status');
+const musicPlayer=document.getElementById('musicPlayer');
+const musicProgress=document.getElementById('musicProgress');
+const musicProgressFill=document.getElementById('musicProgressFill');
+const musicCurrent=document.getElementById('musicCurrent');
+const musicDuration=document.getElementById('musicDuration');
+
+audio.src='https://hipstrumentals.com/wp-content/uploads/2025/03/John-Legend-All-of-Me-Instrumental-Prod.-By-Phil-Joly-John-Legend-Dave-Tozer.mp3?utm_source=chatgpt.com';
+audio.loop=true;
+// Try autoplay immediately. Browsers may block audible autoplay until the visitor interacts.
+audio.play().catch(()=>{ status.textContent='PRESS START TO BEGIN THE MUSIC'; });
+
+function musicTime(seconds){
+  if(!Number.isFinite(seconds)) return '0:00';
+  const m=Math.floor(seconds/60);
+  const sec=Math.floor(seconds%60).toString().padStart(2,'0');
+  return `${m}:${sec}`;
+}
+
+audio.addEventListener('loadedmetadata',()=>{
+  musicDuration.textContent=musicTime(audio.duration);
+});
+audio.addEventListener('timeupdate',()=>{
+  const pct=audio.duration?audio.currentTime/audio.duration*100:0;
+  musicProgressFill.style.width=`${pct}%`;
+  musicProgress.setAttribute('aria-valuenow',String(Math.round(pct)));
+  musicCurrent.textContent=musicTime(audio.currentTime);
+});
+audio.addEventListener('play',()=>{
+  play.textContent='Ⅱ';
+  play.setAttribute('aria-label','Pause music');
+  status.textContent='NOW PLAYING • LOOP ON';
+  musicPlayer.classList.add('is-playing');
+});
+audio.addEventListener('pause',()=>{
+  play.textContent='▶';
+  play.setAttribute('aria-label','Play music');
+  status.textContent='PAUSED • LOOP ON';
+  musicPlayer.classList.remove('is-playing');
+});
+audio.addEventListener('error',()=>{
+  status.textContent='AUDIO UNAVAILABLE · CHECK CONNECTION';
+});
+musicProgress.addEventListener('keydown',(event)=>{
+  if(!Number.isFinite(audio.duration))return;
+  if(event.key==='ArrowRight'||event.key==='ArrowLeft'){
+    event.preventDefault();
+    audio.currentTime=Math.max(0,Math.min(audio.duration,audio.currentTime+(event.key==='ArrowRight'?5:-5)));
+  }
+});
+audio.addEventListener('ended',()=>{
+  // The audio element's loop attribute automatically restarts the track.
+  audio.currentTime=0;
+});
+
+musicProgress.addEventListener('click',(event)=>{
+  if(!Number.isFinite(audio.duration)) return;
+  const rect=musicProgress.getBoundingClientRect();
+  const ratio=Math.max(0,Math.min(1,(event.clientX-rect.left)/rect.width));
+  audio.currentTime=ratio*audio.duration;
+});
+
+async function toggleMusic(){
+  if(audio.paused){
+    try{
+      await audio.play();
+    }catch(e){
+      status.textContent='TAP AGAIN TO PLAY';
+    }
+  }else{
+    audio.pause();
+  }
+}
+/* Discourage casual copying, dragging, context menus and common
+   source/inspection shortcuts. This is not true source protection. */
+(() => {
+    const stop = event => {
+        event.preventDefault();
+        event.stopPropagation();
+        return false;
+    };
+
+    ['contextmenu', 'copy', 'cut', 'dragstart', 'selectstart'].forEach(type => {
+        document.addEventListener(type, stop, true);
+    });
+
+    document.addEventListener('keydown', event => {
+        const key = (event.key || '').toLowerCase();
+        const mod = event.ctrlKey || event.metaKey;
+
+        const blockedWithModifier = mod && (
+            ['c', 'x', 'u', 's', 'a', 'p'].includes(key) ||
+            (event.shiftKey && ['i', 'j', 'c'].includes(key))
+        );
+
+        if (key === 'f12' || blockedWithModifier) {
+            stop(event);
+        }
+    }, true);
+
+    document.querySelectorAll('img').forEach(img => {
+        img.setAttribute('draggable', 'false');
+    });
+})();
+</script>
+
+<script>
+function toggleRoyalLetter(){
+  const wrap=document.getElementById('royalLetterReveal');
+  if(!wrap)return;
+  const open=wrap.classList.toggle('open');
+  const trigger=wrap.querySelector('.royal-letter-trigger');
+  const scroll=wrap.querySelector('.royal-scroll');
+  trigger.setAttribute('aria-expanded',String(open));
+  trigger.querySelector('.trigger-copy strong').textContent=open?'LETTER UNSEALED':'TAP TO OPEN';
+  scroll.setAttribute('aria-hidden',String(!open));
+  if(open){setTimeout(()=>{const top=wrap.getBoundingClientRect().top+window.scrollY-28;window.scrollTo({top,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});},220);}
+}
+</script>
+</body>
+</html>
