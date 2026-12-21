@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/csƒs2?family=Press+Start+2P&family=VT323&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
 
 <style>
   .letter-signoff {
@@ -3033,7 +3033,7 @@ Congratulations! <br> You've officially survived three months with me. <br> Your
   <div class="music-art" aria-hidden="true"><span class="vinyl-disc"></span><span class="art-heart">♡</span></div>
   <div class="music-main">
     <div class="music-topline"><span class="music-label">NOW PLAYING</span><span class="music-loop">↻ LOOP</span></div>
-    <div class="track-title">Bastille <span>— Flaws </span></div>
+    <div class="track-title"> <span>—  </span></div>
     <div class="music-progress" id="musicProgress" role="progressbar" aria-label="Music progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
       <div class="music-progress-fill" id="musicProgressFill"></div>
     </div>
@@ -3668,13 +3668,13 @@ audio.addEventListener('timeupdate',()=>{
 audio.addEventListener('play',()=>{
   play.textContent='Ⅱ';
   play.setAttribute('aria-label','Pause music');
-  status.textContent='NOW PLAYING • LOOP ON';
+  status.textContent='NOW PLAYING • ';
   musicPlayer.classList.add('is-playing');
 });
 audio.addEventListener('pause',()=>{
   play.textContent='▶';
   play.setAttribute('aria-label','Play music');
-  status.textContent='PAUSED • LOOP ON';
+  status.textContent='PAUSED • ';
   musicPlayer.classList.remove('is-playing');
 });
 audio.addEventListener('error',()=>{
