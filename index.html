@@ -2717,7 +2717,7 @@ Congratulations! <br> You've officially survived three months with me. <br> Your
 </p>
 
 <p class="signoff-message">
-  Whatever the days may bring, <br>I hope you always carry this with you: <br> you are someone I will never love halfway. 
+  Whatever the days may bring, <br>I hope you always carry this with you baby: <br> you are someone I will never love halfway. 
 </p>
 <br>
   <p class="signoff-name">Yours, always,<br>Gabby</p>
@@ -3573,7 +3573,7 @@ function openChest(i){
   if(gameState.done)return;
   const chests=[...document.querySelectorAll('.treasure-chest')];
   chests.forEach(b=>b.disabled=true);
-  if(i===gameState.correct){chests[i].classList.add('treasure-win');chests[i].innerHTML=pixelSprite('diamond')+'<small>CHEST 0'+(i+1)+'</small>';setProgress(1,1,'TREASURE FOUND!');gameComplete('You found the final treasure. It was you all along, Jo. ♡')}
+  if(i===gameState.correct){chests[i].classList.add('treasure-win');chests[i].innerHTML=pixelSprite('diamond')+'<small>CHEST 0'+(i+1)+'</small>';setProgress(1,1,'TREASURE FOUND!');gameComplete('You found the final treasure. It was you all along, baby. ♡')}
   else{chests[i].classList.add('treasure-empty');chests[i].innerHTML=pixelSprite('meteor')+'<small>EMPTY</small>';document.getElementById('gateStatus').textContent='EMPTY CHEST! TRY ANOTHER.';pixelMessage('error','EMPTY CHEST!','No treasure here! Pick another chest, player.');chests.forEach((b,j)=>{if(j!==i)b.disabled=false})}
 }
 
