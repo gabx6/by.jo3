@@ -3364,7 +3364,7 @@ function renderMiniGame(n){
       b.onclick=()=>flipMemory(b);document.getElementById('memoryGrid').appendChild(b);
     });
   }else if(n===3){
-    s.innerHTML=`<div class="mini-score">UNLOCK THE LOVE LETTER</div><div class="spell-lock">${pixelSprite('heart')} ${pixelSprite('star')} ${pixelSprite('heart')}</div><input class="spell-input" id="spellInput" maxlength="12" placeholder="TYPE THE SECRET..." autocomplete="off"><button class="mini-action" onclick="checkSpell()">CAST SPELL ▶</button><div class="mini-hint">Hint: 10 letters · NO SPACES</div>`;
+    s.innerHTML=`<div class="mini-score">UNLOCK THE LOVE LETTER</div><div class="spell-lock">${pixelSprite('heart')} ${pixelSprite('star')} ${pixelSprite('heart')}</div><input class="spell-input" id="spellInput" maxlength="12" placeholder="TYPE THE SECRET..." autocomplete="off"><button class="mini-action" onclick="checkSpell()">CAST SPELL ▶</button><div class="mini-hint">Hint: The answer to what you mean to me.</div>`;
     document.getElementById('spellInput').addEventListener('keydown',e=>{if(e.key==='Enter')checkSpell()});
   }else if(n===4){
     gameState.sequence=Array.from({length:5},()=>Math.floor(Math.random()*4));gameState.step=0;
@@ -3410,7 +3410,7 @@ function flipMemory(b){
 }
 function checkSpell(){
   const v=(document.getElementById('spellInput').value||'').toUpperCase().replace(/[^A-Z]/g,'');
-  if(v==='ILOVEYOUJO'){setProgress(1,1,'MESSAGE ACCEPTED');gameComplete('Correct! A little message, with a whole lot of love.');}
+  if(v==='EVERYTHING'){setProgress(1,1,'MESSAGE ACCEPTED');gameComplete('Correct! A little message, with a whole lot of love.');}
   else{document.getElementById('gateStatus').textContent='NOT QUITE — TRY AGAIN!';document.getElementById('spellInput').classList.add('wrong');pixelMessage('error','WRONG SPELL!','That is not the secret message. Try again!');setTimeout(()=>document.getElementById('spellInput')?.classList.remove('wrong'),350)}
 }
 function showSequence(){
